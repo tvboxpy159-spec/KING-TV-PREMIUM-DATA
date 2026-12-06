@@ -20,7 +20,7 @@
     "callSign": "SOMOS",
     "id": "4vMDu42xeeLCE66LEMJ0vg",
     "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/4vMDu42xeeLCE66LEMJ0vg?tags=CH_LOGO",
-    "mpd": "https://chromecast.cvattv.com.ar/live/c6eds/Somos_Norte/SA_Live_dash_enc/Somos_Norte.mpd",
+    "mpd": "https://edge-live34-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NjYxMDQ1Iiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M3ZWRzL1BYX1Nwb3J0cy9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiODI1NTdhZmZlZjk0N2Y1ZiIsInNlc3Npb25faWQiOiI3MDZmOGQ0Mzc4NjI5OGUzNjI1OTJhZDYwMmVlNmRiZC0xNzk2NDg4MjQ1LTgxNSIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDAxNzkwNDE3LS1mbG93Ojk5OTkwMDAwMTc5MDQxNzpQOks3SU0wcm43U2JTZXVDN3JrNVBQRGciLCJkZXZpY2VfaWQiOiI3MDZmOGQ0Mzc4NjI5OGUzNjI1OTJhZDYwMmVlNmRiZCIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6Ijc5Iiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.Hvm2s3wyrUDvSjgjwK5NAaOaRd9ZL_XKfc7dPm0zliA58zLhFLPnDqFCT6zot6jn25fDsVsfe7c-TxHuKk6p-w==/live/c6eds/Somos_Norte/SA_Live_dash_enc/Somos_Norte.mpd",
     "key": "afcf14ab7976ea3de0170ac804061b04:5531d28a3fa4de7b659ea62891095260",
     "headers": {
       "Origin": "https://portal.app.flow.com.ar",
