@@ -1030,6 +1030,88 @@
         },
         "status": "ok"
       }
+
+ ]
+  },
+  {
+    "name": "🎬 PACK UNIVERSAL",
+    "samples": [
+      {
+    "number": 260,
+    "name": "UNIVERSAL PREMIERE",
+    "callSign": "UNPRE",
+    "id": "JngUaJ4nYX8Hzr7f8c-jiQ",
+    "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/JngUaJ4nYX8Hzr7f8c-jiQ?tags=CH_LOGO",
+    "mpd": "https://chromecast.cvattv.com.ar/live/c6eds/Universal_Premiere/SA_Live_dash_enc/Universal_Premiere.mpd",
+    "key": "909eb7589305cd00e1b6827fadd74411:43a9e55701369434df4892240d9741c2",
+    "headers": {
+      "Origin": "https://portal.app.flow.com.ar",
+      "Referer": "https://portal.app.flow.com.ar/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    "status": "ok"
+  },
+  {
+    "number": 261,
+    "name": "UNIVERSAL CINEMA",
+    "callSign": "UNCIN",
+    "id": "IyZbZNEen7pnUKXa-I9ImA",
+    "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/IyZbZNEen7pnUKXa-I9ImA?tags=CH_LOGO",
+    "mpd": "https://chromecast.cvattv.com.ar/live/c6eds/Universal_Cinema/SA_Live_dash_enc/Universal_Cinema.mpd",
+    "key": "6c2ba2a391c2edc5a2990841c5c30636:892061b87f07c6d816f234a1328c3420",
+    "headers": {
+      "Origin": "https://portal.app.flow.com.ar",
+      "Referer": "https://portal.app.flow.com.ar/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    "status": "ok"
+  },
+  {
+    "number": 262,
+    "name": "UNIVERSAL COMEDY",
+    "callSign": "UNCOM",
+    "id": "haQF1Irz3hUshx3YSSZnsg",
+    "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/haQF1Irz3hUshx3YSSZnsg?tags=CH_LOGO",
+    "mpd": "https://chromecast.cvattv.com.ar/live/c6eds/Universal_Comedy/SA_Live_dash_enc/Universal_Comedy.mpd",
+    "key": "1b517ae7d7f99219f56dd4a84e15b81c:339c4e668547d83c35c32e97a0a1453e",
+    "headers": {
+      "Origin": "https://portal.app.flow.com.ar",
+      "Referer": "https://portal.app.flow.com.ar/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    "status": "ok"
+  },
+  {
+    "number": 263,
+    "name": "UNIVERSAL CRIME",
+    "callSign": "UNCRI",
+    "id": "O2RhQJBz9JD2otSoZ9K05w",
+    "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/O2RhQJBz9JD2otSoZ9K05w?tags=CH_LOGO",
+    "mpd": "https://chromecast.cvattv.com.ar/live/c6eds/universal_Crime/SA_Live_dash_enc/universal_Crime.mpd",
+    "key": "d8a2142b66d54b58165973e137bef4f0:f30900beab737d0f39b543e58344ba2f",
+    "headers": {
+      "Origin": "https://portal.app.flow.com.ar",
+      "Referer": "https://portal.app.flow.com.ar/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    "status": "ok"
+  },
+  {
+    "number": 264,
+    "name": "UNIVERSAL REALITY",
+    "callSign": "UNREA",
+    "id": "V4vC4ZnflYBOjaaKkiD-Fw",
+    "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/V4vC4ZnflYBOjaaKkiD-Fw?tags=CH_LOGO",
+    "mpd": "https://chromecast.cvattv.com.ar/live/c6eds/Universal_Reality/SA_Live_dash_enc/Universal_Reality.mpd",
+    "key": "8ebb9535d7a19a2876a1d150fe613c88:c1ad609a9831f56126f3c76ffbc4ca04",
+    "headers": {
+      "Origin": "https://portal.app.flow.com.ar",
+      "Referer": "https://portal.app.flow.com.ar/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    "status": "ok"
+  }
+      
     ]
   },
   {
