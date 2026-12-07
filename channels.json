@@ -1,3 +1,4 @@
+
 [
   {
     "name": "⚽TIGO SPORTS SOLO EVENTOS",
@@ -36,9 +37,17 @@
           "x-aws-server-site-by": "PxxSaJhZU8NXOUBZyX6mU4gAdQD5LG4xdTWXIJTTuQM",
           "User-Agent": "Mozilla/5.0"
         }
+      }
+    ]
+  }
+]
 
-           ]
+
+ ]
   },
+  {
+    "name": "CANALES DE PARAGUAY",
+    "samples": [
   {
         "number": 2,
         "name": "INFO FLOW",
