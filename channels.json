@@ -5,7 +5,7 @@
     "callSign": "INFO FLOW",
     "id": "VqFIC6U0A6r5rRPXKCEE4A",
     "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/VqFIC6U0A6r5rRPXKCEE4A?tags=CH_LOGO",
-    "mpd": "https://chromecast.cvattv.com.ar/live/c3eds/Canal2_PY/SA_Live_dash_enc/Canal2_PY.mpd",
+    "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c3eds/Canal2_PY/SA_Live_dash_enc/Canal2_PY.mpd",
     "key": "13aebb8125517cba1db5e883acc6b13a:8cc191e144359f7c637420ff1a62af3f",
     "headers": {
       "Origin": "https://portal.app.flow.com.py",
