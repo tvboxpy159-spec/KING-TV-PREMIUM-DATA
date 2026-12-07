@@ -899,6 +899,38 @@
     },
     "status": "ok"
   },
+{
+
+    "name": "DSPORTS",
+    "callSign": "DSPORTS",
+    "id": "h_ayIf0LJB_9rnaU8Tl9wA",
+    "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/h_ayIf0LJB_9rnaU8Tl9wA?tags=CH_LOGO",
+    "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c7eds/Dsports_UY/SA_Live_dash_enc/Dsports_UY.mpd",
+    "key": "9768d634efd3139386b907405e0a70cc:f02c61e5952a3079f629e2f705b02cc6",
+    "headers": {
+      "Origin": "https://portal.app.flow.com.uy",
+      "Referer": "https://portal.app.flow.com.uy/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    "status": "ok"
+  },
+  {
+    "name": "DSPORTS 2",
+    "callSign": "DSPORTS2",
+    "id": "WPh3s3yKNYfvUVdeuW0TdQ",
+    "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/WPh3s3yKNYfvUVdeuW0TdQ?tags=CH_LOGO",
+    "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c7eds/Dsports2_UY/SA_Live_dash_enc/Dsports2_UY.mpd",
+    "key": "df41365cbe65033f4e57f4b7bafafbf3:62c11f75b6836e1defe480d8a9775320",
+    "headers": {
+      "Origin": "https://portal.app.flow.com.uy",
+      "Referer": "https://portal.app.flow.com.uy/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    "status": "ok"
+  },
+
+
+  
   {
     "number": 111,
     "name": "EL GARAGE",
