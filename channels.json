@@ -1,12 +1,8 @@
-
-
-
- ]
-  },
+[
   {
-    "name": "CANALES DE PARAGUAY",
+    "name": "🇵🇾 PARAGUAY",
     "samples": [
-  {
+      {
         "number": 2,
         "name": "INFO FLOW",
         "callSign": "INFO FLOW",
@@ -396,7 +392,6 @@
         },
         "status": "ok"
       }
-      
     ]
   },
   {
