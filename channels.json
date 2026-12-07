@@ -391,7 +391,7 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         "status": "ok"
-      },
+      }
      
         ]
   }, 
@@ -417,7 +417,7 @@
         "icono": "https://images.pluto.tv/channels/66997d18a1b69e00082ee85f/featuredImage_1749841167282.jpg?auto=&q=70&fit=fill&fill=blur&ixlib=react-9.1.5"
       }
     ]
-  },
+  }
     
     ]
   },
