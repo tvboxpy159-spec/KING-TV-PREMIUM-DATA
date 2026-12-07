@@ -392,6 +392,30 @@
         },
         "status": "ok"
       }
+     {
+    "name": "⚽ TIGO SPORTS",
+    "samples": [
+      {
+        "name": "TIGO SPORTS 1",
+        "url": "CAMBIAR_POR_ENLACE_M3U8_1",
+        "type": "HLS",
+        "icono": "https://images.pluto.tv/channels/66997d18a1b69e00082ee85f/featuredImage_1749841167282.jpg?auto=&q=70&fit=fill&fill=blur&ixlib=react-9.1.5"
+      },
+      {
+        "name": "TIGO SPORTS 2",
+        "url": "CAMBIAR_POR_ENLACE_M3U8_2",
+        "type": "HLS",
+        "icono": "https://images.pluto.tv/channels/66997d18a1b69e00082ee85f/featuredImage_1749841167282.jpg?auto=&q=70&fit=fill&fill=blur&ixlib=react-9.1.5"
+      },
+      {
+        "name": "TIGO SPORTS 3",
+        "url": "CAMBIAR_POR_ENLACE_M3U8_3",
+        "type": "HLS",
+        "icono": "https://images.pluto.tv/channels/66997d18a1b69e00082ee85f/featuredImage_1749841167282.jpg?auto=&q=70&fit=fill&fill=blur&ixlib=react-9.1.5"
+      }
+    ]
+  }
+    
     ]
   },
   {
