@@ -392,35 +392,8 @@
         },
         "status": "ok"
       }
-     
-        ]
-  }, 
-      {
-    "name": "⚽ TIGO SPORTS",
-    "samples": [
-      {
-        "name": "TIGO SPORTS 1",
-        "url": "CAMBIAR_POR_ENLACE_M3U8_1",
-        "type": "HLS",
-        "icono": "https://images.pluto.tv/channels/66997d18a1b69e00082ee85f/featuredImage_1749841167282.jpg?auto=&q=70&fit=fill&fill=blur&ixlib=react-9.1.5"
-      },
-      {
-        "name": "TIGO SPORTS 2",
-        "url": "CAMBIAR_POR_ENLACE_M3U8_2",
-        "type": "HLS",
-        "icono": "https://images.pluto.tv/channels/66997d18a1b69e00082ee85f/featuredImage_1749841167282.jpg?auto=&q=70&fit=fill&fill=blur&ixlib=react-9.1.5"
-      },
-      {
-        "name": "TIGO SPORTS 3",
-        "url": "CAMBIAR_POR_ENLACE_M3U8_3",
-        "type": "HLS",
-        "icono": "https://images.pluto.tv/channels/66997d18a1b69e00082ee85f/featuredImage_1749841167282.jpg?auto=&q=70&fit=fill&fill=blur&ixlib=react-9.1.5"
-      }
     ]
-  }
-    
-    ]
-  }
+  },
   {
     "name": "🌎 ARGENTINA Y LATINOAMÉRICA",
     "samples": [
@@ -1554,28 +1527,14 @@
   {
     "name": "▶️ PLATAFORMAS Y STREAMING",
     "samples": [
-      {
-        "number": 275,
-        "name": "Disney+",
-        "callSign": "Disney+",
-        "id": "X9QhAXVWzezExfYzEYBrYg",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/X9QhAXVWzezExfYzEYBrYg?tags=CH_LOGO",
-        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c7eds/Placa_Disney_Plus/SA_Live_dash_cenc/Placa_Disney_Plus.mpd",
-        "key": "CLEAR",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "clear"
-      },
+      
       {
         "number": 280,
         "name": "NetflixTV",
         "callSign": "NetflixTV",
         "id": "YrkCRN4Ac20IiEOGuMSpfw",
         "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/YrkCRN4Ac20IiEOGuMSpfw?tags=CH_LOGO",
-        "mpd": "http://cdn.cvattv.com.ar/live/c7eds/Placa_Netflix/SA_Live_SMPTETT/Placa_Netflix.m3u8",
+        "mpd": "https://d3kzwqwnq1f7tq.cloudfront.net/out/v1/0fd608d0807c48edb4713da6b80e8c34/index.m3u8",
         "key": null,
         "headers": {
           "Origin": "https://portal.app.flow.com.py",
@@ -1590,7 +1549,7 @@
         "callSign": "Amazon Prime",
         "id": "C4tG50HQ07Gp-QAvDUyG4g",
         "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/C4tG50HQ07Gp-QAvDUyG4g?tags=CH_LOGO",
-        "mpd": "http://cdn.cvattv.com.ar/live/c7eds/Placa_amazon/SA_Live_SMPTETT/Placa_amazon.m3u8",
+        "mpd": "https://183.giatvcdn.com/ssh101/ssh101/canalpy2027/chunks.m3u8",
         "key": null,
         "headers": {
           "Origin": "https://portal.app.flow.com.py",
