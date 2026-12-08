@@ -392,6 +392,60 @@
         },
         "status": "ok"
       }
+   
+        ]
+  },
+  {
+    "name": "▶️ TIGO SPORTS PY",
+    "samples": [
+      
+      {
+        "number": 280,
+        "name": "TIGO 1",
+        "callSign": "TIGO 1",
+        "id": "YrkCRN4Ac20IiEOGuMSpfw",
+        "logo": "https://i.postimg.cc/RZ5s5L1X/images-(83).jpg",
+        "mpd": "https://d3kzwqwnq1f7tq.cloudfront.net/out/v1/0fd608d0807c48edb4713da6b80e8c34/index.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "mpd_download_failed"
+      },
+      {
+        "number": 281,
+        "name": "TIGO 2",
+        "callSign": "TIGO 2",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/RZ5s5L1X/images-(83).jpg",
+        "mpd": "https://183.giatvcdn.com/ssh101/ssh101/canalpy2027/chunks.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "mpd_download_failed"
+      },
+      {
+        "number": 281,
+        "name": "TIGO 3",
+        "callSign": "TIGO 3",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/RZ5s5L1X/images-(83).jpg",
+        "mpd": "https://183.giatvcdn.com/ssh101/ssh101/tvgoti/playlist.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "mpd_download_failed"
+      }
+    
+    
     ]
   },
   {
@@ -1522,42 +1576,7 @@
         },
         "status": "ok"
       }
-    ]
-  },
-  {
-    "name": "▶️ PLATAFORMAS Y STREAMING",
-    "samples": [
-      
-      {
-        "number": 280,
-        "name": "NetflixTV",
-        "callSign": "NetflixTV",
-        "id": "YrkCRN4Ac20IiEOGuMSpfw",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/YrkCRN4Ac20IiEOGuMSpfw?tags=CH_LOGO",
-        "mpd": "https://d3kzwqwnq1f7tq.cloudfront.net/out/v1/0fd608d0807c48edb4713da6b80e8c34/index.m3u8",
-        "key": null,
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "mpd_download_failed"
-      },
-      {
-        "number": 281,
-        "name": "Amazon Prime",
-        "callSign": "Amazon Prime",
-        "id": "C4tG50HQ07Gp-QAvDUyG4g",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/C4tG50HQ07Gp-QAvDUyG4g?tags=CH_LOGO",
-        "mpd": "https://183.giatvcdn.com/ssh101/ssh101/canalpy2027/chunks.m3u8",
-        "key": null,
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "mpd_download_failed"
-      }
+
     ]
   },
   {
