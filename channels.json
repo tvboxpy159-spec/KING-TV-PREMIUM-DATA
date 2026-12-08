@@ -676,157 +676,7 @@
         },
         "status": "ok"
       }
-    ]
-  },
-  {
-    "name": "❤️ NOVELAS Y ENTRETENIMIENTO",
-    "samples": [
-      {
-        "number": 70,
-        "name": "CANAL DE LAS ESTRELLAS",
-        "callSign": "ESTRELLAS",
-        "id": "_kgmFqamO2LVQh4NrsRpjA",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/_kgmFqamO2LVQh4NrsRpjA?tags=CH_LOGO",
-        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c6eds/Canal_de_las_estrellas/SA_Live_dash_enc/Canal_de_las_estrellas.mpd",
-        "key": "de5029988df5bb682986df4fb5ed3e70:0170fc52a8dc136055e0cfd0a77d5761",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 71,
-        "name": "TELEMUNDO HD",
-        "callSign": "TELEMUNDOH",
-        "id": "TuOPfNE6Hir1JE4yflHx1A",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/TuOPfNE6Hir1JE4yflHx1A?tags=CH_LOGO",
-        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c7eds/Telemundo_HD/SA_Live_dash_enc/Telemundo_HD.mpd",
-        "key": "8f1780497a311eb5e38ea03085888c47:0dbdebc8d5336c970ac8c904e9bcd034",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 72,
-        "name": "PASIONES",
-        "callSign": "PASIONES",
-        "id": "UXOPMKA8jylVCKBQUsufyw",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/UXOPMKA8jylVCKBQUsufyw?tags=CH_LOGO",
-        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c7eds/Pasiones/SA_Live_dash_enc/Pasiones.mpd",
-        "key": "dcf5f8c4d5b8d1f68a68dbe8a5c8d490:b888f5f0c1cc6e097a67a56c25e2f490",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 73,
-        "name": "TNT NOVELAS",
-        "callSign": "TNTNOVELAS",
-        "id": "NHkxUfsgs3z-DC1t0Jf2mA",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/NHkxUfsgs3z-DC1t0Jf2mA?tags=CH_LOGO",
-        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/out/v1/TNT_NOVELAS/SA_Live_dash_enc/TBS.mpd",
-        "key": "c62c95f2180545198eb91df4cc32e3fc:6a21b6ef5adb8689dda7c3cc1eec0c35",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 74,
-        "name": "TLNOVELAS",
-        "callSign": "TLNOV",
-        "id": "fKkBD9R5bUMO1feOQQdzhw",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/fKkBD9R5bUMO1feOQQdzhw?tags=CH_LOGO",
-        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c6eds/Telenovelas/SA_Live_dash_enc/Telenovelas.mpd",
-        "key": "62bf7b8ec759904f0676d24b0baef659:16435593f900bd954071486abdc8bd81",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      }
-    ]
-  },
-  {
-    "name": "🙏 RELIGIOSOS",
-    "samples": [
-      {
-        "number": 80,
-        "name": "EWTN",
-        "callSign": "EWTN",
-        "id": "lMNtmsIs9OfsJ-ZxIG92zA",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/lMNtmsIs9OfsJ-ZxIG92zA?tags=CH_LOGO",
-        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c6eds/EWTN/SA_Live_dash_enc/EWTN.mpd",
-        "key": "5c535a3ea83cce6c38a8af04a0760789:1a15d611780ac05139d7322e01096d44",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 81,
-        "name": "CANAL LUZ",
-        "callSign": "CANAL LUZ",
-        "id": "skR_HWeVKregO8eFKeplew",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/skR_HWeVKregO8eFKeplew?tags=CH_LOGO",
-        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c7eds/CANAL_LUZ/SA_Live_dash_enc/CANAL_LUZ.mpd",
-        "key": "10a8ee790a2db7be6705933bd0757d57:610abdabea96d111bbce6beaaa470782",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 82,
-        "name": "DAYSTAR",
-        "callSign": "DAYSTAR",
-        "id": "FFhFxULf0K51e_tXUuG-Ew",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/FFhFxULf0K51e_tXUuG-Ew?tags=CH_LOGO",
-        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c7eds/Daystar/SA_Live_dash_enc/Daystar.mpd",
-        "key": "80713dc775639c89db2dcbffeff2358d:e3fef4df1c74d010a5e021297e5bbf46",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      }
-    ]
-  },
-  {
-    "name": "🎭 VARIEDADES",
-    "samples": [
-      {
-        "number": 85,
-        "name": "MIX TV",
-        "callSign": "MIXTV",
-        "id": "wFcELFDufR1XY3WICrh5Mg",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/wFcELFDufR1XY3WICrh5Mg?tags=CH_LOGO",
-        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c4eds/MixTV/SA_Live_dash_enc/MixTV.mpd",
-        "key": "65d71143cb18b78e179cee85f858d5dd:24eddb4521a6b36f7770d6a4f2d907ee",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      }
-    ]
+  ]
   },
   {
     "name": "⚽ DEPORTES",
@@ -839,6 +689,22 @@
         "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/zXdFuvQ81QDNusjWCS_LqA?tags=CH_LOGO",
         "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c3eds/TyC_Internacional/SA_Live_dash_enc/TyC_Internacional.mpd",
         "key": "e7880e1b0d50ca324646b9d73d781e1f:2bef2d7912ee52310d421c1d7756d072",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+
+       {
+        "number": 100,
+        "name": "TNT SPORTS ARG",
+        "callSign": "TNT SPORTS ARG",
+        "id": "zXdFuvQ81QDNusjWCS_LqA",
+        "logo": "https://i.postimg.cc/J7HKvq7F/images-(86).jpg",
+        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c6eds/TNT_Sports_HD/SA_Live_dash_enc/TNT_Sports_HD.mpd",
+        "key": "9fb56301bc7687baf0b1a61def9a007a:947d2294ba67256827e8e97f267e71e0",
         "headers": {
           "Origin": "https://portal.app.flow.com.py",
           "Referer": "https://portal.app.flow.com.py/",
@@ -1087,6 +953,139 @@
         },
         "status": "ok"
       }
+      
+    ]
+  },
+  {
+    "name": "❤️ NOVELAS Y ENTRETENIMIENTO",
+    "samples": [
+      {
+        "number": 70,
+        "name": "CANAL DE LAS ESTRELLAS",
+        "callSign": "ESTRELLAS",
+        "id": "_kgmFqamO2LVQh4NrsRpjA",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/_kgmFqamO2LVQh4NrsRpjA?tags=CH_LOGO",
+        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c6eds/Canal_de_las_estrellas/SA_Live_dash_enc/Canal_de_las_estrellas.mpd",
+        "key": "de5029988df5bb682986df4fb5ed3e70:0170fc52a8dc136055e0cfd0a77d5761",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 71,
+        "name": "TELEMUNDO HD",
+        "callSign": "TELEMUNDOH",
+        "id": "TuOPfNE6Hir1JE4yflHx1A",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/TuOPfNE6Hir1JE4yflHx1A?tags=CH_LOGO",
+        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c7eds/Telemundo_HD/SA_Live_dash_enc/Telemundo_HD.mpd",
+        "key": "8f1780497a311eb5e38ea03085888c47:0dbdebc8d5336c970ac8c904e9bcd034",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 72,
+        "name": "PASIONES",
+        "callSign": "PASIONES",
+        "id": "UXOPMKA8jylVCKBQUsufyw",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/UXOPMKA8jylVCKBQUsufyw?tags=CH_LOGO",
+        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c7eds/Pasiones/SA_Live_dash_enc/Pasiones.mpd",
+        "key": "dcf5f8c4d5b8d1f68a68dbe8a5c8d490:b888f5f0c1cc6e097a67a56c25e2f490",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 73,
+        "name": "TNT NOVELAS",
+        "callSign": "TNTNOVELAS",
+        "id": "NHkxUfsgs3z-DC1t0Jf2mA",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/NHkxUfsgs3z-DC1t0Jf2mA?tags=CH_LOGO",
+        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/out/v1/TNT_NOVELAS/SA_Live_dash_enc/TBS.mpd",
+        "key": "c62c95f2180545198eb91df4cc32e3fc:6a21b6ef5adb8689dda7c3cc1eec0c35",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 74,
+        "name": "TLNOVELAS",
+        "callSign": "TLNOV",
+        "id": "fKkBD9R5bUMO1feOQQdzhw",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/fKkBD9R5bUMO1feOQQdzhw?tags=CH_LOGO",
+        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c6eds/Telenovelas/SA_Live_dash_enc/Telenovelas.mpd",
+        "key": "62bf7b8ec759904f0676d24b0baef659:16435593f900bd954071486abdc8bd81",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      }
+    ]
+  },
+  {
+    "name": "🙏 RELIGIOSOS",
+    "samples": [
+      {
+        "number": 80,
+        "name": "EWTN",
+        "callSign": "EWTN",
+        "id": "lMNtmsIs9OfsJ-ZxIG92zA",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/lMNtmsIs9OfsJ-ZxIG92zA?tags=CH_LOGO",
+        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c6eds/EWTN/SA_Live_dash_enc/EWTN.mpd",
+        "key": "5c535a3ea83cce6c38a8af04a0760789:1a15d611780ac05139d7322e01096d44",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 81,
+        "name": "CANAL LUZ",
+        "callSign": "CANAL LUZ",
+        "id": "skR_HWeVKregO8eFKeplew",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/skR_HWeVKregO8eFKeplew?tags=CH_LOGO",
+        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c7eds/CANAL_LUZ/SA_Live_dash_enc/CANAL_LUZ.mpd",
+        "key": "10a8ee790a2db7be6705933bd0757d57:610abdabea96d111bbce6beaaa470782",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 82,
+        "name": "DAYSTAR",
+        "callSign": "DAYSTAR",
+        "id": "FFhFxULf0K51e_tXUuG-Ew",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/FFhFxULf0K51e_tXUuG-Ew?tags=CH_LOGO",
+        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzgxMTA5Iiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL1RFTEVGVVRVUk9fQzQvU0FfTGl2ZV9kYXNoX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjMxZTRkMTJhYTNhMmQ5OWQiLCJzZXNzaW9uX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQtMTc5NjYwODMwOC05NDUiLCJjbGllbnRfaWQiOiJmbG93OjQ0MDUyODEtLWZsb3c6NDQwNTI4MTpQIiwiZGV2aWNlX2lkIjoiOWUwMjUzMjkxYjYyN2NkY2VmZWU3MzRkMGEwMzY5OWQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMjIiLCJhdWQiOiIzNDkiLCJzb3VyY2VzIjpbMjEwLDg2XX0=.GVU7yn33srSmoYbPBh3l1uuQFC0SfdbGN3oOdAT2kIIntvDELVBfwiJBCdOrchEu45-6GH6lZtWQo2CWBgFGQQ==/live/c7eds/Daystar/SA_Live_dash_enc/Daystar.mpd",
+        "key": "80713dc775639c89db2dcbffeff2358d:e3fef4df1c74d010a5e021297e5bbf46",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      }
+  
+  
 
  ]
   },
