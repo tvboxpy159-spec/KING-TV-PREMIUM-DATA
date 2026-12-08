@@ -698,13 +698,28 @@
       },
 
        {
-        "number": 100,
+      
         "name": "TNT SPORTS ARG",
         "callSign": "TNT SPORTS ARG",
         "id": "zXdFuvQ81QDNusjWCS_LqA",
         "logo": "https://i.postimg.cc/J7HKvq7F/images-(86).jpg",
         "mpd": "https://edge-live03-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2OTQyMzM2Iiwic2lwIjoiMTg2LjEyLjE4NC4yMzkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiI5MWUxNThjZGNiYTE4Njg4Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM0MiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.YZK8yoxg2huL_EkF1yQH-Munx7XvPo-ZjZUyAQCG6X58uRpnAsHGxL8NkNhsgWQbfpUMlDNURZBYpNTQ-4Ws7Q==/live/c6eds/TNT_Sports_HD/SA_Live_dash_enc/TNT_Sports_HD.mpd",
         "key": "9fb56301bc7687baf0b1a61def9a007a:947d2294ba67256827e8e97f267e71e0",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 100,
+        "name": "ESPN PREMIUM ARG",
+        "callSign": "ESPN PREMIUM ARG",
+        "id": "zXdFuvQ81QDNusjWCS_LqA",
+        "logo": "https://i.postimg.cc/wB98qBjx/descarga-(11).png",
+        "mpd": "https://edge-live03-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2OTQyMzM2Iiwic2lwIjoiMTg2LjEyLjE4NC4yMzkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiI5MWUxNThjZGNiYTE4Njg4Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM0MiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.YZK8yoxg2huL_EkF1yQH-Munx7XvPo-ZjZUyAQCG6X58uRpnAsHGxL8NkNhsgWQbfpUMlDNURZBYpNTQ-4Ws7Q==/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_dash_enc/Fox_Sports_Premiun_HD.mpd",
+        "key": "c502892e037a9f34827147b2b24e42cf:2531bd34bec6c0e8fa4e07aedb261ade",
         "headers": {
           "Origin": "https://portal.app.flow.com.py",
           "Referer": "https://portal.app.flow.com.py/",
@@ -813,6 +828,52 @@
         "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/stPaOp7uRjk9fBMBh45VKg?tags=CH_LOGO",
         "mpd": "https://edge-live03-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2OTQyMzM2Iiwic2lwIjoiMTg2LjEyLjE4NC4yMzkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiI5MWUxNThjZGNiYTE4Njg4Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM0MiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.YZK8yoxg2huL_EkF1yQH-Munx7XvPo-ZjZUyAQCG6X58uRpnAsHGxL8NkNhsgWQbfpUMlDNURZBYpNTQ-4Ws7Q==/live/c7eds/FoxSports3_UY/SA_Live_dash_enc/FoxSports3_UY.mpd",
         "key": "fdac9b45f19959b848f498c8efe15d12:c2a6e7acabc370ef792ffacc5e2610a9",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+
+ {
+        
+        "name": "FOX SPORTS 1",
+        "callSign": "FOX SPORTS 1",
+        "id": "stPaOp7uRjk9fBMBh45VKg",
+        "logo": "https://i.postimg.cc/d3YSBHZ1/images-(88).jpg",
+        "mpd": "https://edge-live03-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2OTQyMzM2Iiwic2lwIjoiMTg2LjEyLjE4NC4yMzkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiI5MWUxNThjZGNiYTE4Njg4Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM0MiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.YZK8yoxg2huL_EkF1yQH-Munx7XvPo-ZjZUyAQCG6X58uRpnAsHGxL8NkNhsgWQbfpUMlDNURZBYpNTQ-4Ws7Q==/live/c3eds/FoxSports/SA_Live_dash_enc/FoxSports.mpd",
+        "key": "37730b00a5f92084c47a8129e84559f3:a2e20a45a057ff4e7c0bc2ad49e6f3e5",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+ {
+        
+        "name": "FOX SPORTS 2",
+        "callSign": "FOX SPORTS 2",
+        "id": "stPaOp7uRjk9fBMBh45VKg",
+        "logo": "https://i.postimg.cc/3NYnpkz8/images-(30).png",
+        "mpd": "https://edge-live03-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2OTQyMzM2Iiwic2lwIjoiMTg2LjEyLjE4NC4yMzkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiI5MWUxNThjZGNiYTE4Njg4Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM0MiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.YZK8yoxg2huL_EkF1yQH-Munx7XvPo-ZjZUyAQCG6X58uRpnAsHGxL8NkNhsgWQbfpUMlDNURZBYpNTQ-4Ws7Q==/live/c3eds/FoxSports2HD/SA_Live_dash_enc/FoxSports2HD.mpd",
+        "key": "1b0ab680ef94a1842185fa78a830cbd7:23129ab5572aeda7607c920655c0dbea",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+       {
+        
+        "name": "FOX SPORTS 3",
+        "callSign": "FOX SPORTS 3",
+        "id": "stPaOp7uRjk9fBMBh45VKg",
+        "logo": "https://i.postimg.cc/3NYnpkz8/images-(30).png",
+        "mpd": "https://edge-live03-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2OTQyMzM2Iiwic2lwIjoiMTg2LjEyLjE4NC4yMzkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiI5MWUxNThjZGNiYTE4Njg4Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM0MiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.YZK8yoxg2huL_EkF1yQH-Munx7XvPo-ZjZUyAQCG6X58uRpnAsHGxL8NkNhsgWQbfpUMlDNURZBYpNTQ-4Ws7Q==/live/c3eds/FoxSports3HD/SA_Live_dash_enc/FoxSports3HD.mpd",
+        "key": "4629bd0ae30c0e72af111fb948fada1c:7864154c679e769e7f164ba083c8fad3",
         "headers": {
           "Origin": "https://portal.app.flow.com.py",
           "Referer": "https://portal.app.flow.com.py/",
