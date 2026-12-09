@@ -2497,11 +2497,12 @@
     "samples": [ 
   {
     "name": "DRAGON BALL SUPER",
-    "url": "http://tv.m3uts.xyz/stream/secure/Opbu5YP2abRV6Xxu/305.m3u8",
+    "url": "http://tv.m3uts.xyz/stream/secure/oQ7XGsYnvJ0mXfkC/305.m3u8",
     "icono": "https://i.postimg.cc/R0jn22RF/images-(31).png",
     "headers": {
       "X-Hash": "0TRYagzdag2vrcL0Mdo0p_g0Y3fBtI6EUxEaN2hr--U66Bey8Xn-RUWXEZK79V45obmLVPhQurnlqmoJI2bv3gFiiKRV7oIRbqOJdX2b3kDeZJetLcstOuOit-GND6q1GyibBleFbvxRTY10OM3n_QZaGQYkd-BapyUruGJbSlIVkjbuVSH8j9cyygfV9tVDQNKQovA3Jl1J9W6LWmzPff67NXt8LncD4Lc9j1Nw1N9rtxCx0NRATeSiZUTNuwqb2jG5zqk63bjkzuzq3MYDK2tKqxOhC4oiRSA7E06q5Gb3yPOTglkJxw5Vutzb8RGZYs3llggIBvQpDkZZgNqACe4TY7VF5x-ZKBeE1h3_WiNLcbKcHQBFz2CfPxkYYQOFsv31c_FLmNOOeYgFMfRHdOhWynY3QJM-5azebqvJROxlAMh6U2R_uEHQhGbWGeovftR9uVzFdt6Y7tetfjq4fgq_NGe2U3whitzw2XSpI8Ngi1mZUTQwR1Xq8jz3_KBSmXnNN9fY0pASbda6fNAfDPFxu5cySNznJB1yecMDp_rs3mP8a7xfYTPu1_CoNLqpiycN2VN1TOjkro-G4oP-zQ",
       "X-Did": "6d8fe20d1eb3fb97",
+      "X-App": "ps",
       "X-Version": "10/1.0.9",
       "User-Agent": "Magma Player/10",
       "Accept-Encoding": "gzip",
