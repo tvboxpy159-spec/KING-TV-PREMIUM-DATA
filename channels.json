@@ -392,6 +392,128 @@
         },
         "status": "ok"
       }
+      ]
+    },
+    {
+        "name": "INTERIOR PARAGUAY 🇵🇾",
+        "samples": [
+             {
+                "name": "MEGA TV  PY",
+                "url": "https://ott.streann.com/loadbalancer/services/public/channels-secure/5e62b96e2cdcfac2dd8885dd/playlist.m3u8",
+                "icono": "https://i.ibb.co/hfFmYXz/WW.jpg"
+            },
+       
+            {
+                "name": "ÑANDUTI TV",
+                "url": "https://rds3gen.desdeparaguay.net/nandutitv/nandutitv_baja/playlist.m3u8",
+                "icono": "https://i.ibb.co/r2DnTpxP/vnIkhRO.png"
+            },
+            {
+                "name": "MISION TV DIGITAL",
+                "url": "https://glb.bozztv.com/glb/ssh101/misiontvlive/index.m3u8",
+                "icono": "https://i.postimg.cc/x1gwws1Q/misiontv.jpg"
+            },
+            {
+                "name": "SALTOS TV DIGITAL",
+                "url": "https://ssh101.bozztv.com/ssh101/redcanindeyu/chunks.m3u8",
+                "icono": "https://i.postimg.cc/5yCHGY5c/saltostv.jpg"
+            },
+          
+            {
+                "name": "TVS ENCARNACIÓN",
+                "url": "https://sae13.playlist.ttvnw.net/v1/playlist/CucHWLs_0dR1S8mKnVwtBW0a7zcJYZQBTeMmP4-nFFAmbiXNjZCsZJvG6TbGO_O3GKu3S8fDx9DFDvB9MsFE_u8l3V5RgsNCwa_pFfVZqr1Z-uUSiCxmtFi-DxrFreE-BJqQ7i__UsY1SgZiTZKq5gUV_P5PTyp6lXMaONGf391mRcmdSQWjvaxzpHMCnKjYckPy8bU4eCmj2w9xJyslqy93s0NK6rrwfaS7_nrKC6VAxhVMpuLa2IFdGupZNsP6XT09LmgEjt3ZlKWvKuwaKb5qdRbLjedLXvETV3X5x7o6L553R4AF2FPw13ctm6XeDjQg76354Y1aehjG9-act4ZDjgIxQsiznFQ7FYF4rBlCCAJOAbwgrW1yam8gKbEuzBAZ5ZcsYkIWuoYNcM63mhefBp93I7z5TdL2kteIqCVmAblEY0a01H_FPO3ccGRxvNJeZ-a4YCajgZ0SF4llhVvXV-9lgSWZKmt8Nxrpr6LDtgq_A6eWk6Zn8PwQNck5JG0oTsBlPG8afx2vKX6SbBSixAB8DuswTmOvxu4r1pLaGKFTNUOnsTk3xEa_VAtUKwPxx41KJcSNn9ayqVJCJ4JgFXUZfJwcwNufwV2lA8nkkbBjCKzj1Q193yw9kShl4lnoCUph0YfLwTHKk-PC3j5J4HeHOncMMj-wFBfRuE3V9Ebq7GHBw0b1Qq1zRf7O7IJOZm144tTYrEtkNXrESl_Dic_YTeJC3ejdOc_7FtLaFYj8AoL5roUVDIaZia0ZVw9QZOVfI94lDnY0t4AZ0axNr8kAPMvoCY8RLXrQuHXEJo7_Mhqx_4KtGcAjEGZT_lunojICs3ZLZrkLvuF_kiAkD3YAjI9pWXWGMyjIo22B442UOaRlqDEIHbhDC_nnp04FOLdeS6OSegthLqMsquauxss1-AXrOhyFyA4OWElxmv7tf9-RmvmsK1ibfcKoWQnpUjAXlHprrc2ZQJ-5Lc0ueedQHLIhEzONG6X27DUEHYeJL0TEVbjVQpI1l31if2q1_3SZr2Nqa9bmRkKRQ6mGAhnByk1Q0yld_J2NrEpCAdEsA2uBtDWZwOZo_rsex5fo2IKH7w1qVmP5yM2Q5hHeCVU3Q9BMV9M54Sm0K5j1aMd65AMBUx6-dfwv_Gl_ysUOphmwTuQpNFs5LHR_qCgBxfoVz0Z-0sj5GOccJIGQcfsosZh0pVVTzaIqNN9IT71jC-ooNADR-I8-2Wj99_K-825LEkhyRmNGvZ09Oj8nE27xL75gY5bDo5w7IGhoc4DqqWi0837ftobygpOmLLQ4qvYP3NysbwsY_BLTViS_fGXESq8p3J-jGgwL_botQYLWPmz8prsgASoJdXMtZWFzdC0yMN8Q.m3u8",
+                "icono": "https://i.postimg.cc/tg57vW0V/tvs-encarnacion-en-vivo-online-funciona.jpg"
+            },
+            {
+                "name": "MI TV",
+                "url": "https://edge.enhdtv.com/8070/tracks-v1a1/mono.m3u8",
+                "icono": "https://i.postimg.cc/qvvgzQzD/1200px-LOGO-MITV-ALTA-DEFINICION-2020-PNG.png"
+            },
+      
+            {
+                "name": "REPÚBLICA TV",
+                "url": "https://tigocloud.desdeparaguay.net:443/republicatv/republicatv/playlist.m3u8",
+                "icono": "https://i.postimg.cc/nL4YNJS0/0365c0-899f93b4209e49498c3cd8e72b083aac-mv2.png"
+            },
+            {
+                "name": "INVASIVA TV",
+                "url": "https://video.hostingcaaguazu.com:19360/invasivatv/invasivatv.m3u8",
+                "icono": "https://i.postimg.cc/Y0GxD2Lq/IMG-20240626-194907-706-560x315.jpg"
+            },
+        
+         
+            {
+                "name": "RTV",
+                "url": "https://video.medios.com.py:3585/multi_live/play.m3u8",
+                "icono": "https://i.postimg.cc/K8yF76wm/images-2.jpg"
+            },
+          
+            {
+                "name": "UNION TV",
+                "url": "https://copacogen.desdeparaguay.net/800tv/800tv/playlist.m3u8",
+                "icono": "https://i.ibb.co/HLvq6nfQ/logo-retina-01.png"
+            },
+            {
+                "name": "FARRA PLAY",
+                "url": "https://stream.farra.com.py/live/farra_src.m3u8",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=8ea235ce0826408b221c498115a9b62d&key=7aa9266ed91ea4510483370029dfcf45",
+                "icono": "https://i.ibb.co/KhR0pjB/Farra-Play-TV-en-vivo.jpg"
+            },
+            {
+                "name": "SOMOS DEL ESTE TV",
+                "url": "https://live.enhdtv.com:8081/8062/index.m3u8",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=8ea235ce0826408b221c498115a9b62d&key=7aa9266ed91ea4510483370029dfcf45",
+                "icono": "https://i.ibb.co/G3bDy9N/images-1.jpg"
+            },
+
+			
+			{
+                "name": "ALBERDI CANAL 5",
+                "url": "http://181.78.27.128:8000/play/a05p/index.m3u8",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=8ea235ce0826408b221c498115a9b62d&key=7aa9266ed91ea4510483370029dfcf45",
+                "icono": "https://i.postimg.cc/MTwCLz0S/Whats-App-Image-2025-04-09-at-17-45-28.jpg"
+            },
+            {
+                "name": "REGIONAL TV YAGUARON",
+                "url": "https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=8ea235ce0826408b221c498115a9b62d&key=7aa9266ed91ea4510483370029dfcf45",
+                "icono": "https://github.com/fogertycapiata/tvpataguaya/blob/main/dfdfdfdf554.png?raw=true"
+            },
+            {
+                "name": "YAGUARON RADIO TV",
+                "url": "https://video.hostingcaaguazu.com:19360/regionalnetworkstv/regionalnetworkstv.m3u8",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=8ea235ce0826408b221c498115a9b62d&key=7aa9266ed91ea4510483370029dfcf45",
+                "icono": "https://github.com/fogertycapiata/tvpataguaya/blob/main/WhatsApp%20Image%202025-07-03%20at%2012.58.12.jpeg?raw=true"
+            },
+            {
+                "name": "MI TV",
+                "url": "https://rds3.desdeparaguay.net:443/mitv/mitv/chunklist_w464461610.m3u8",
+                "icono": "https://i.postimg.cc/qvvgzQzD/1200px-LOGO-MITV-ALTA-DEFINICION-2020-PNG.png"
+            },
+            
+            {
+                "name": "REPÚBLICA TV",
+                "url": "https://tigocloud.desdeparaguay.net:443/republicatv/republicatv/playlist.m3u8",
+                "icono": "https://i.postimg.cc/nL4YNJS0/0365c0-899f93b4209e49498c3cd8e72b083aac-mv2.png"
+            },
+        
+            {
+                "name": "UNION TV",
+                "url": "https://copacogen.desdeparaguay.net/800tv/800tv/playlist.m3u8",
+                "icono": "https://i.ibb.co/HLvq6nfQ/logo-retina-01.png"
+            },
+            {
+                "name": "YAGUARON TV",
+                "url": "https://video.hostingcaaguazu.com:19360/regionalnetworkstv/regionalnetworkstv.m3u8",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=8ea235ce0826408b221c498115a9b62d&key=7aa9266ed91ea4510483370029dfcf45",
+                "icono": "https://mediosenparaguay.com/gallery_gen/cae134f3e8f4e494d2759fd7fc84854c_300x300_fill.jpg"
+            }
    
         ]
   },
