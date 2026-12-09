@@ -392,128 +392,7 @@
         },
         "status": "ok"
       }
-      ]
-    },
-    {
-        "name": "INTERIOR PARAGUAY 🇵🇾",
-        "samples": [
-             {
-                "name": "MEGA TV  PY",
-                "url": "https://ott.streann.com/loadbalancer/services/public/channels-secure/5e62b96e2cdcfac2dd8885dd/playlist.m3u8",
-                "icono": "https://i.ibb.co/hfFmYXz/WW.jpg"
-            },
-       
-            {
-                "name": "ÑANDUTI TV",
-                "url": "https://rds3gen.desdeparaguay.net/nandutitv/nandutitv_baja/playlist.m3u8",
-                "icono": "https://i.ibb.co/r2DnTpxP/vnIkhRO.png"
-            },
-            {
-                "name": "MISION TV DIGITAL",
-                "url": "https://glb.bozztv.com/glb/ssh101/misiontvlive/index.m3u8",
-                "icono": "https://i.postimg.cc/x1gwws1Q/misiontv.jpg"
-            },
-            {
-                "name": "SALTOS TV DIGITAL",
-                "url": "https://ssh101.bozztv.com/ssh101/redcanindeyu/chunks.m3u8",
-                "icono": "https://i.postimg.cc/5yCHGY5c/saltostv.jpg"
-            },
-          
-            {
-                "name": "TVS ENCARNACIÓN",
-                "url": "https://sae13.playlist.ttvnw.net/v1/playlist/CucHWLs_0dR1S8mKnVwtBW0a7zcJYZQBTeMmP4-nFFAmbiXNjZCsZJvG6TbGO_O3GKu3S8fDx9DFDvB9MsFE_u8l3V5RgsNCwa_pFfVZqr1Z-uUSiCxmtFi-DxrFreE-BJqQ7i__UsY1SgZiTZKq5gUV_P5PTyp6lXMaONGf391mRcmdSQWjvaxzpHMCnKjYckPy8bU4eCmj2w9xJyslqy93s0NK6rrwfaS7_nrKC6VAxhVMpuLa2IFdGupZNsP6XT09LmgEjt3ZlKWvKuwaKb5qdRbLjedLXvETV3X5x7o6L553R4AF2FPw13ctm6XeDjQg76354Y1aehjG9-act4ZDjgIxQsiznFQ7FYF4rBlCCAJOAbwgrW1yam8gKbEuzBAZ5ZcsYkIWuoYNcM63mhefBp93I7z5TdL2kteIqCVmAblEY0a01H_FPO3ccGRxvNJeZ-a4YCajgZ0SF4llhVvXV-9lgSWZKmt8Nxrpr6LDtgq_A6eWk6Zn8PwQNck5JG0oTsBlPG8afx2vKX6SbBSixAB8DuswTmOvxu4r1pLaGKFTNUOnsTk3xEa_VAtUKwPxx41KJcSNn9ayqVJCJ4JgFXUZfJwcwNufwV2lA8nkkbBjCKzj1Q193yw9kShl4lnoCUph0YfLwTHKk-PC3j5J4HeHOncMMj-wFBfRuE3V9Ebq7GHBw0b1Qq1zRf7O7IJOZm144tTYrEtkNXrESl_Dic_YTeJC3ejdOc_7FtLaFYj8AoL5roUVDIaZia0ZVw9QZOVfI94lDnY0t4AZ0axNr8kAPMvoCY8RLXrQuHXEJo7_Mhqx_4KtGcAjEGZT_lunojICs3ZLZrkLvuF_kiAkD3YAjI9pWXWGMyjIo22B442UOaRlqDEIHbhDC_nnp04FOLdeS6OSegthLqMsquauxss1-AXrOhyFyA4OWElxmv7tf9-RmvmsK1ibfcKoWQnpUjAXlHprrc2ZQJ-5Lc0ueedQHLIhEzONG6X27DUEHYeJL0TEVbjVQpI1l31if2q1_3SZr2Nqa9bmRkKRQ6mGAhnByk1Q0yld_J2NrEpCAdEsA2uBtDWZwOZo_rsex5fo2IKH7w1qVmP5yM2Q5hHeCVU3Q9BMV9M54Sm0K5j1aMd65AMBUx6-dfwv_Gl_ysUOphmwTuQpNFs5LHR_qCgBxfoVz0Z-0sj5GOccJIGQcfsosZh0pVVTzaIqNN9IT71jC-ooNADR-I8-2Wj99_K-825LEkhyRmNGvZ09Oj8nE27xL75gY5bDo5w7IGhoc4DqqWi0837ftobygpOmLLQ4qvYP3NysbwsY_BLTViS_fGXESq8p3J-jGgwL_botQYLWPmz8prsgASoJdXMtZWFzdC0yMN8Q.m3u8",
-                "icono": "https://i.postimg.cc/tg57vW0V/tvs-encarnacion-en-vivo-online-funciona.jpg"
-            },
-            {
-                "name": "MI TV",
-                "url": "https://edge.enhdtv.com/8070/tracks-v1a1/mono.m3u8",
-                "icono": "https://i.postimg.cc/qvvgzQzD/1200px-LOGO-MITV-ALTA-DEFINICION-2020-PNG.png"
-            },
-      
-            {
-                "name": "REPÚBLICA TV",
-                "url": "https://tigocloud.desdeparaguay.net:443/republicatv/republicatv/playlist.m3u8",
-                "icono": "https://i.postimg.cc/nL4YNJS0/0365c0-899f93b4209e49498c3cd8e72b083aac-mv2.png"
-            },
-            {
-                "name": "INVASIVA TV",
-                "url": "https://video.hostingcaaguazu.com:19360/invasivatv/invasivatv.m3u8",
-                "icono": "https://i.postimg.cc/Y0GxD2Lq/IMG-20240626-194907-706-560x315.jpg"
-            },
-        
-         
-            {
-                "name": "RTV",
-                "url": "https://video.medios.com.py:3585/multi_live/play.m3u8",
-                "icono": "https://i.postimg.cc/K8yF76wm/images-2.jpg"
-            },
-          
-            {
-                "name": "UNION TV",
-                "url": "https://copacogen.desdeparaguay.net/800tv/800tv/playlist.m3u8",
-                "icono": "https://i.ibb.co/HLvq6nfQ/logo-retina-01.png"
-            },
-            {
-                "name": "FARRA PLAY",
-                "url": "https://stream.farra.com.py/live/farra_src.m3u8",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=8ea235ce0826408b221c498115a9b62d&key=7aa9266ed91ea4510483370029dfcf45",
-                "icono": "https://i.ibb.co/KhR0pjB/Farra-Play-TV-en-vivo.jpg"
-            },
-            {
-                "name": "SOMOS DEL ESTE TV",
-                "url": "https://live.enhdtv.com:8081/8062/index.m3u8",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=8ea235ce0826408b221c498115a9b62d&key=7aa9266ed91ea4510483370029dfcf45",
-                "icono": "https://i.ibb.co/G3bDy9N/images-1.jpg"
-            },
-
-			
-			{
-                "name": "ALBERDI CANAL 5",
-                "url": "http://181.78.27.128:8000/play/a05p/index.m3u8",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=8ea235ce0826408b221c498115a9b62d&key=7aa9266ed91ea4510483370029dfcf45",
-                "icono": "https://i.postimg.cc/MTwCLz0S/Whats-App-Image-2025-04-09-at-17-45-28.jpg"
-            },
-            {
-                "name": "REGIONAL TV YAGUARON",
-                "url": "https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=8ea235ce0826408b221c498115a9b62d&key=7aa9266ed91ea4510483370029dfcf45",
-                "icono": "https://github.com/fogertycapiata/tvpataguaya/blob/main/dfdfdfdf554.png?raw=true"
-            },
-            {
-                "name": "YAGUARON RADIO TV",
-                "url": "https://video.hostingcaaguazu.com:19360/regionalnetworkstv/regionalnetworkstv.m3u8",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=8ea235ce0826408b221c498115a9b62d&key=7aa9266ed91ea4510483370029dfcf45",
-                "icono": "https://github.com/fogertycapiata/tvpataguaya/blob/main/WhatsApp%20Image%202025-07-03%20at%2012.58.12.jpeg?raw=true"
-            },
-            {
-                "name": "MI TV",
-                "url": "https://rds3.desdeparaguay.net:443/mitv/mitv/chunklist_w464461610.m3u8",
-                "icono": "https://i.postimg.cc/qvvgzQzD/1200px-LOGO-MITV-ALTA-DEFINICION-2020-PNG.png"
-            },
-            
-            {
-                "name": "REPÚBLICA TV",
-                "url": "https://tigocloud.desdeparaguay.net:443/republicatv/republicatv/playlist.m3u8",
-                "icono": "https://i.postimg.cc/nL4YNJS0/0365c0-899f93b4209e49498c3cd8e72b083aac-mv2.png"
-            },
-        
-            {
-                "name": "UNION TV",
-                "url": "https://copacogen.desdeparaguay.net/800tv/800tv/playlist.m3u8",
-                "icono": "https://i.ibb.co/HLvq6nfQ/logo-retina-01.png"
-            },
-            {
-                "name": "YAGUARON TV",
-                "url": "https://video.hostingcaaguazu.com:19360/regionalnetworkstv/regionalnetworkstv.m3u8",
-                "type": "CLEARKEY",
-                "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=8ea235ce0826408b221c498115a9b62d&key=7aa9266ed91ea4510483370029dfcf45",
-                "icono": "https://mediosenparaguay.com/gallery_gen/cae134f3e8f4e494d2759fd7fc84854c_300x300_fill.jpg"
-            }
+    
    
         ]
   },
@@ -798,170 +677,279 @@
         },
         "status": "ok"
       }
-    ]
+
+		]
+    },
+    {
+        "name": "INTERIOR DE ARGENTINA ​🇦🇷",
+        "samples": [
+           
+			 {
+                "name": "LATINA AR",
+                "url": "https://stmvideo6.livecastv.com/latina/latina/playlist.m3u8",
+                "type": "CLEARKEY",
+                "icono": "https://i.postimg.cc/Pq87bCYP/download-22.png",
+                "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=dde29700ee0423e1afe3828c6f251295&key=1928b62bc191bd26c357137d7d909868",
+                "headers": {
+                    "Origin": "https://web.app.flow.com.ar",
+                    "Referer": "https://web.app.flow.com.ar/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+			
+		
+            {
+                "name": "13 Max Televisi\\u00f3n",
+                "url": "http://coninfo.net:1935/13maxhd/live13maxtvnuevo_720p/chunklist_w247540946.m3u8",
+                "type": "HLS",
+                "icono": "https://static.tvar.io/imagenes/13maxdigital.png"
+            },
+         
+            {
+                "name": "Bragado TV",
+                "url": "https://inliveserver.com:1936/12000/12000/chunklist_w100079146.m3u8",
+                "type": "HLS",
+                "icono": "https://www.bragadotv.com.ar/images/custom/logo.png"
+            },
+      
+            {
+                "name": "Canal 4 Jujuy",
+                "url": "https://5cd577a3dd8ec.streamlock.net/CAMARAS/live3/playlist.m3u8",
+                "type": "HLS",
+                "icono": "http://static.tvar.io/imagenes/canal4jujuy.png"
+            },
+            {
+                "name": "Canal 4 San Juan",
+                "url": "http://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8",
+                "type": "HLS",
+                "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Channel_4_logo_%28San_Juan%2C_Argentina%29_.png/133px-Channel_4_logo_%28San_Juan%2C_Argentina%29_.png"
+            },
+            {
+                "name": "Canal 4 San Francisco Cordoba",
+                "url": "http://204.199.3.2/.m3u8",
+                "type": "HLS",
+                "icono": "https://directostv.teleame.com/wp-content/uploads/2020/09/Canal-4-San-Francisco-Cordoba-en-vivo-Online.png"
+            },
+            {
+                "name": "Canal 4 Telecondor",
+                "url": "https://videostream.shockmedia.com.ar:19360/canal4telecondor/canal4telecondor.m3u8",
+                "type": "HLS",
+                "icono": "https://pbs.twimg.com/profile_images/913627349/telecondor_satelital_400x400.jpg"
+            },
+            {
+                "name": "Canal 6 Posadas",
+                "url": "https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8",
+                "type": "HLS",
+                "icono": "https://upload.wikimedia.org/wikipedia/commons/e/e2/C6Digital.png"
+            },
+            {
+                "name": "Canal 7 Jujuy",
+                "url": "https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8",
+                "type": "HLS",
+                "icono": "https://i.ibb.co/ZGSTNsG/canal7jujuy.png"
+            },
+            {
+                "name": "Canal 7 Neuquen",
+                "url": "https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8",
+                "type": "HLS",
+                "icono": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Canalsiete-nqn-logo.png"
+            },
+            {
+                "name": "Canal 9 Litoral",
+                "url": "https://stream.arcast.live/canal9litoral/ngrp:canal9litoral_all/playlist.m3u8",
+                "type": "HLS",
+                "icono": "https://static.tvar.io/imagenes/canal9litoral.png"
+            },
+            {
+                "name": "Canal 9 Mendoza",
+                "url": "http://liketv.pro:80/NovaBoxtv504/JWJNnMCeFU/207931.ts",
+                "type": "HLS",
+                "icono": "http://www.m3u.cl/logo/80286_Canal_9_Televida_Mendoza.png"
+            },
+            {
+                "name": "Canal 9 Rio Cuarto",
+                "url": "https://tv.streamcasthd.com:3614/live/canal9riocuartotvlive.m3u8",
+                "type": "HLS",
+                "icono": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRcmiYzNwzn89j7ks8I1vYHGd0oyNLWh3d_R0NFMD-WCiN-udg2juUYvOvmbuXN2HN4tErMp1AdPpQND4TMa6JQgBQGfUYWjYudy5oYj87_3tyrRgrMbtUjwIElxsTCadryU7el078PbU/s1600/canal9-rcuarto.png"
+            },
+      
+            {
+                "name": "Canal 13 La Rioja",
+                "url": "http://arcast.net:1935/mp/mp/playlist.m3u8",
+                "type": "HLS",
+                "icono": "https://i.ibb.co/1ZC4K4q/Canal-13-La-Rioja.png"
+            },
+            {
+                "name": "Canal 22 Buenos Aires",
+                "url": "https://5f700d5b2c46f.streamlock.net:443/canal22/canal22/playlist.m3u8",
+                "type": "HLS",
+                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfx5yyhaE24x9sdH6IA6q6S685kENeqwqaBg&s"
+            },
+            {
+                "name": "Canal 34 San juan",
+                "url": "http://streamyes.alsolnet.com/canal34hd/live/playlist.m3u8",
+                "type": "HLS",
+                "icono": "https://static.tvar.io/imagenes/34sanjuan.png"
+            },
+            {
+                "name": "Canal 50 Morteros",
+                "url": "https://online.coopmorteros.coop/canal50/vivo.m3u8",
+                "type": "HLS",
+                "icono": "https://canal50.tv/public/images/logos/CANAL50_HD.png"
+            },
+            {
+                "name": "Chaco TV (720p)",
+                "url": "https://wowzasrv.chaco.gov.ar/Streamtv/chacotv/playlist.m3u8",
+                "type": "HLS",
+                "icono": "https://barranquerasonline.com.ar/wp-content/uploads/2018/05/unnamed.jpg"
+            },
+            {
+                "name": "Chamame Tv Corrientes",
+                "url": "https://srv2.zcast.com.br/chamame/chamame/playlist.m3u8",
+                "type": "HLS",
+                "icono": "https://static-cdn.jtvnw.net/jtv_user_pictures/c14e9545-b484-473a-b31d-680b95e4de4c-profile_image-70x70.png"
+            },
+            {
+                "name": "Chilecito TV (480p)",
+                "url": "https://vivo.solumedia.com:19360/grupoemail/grupoemail.m3u8",
+                "type": "HLS",
+                "icono": "https://diariochilecito.com/wp-content/uploads/2022/09/Chilecito-TV.jpg"
+            },
+       
+            {
+                "name": "Multivision Cable",
+                "url": "https://videostream.shockmedia.com.ar:19360/multivisioncable/multivisioncable.m3u8",
+                "type": "HLS",
+                "icono": "https://static.tvar.io/imagenes/multivisioncable.jpg"
+            },
+            {
+                "name": "Rtv Neuquen",
+                "url": "http://media.neuquen.gov.ar/rtn/television/playlist.m3u8",
+                "type": "HLS",
+                "icono": "https://i.ibb.co/Fqf4R9T/descarga.jpg"
+            },
+            {
+                "name": "Sptv San Pedro",
+                "url": "https://srv2.zcast.com.br/sptv32/sptv32/playlist.m3u8",
+                "type": "HLS",
+                "icono": "http://static.tvar.io/imagenes/sptv32.png"
+            },
+            {
+                "name": "Stream Max Jujuy",
+                "url": "https://srv6.zcast.com.br/streamax/streamax/playlist.m3u8",
+                "type": "HLS",
+                "icono": "https://static.tvar.io/imagenes/streammax.png"
+            },
+        
+            {
+                "name": "TEVE OCHO CHEPES LA RIOJA",
+                "url": "https://srvchp.witel.ar:1936/live/teveocho/playlist.m3u8",
+                "type": "HLS",
+                "icono": "https://tvocho.ar/wp-content/uploads/2024/05/teveoh2.png"
+            },
+        
+            {
+                "name": "TV PUBLICA PAMPEANA",
+                "url": "https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8",
+                "type": "HLS",
+                "icono": "https://tvpp.lapampa.gob.ar/images/LOGOS_SITIO_CANAL.png"
+            },
+            {
+                "name": "CPE TV LA PAMPA",
+                "url": "https://stream.arcast.live/cpe/ngrp:cpe_all/playlist.m3u8",
+                "type": "HLS",
+                "icono": "https://pbs.twimg.com/profile_images/702081768405520384/FzPbHDMn_400x400.jpg"
+            },
+            {
+                "name": "TVCO GENERAL PICO",
+                "url": "https://smt-usr-edge01.sensa.com.ar/output/ARR/TVCOh/track_0_3000/playlist.m3u8",
+                "type": "HLS",
+                "icono": "https://www.corpico.com.ar/static/img/tvco-vivo.png"
+            },
+            {
+                "name": "SAN LUIS +",
+                "url": "https://stream.radiosmundiales.com:19360/sanluismas/sanluismas.m3u8",
+                "type": "HLS",
+                "icono": "https://static.wikia.nocookie.net/logopedia/images/3/35/San_Luis_%2B_%28Logo_2023%29.png/revision/latest?cb=20240627181044"
+            },
+         
+            {
+                "name": "CANAL 12 TUCUMAN",
+                "url": "https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8",
+                "type": "HLS",
+                "icono": "https://pbs.twimg.com/media/FDDBNt6WYAArZVM?format=jpg&name=4096x4096"
+            },
+            {
+                "name": "SOMOS AMBA",
+                "url": "http://liketv.pro:80/NovaBoxtv504/JWJNnMCeFU/17497.ts",
+                "type": "HLS",
+                "icono": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Logo_Canales_Somos_de_Cablevisi%C3%B3n.png"
+            },
+            {
+                "name": "EL DESTAPE",
+                "url": "http://m.mtd.llc:2082/eldestape/index_fkr.mpd",
+                "type": "CLEARKEY",
+                "icono": "https://i.ibb.co/yFbrg0L/eldestape.png",
+                "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=f4e509e988c595b2ebe01a53ae9f9f88&key=2e7e05d9053f97638edb6d5e8d791fd6",
+                "headers": {
+                    "Origin": "https://www.telecentroplay.com.ar",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                }
+				
+			}
+  ]
   },
   {
-    "name": "🇨🇱CANALES DE CHILE",
+    "name": "🇧🇷CANALES DE BRASIL",
     "samples": [
       {
-        "name": "CHILEVISION",
-        "icono": "https://i.ibb.co/B27gzhQd/R-3.png",
-        "url": "https://39osta28l0q8tvo4.tamalpsdrtd.lat/v3/director/VE1OTE5NDJiZTQ3NDUwLTNmOGEtODdkNC0yOTE5LWJjZTBhNmQ3/master.m3u8"
-      },
-      {
-        "name": "MEGA",
-        "url": "http://magmaplayer.com/stream/m3u8/BGR3KmL1Zy8kBGRhZGH2YwD3YwZkKmR3AQZjBD/hls/652.m3u8",
-        "icono": "https://i.ibb.co/kgdYmTbh/R-2.png",
+        "name": "SBT",
+        "url": "https://6836041ea1117.streamlock.net/cverde/cverde/chunklist_w721266791.m3u8",
+        "type": "HLS",
+        "icono": "https://i.postimg.cc/LsNzN35D/images-1.jpg",
         "headers": {
-          "X-Hash": "UZv9PYwTVFHicIW56nv6lhpXTOr6KMiuUg_428hLH_ZOI9zH9X23vK5cKHpE_qd060wOsTrCSvA-UWHIxKft01_tWIUzMPcno1R3VRmpjR_8Uwi5SR0bEJs9pbjoqRdCC60ojOqjT3B_woiTXhH3FlxnxtEdUtLn_d3T92bS-D0-PkvCquRGUgdwUJYb2JdG8VTlyNMkna_XkxATPAicPw",
-          "X-Did": "704b97090ad1fb5e",
-          "X-Version": "8/1.0.7",
-          "User-Agent": "Magma Player/8",
-          "Accept-Encoding": "gzip",
-          "Connection": "Keep-Alive"
+          "Referer": "https://embedtv-2.icu/",
+          "Origin": "https://embedtv-2.icu",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
         }
       },
-      {
-        "name": "EL TRECE",
-        "url": "http://magmaplayer.com/stream/m3u8/ZGHmKmZ2ZS8kBGRhZGH2YwD3YwZkKmR3AQZjBD/hls/360.m3u8",
-        "icono": "https://i.ibb.co/bgkRhzM9/canal-13-chile-2018-logo-8-FA6-D195-CE-seeklogo-com.png",
+{
+        "name": "BAND",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/77.m3u8",
+        "type": "HLS",
+        "icono": "https://i.postimg.cc/WzkPwCzX/download-43.jpg",
         "headers": {
-          "X-Hash": "UZv9PYwTVFHicIW56nv6lhpXTOr6KMiuUg_428hLH_ZOI9zH9X23vK5cKHpE_qd060wOsTrCSvA-UWHIxKft01_tWIUzMPcno1R3VRmpjR_8Uwi5SR0bEJs9pbjoqRdCC60ojOqjT3B_woiTXhH3FlxnxtEdUtLn_d3T92bS-D0-PkvCquRGUgdwUJYb2JdG8VTlyNMkna_XkxATPAicPw",
-          "X-Did": "704b97090ad1fb5e",
-          "X-Version": "8/1.0.7",
-          "User-Agent": "Magma Player/8",
-          "Accept-Encoding": "gzip",
-          "Connection": "Keep-Alive"
+          "Referer": "https://embedtv-2.icu/",
+          "Origin": "https://embedtv-2.icu",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
         }
       },
+
+		
       {
-        "name": "TV CHILE",
-        "url": "http://magmaplayer.com/stream/m3u8/AmxmKmx1BS8kBGRhZGH2YwD3YwZkKmR3AQZjBD/hls/958.m3u8",
-        "icono": "https://i.ibb.co/sJPckbgD/oYFto0V.png",
+        "name": "GLOBO SP",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/80.m3u8",
+        "type": "HLS",
+        "icono": "https://i.postimg.cc/NjxJvTL9/download-17.jpg",
         "headers": {
-          "X-Hash": "UZv9PYwTVFHicIW56nv6lhpXTOr6KMiuUg_428hLH_ZOI9zH9X23vK5cKHpE_qd060wOsTrCSvA-UWHIxKft01_tWIUzMPcno1R3VRmpjR_8Uwi5SR0bEJs9pbjoqRdCC60ojOqjT3B_woiTXhH3FlxnxtEdUtLn_d3T92bS-D0-PkvCquRGUgdwUJYb2JdG8VTlyNMkna_XkxATPAicPw",
-          "X-Did": "704b97090ad1fb5e",
-          "X-Version": "8/1.0.7",
-          "User-Agent": "Magma Player/8",
-          "Accept-Encoding": "gzip",
-          "Connection": "Keep-Alive"
+          "Referer": "https://embedcanaistv.com/",
+          "Origin": "https://embedcanaistv.com",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
         }
       },
+      
       {
-        "name": "TVN",
-        "icono": "https://i.ibb.co/qnw8XDw/Logotipo-de-Televisi-n-Nacional-de-Chile.png",
-        "url": "https://marine2.miplay.cl:443/tvnchile/tracks-v1a1/mono.m3u8"
-      },
-      {
-        "name": "LA RED",
-        "icono": "https://i.ibb.co/3Yf8pJg/La-Red-Logo-2021.png",
-        "url": "https://unlimited1-cl-isp.dps.live/lared/lared.smil/playlist.m3u8"
-      },
-      {
-        "name": "ANTOFAGASTA TV",
-        "icono": "https://i.ibb.co/MxSnqF3D/Logos-canales-150x80-03-300x160.png",
-        "url": "https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8"
-      },
-      {
-        "name": "CNN CHILE",
-        "icono": "https://i.ibb.co/znyk1NW/cnn.png",
-        "url": "https://jireh-6-hls-video-us-isp.dps.live/hls-video/lvcl5/cnn/cnn.smil/cnn/livestream1/chunks.m3u8?dpssid=55d2a33681917e2f59e1c5892457ff6b&sid=ba5t1l1xb21675155147673ace6c9b300&ndvc=0"
-      },
-      {
-        "name": "BIO BIO TV",
-        "icono": "https://i.ibb.co/gZ5BbRN9/radio-biobio-logo-dark.png",
-        "url": "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8?did=b21378984870673ace8b76a45"
-      },
-      {
-        "name": "PORTAL TV",
-        "icono": "https://i.ibb.co/PvpSWFpC/R-4.png",
-        "url": "https://panel.tvstream.cl:1936/8040/8040/playlist.m3u8"
-      },
-      {
-        "name": "STGO TV",
-        "icono": "https://i.ibb.co/G3ccB8xK/logo-Header.png",
-        "url": "https://stv4.janus.cl/playlist/stream.m3u8"
-      },
-      {
-        "name": "TELETRAK",
-        "icono": "https://i.ibb.co/WvX3zcC/teletrack.png",
-        "url": "https://teletraktv.janus.cl/playlist/stream.m3u8"
-      },
-      {
-        "name": "TV SENADO",
-        "icono": "https://i.ibb.co/SRbmPhb/channels4-profile.jpg",
-        "url": "https://janus-tv-ply.senado.cl/playlist/playlist.m3u8"
-      },
-      {
-        "name": "TVEX",
-        "icono": "https://i.ibb.co/MDdFmxd7/logo-tevex-nuevo-2.png",
-        "url": "https://v2.tustreaming.cl/tevex/index.m3u8"
-      },
-      {
-        "name": "UESTV",
-        "icono": "https://i.ibb.co/d0p2B9TG/logo-UESTV-1080x1055.png",
-        "url": "https://tls-cl.cdnz.cl/uestv/live/playlist.m3u8"
-      },
-      {
-        "name": "TERROR TV",
-        "icono": "https://i.ibb.co/1b8hm69/OIP-11.jpg",
-        "url": "https://tv.streaming-chile.com:19360/8140/8140.m3u8"
-      },
-      {
-        "name": "TVR",
-        "icono": "https://i.ibb.co/mrpXfL9m/R.png",
-        "url": "https://redirector.dps.live/hls/tvr/playlist.m3u8"
-      },
-      {
-        "name": "NUEVO TIEMPO",
-        "icono": "https://i.ibb.co/TMGJfpqN/Novo-Tempo-Logo-Vector-svg.png",
-        "url": "https://stream.live.novotempo.com/tv/smil:tvnuevotiempo.smil/playlist.m3u8"
-      },
-      {
-        "name": "CLICKTV",
-        "icono": "https://i.ibb.co/gZqHJMrp/clicktv.png",
-        "url": "https://v2.tustreaming.cl/clicktv/playlist.m3u8"
+        "name": "RECORD",
+        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/79.m3u8",
+        "type": "HLS",
+        "icono": "https://i.postimg.cc/GhCx32Wk/download-14.jpg",
+        "headers": {
+          "Referer": "https://embedtv-2.icu/",
+          "Origin": "https://embedtv-2.icu",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+        }
       }
-          ]
-  },
-  {
-    "name": "🇧🇴CANALES DE BOLIVIA",
-    "samples": [
-      {
-        "name": "BOLIVIA TV",
-        "icono": "https://i.ibb.co/S7cFTqXC/unnamed-1.png",
-        "url": "https://5ca9af4645e15.streamlock.net/boliviatv/videoboliviatv/playlist.m3u8"
-      },
-      {
-        "name": "BOLIVIA TV 2",
-        "icono": "https://i.ibb.co/S7cFTqXC/unnamed-1.png",
-        "url": "https://5ca3e84a76d30.streamlock.net/boliviatv2/videoboliviatv2/playlist.m3u8"
-      },
-      {
-        "name": "BOLIVISIÓN",
-        "icono": "https://i.ibb.co/VYsmY1by/R-2.png",
-        "url": "https://d3ew2cr4djta2j.cloudfront.net/index.m3u8"
-      },
-      {
-        "name": "ATB",
-        "icono": "https://i.postimg.cc/90mrPFYc/ATB-B.jpg",
-        "url": "http://186.121.206.197/live/daniel/index.m3u8"
-      },
-      {
-        "name": "CADENA A",
-        "icono": "https://i.ibb.co/DpLspVV/Cadena-A-Bolivia-en-VIVO-Online-en-Directo.png",
-        "url": "https://5fe2654d6127d.streamlock.net:443/cadenaa/videocadenaa/playlist.m3u8"
-      },
-      {
-        "name": "MEGA TV",
-        "icono": "https://i.ibb.co/TxqSrMpc/3d4uiZF.png",
-        "url": "https://ares.disfrutaenlared.com:1936/megatv/megatv/chunklist_w1565715443.m3u8"
-      },
-      {
-        "name": "RED ADVENIR",
-        "icono": "https://i.postimg.cc/KzyN2BxQ/advenr.jpg",
-        "url": "https://streamer1.streamhost.org/salive/GMIredadvenirm/chunklist_w911836582.m3u8"
-      }
+
   ]
   },
   {
@@ -1167,6 +1155,42 @@
         },
         "status": "ok"
       },
+		 {
+        "name": "FOX SPORTS 1 MX",
+        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oboxe53wyo/out/v1/f7892a9d706d419a846d738fa22ea33e/cenc.mpd",
+        "type": "CLEARKEY",
+        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=2fbdaa3bea0d0323ae011b318d1db716&key=8726ef7eaf5b9dce15fb6aa9f80bd53f",
+        "icono": "https://i.ibb.co/n8fh45XB/fox-sports-mexico-official-logo-1-by-carwashdumpsterboy-diul2ao-fullview.png"
+      },
+      {
+        "name": "FOX SPORTS 2 MX ",
+        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd",
+        "type": "CLEARKEY",
+        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=8836fb04d62dc64c9f8a39ef8640d5eb&key=d4f05ce56c5231b7cdf53455bea58621",
+        "icono": "https://i.ibb.co/RNpLj4w/Dise-o-sin-t-tulo-8.png"
+      },
+      {
+        "name": "FOX SPORTS 3 MX",
+        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wybgz0orr8/out/v1/2f6d1612abd44f5883917f8a585b955f/cenc.mpd",
+        "type": "CLEARKEY",
+        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=11c8c1c2ef0385cf1e64d44bb9c3a395&key=5769730ffbdc4b2fd8945929d9ace063",
+        "icono": "https://i.ibb.co/f0KqfQY/Dise-o-sin-t-tulo-9.png"
+      },
+      {
+        "name": "FOX DEPORTES",
+        "url": "https://live-news-manifest.tubi.video/live-news-manifest/csm/extlive/tubiprd01,Fox-Sports-Espanol2.m3u8",
+        "type": "CLEARKEY",
+        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=9f327d24c66fbd84e15ab5c9ead7c7a4&key=83837185529c0c4048f81386c2d36426",
+        "icono": "https://i.ibb.co/YBBb0NdH/s15377-ll-h15-ab.png"
+      },
+      {
+        "name": "FOX SPORTS PREMIUM MX",
+        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd",
+        "type": "CLEARKEY",
+        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=9f327d24c66fbd84e15ab5c9ead7c7a4&key=83837185529c0c4048f81386c2d36426",
+        "icono": "https://i.ibb.co/9V35PtY/Dise-o-sin-t-tulo-10.png"
+      },
+      
       {
         "number": 109,
         "name": "GOLF CHANNEL HD",
@@ -1925,7 +1949,34 @@
         },
         "status": "ok"
       }
+      ]
+      },
+  {
+    "name": "SONY CINEMAS",
+    "samples": [
+      {
+        "name": "SONY ONE EXITOS",
+        "icono": "https://i.postimg.cc/pX47JBKH/download-19.jpg",
+        "url": "https://240d7025e5434cb687148fff33611a9c.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-832-ES-SONYONEXITOS-LG_ES/playlist.m3u8"
+      },
 
+      {
+        "name": "SONY ONE HITS ACCIÓN",
+        "icono": "https://i.postimg.cc/pX47JBKH/download-19.jpg",
+        "url": "https://375132e20edd4ed0bbddadeefa5b652d.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-829-ES-SONYONEHITSACCIN-LG_ES/playlist.m3u8"
+      },
+
+        {
+        "name": "SONY ONE HITS ACCIÓN",
+        "icono": "https://i.postimg.cc/pX47JBKH/download-19.jpg",
+        "url": "https://375132e20edd4ed0bbddadeefa5b652d.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-829-ES-SONYONEHITSACCIN-LG_ES/playlist.m3u8"
+      },
+
+       {
+        "name": "CINE,SONY ONE SERIES COMEDIA",
+        "icono": "https://i.postimg.cc/pX47JBKH/download-19.jpg",
+        "url": "https://7bb2f486b8cd470296181dff19a115d0.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-830-ES-SONYONEHITSCOMEDIA-LG_ES/playlist.m3u8"
+      }
     ]
   },
   {
