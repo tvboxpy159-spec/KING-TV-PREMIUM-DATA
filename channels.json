@@ -1051,13 +1051,14 @@
         },
         "status": "ok"
       },
+      
       {
-        "number": 106,
-        "name": "ESPN 7 HD",
-        "callSign": "FOXSPORT2",
-        "id": "zBcxv9_i-yRUV5K_KUVvmQ",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/zBcxv9_i-yRUV5K_KUVvmQ?tags=CH_LOGO",
-        "mpd": "https://edge-live03-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2OTQyMzM2Iiwic2lwIjoiMTg2LjEyLjE4NC4yMzkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiI5MWUxNThjZGNiYTE4Njg4Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM0MiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.YZK8yoxg2huL_EkF1yQH-Munx7XvPo-ZjZUyAQCG6X58uRpnAsHGxL8NkNhsgWQbfpUMlDNURZBYpNTQ-4Ws7Q==/live/c7eds/FoxSports2_UY/SA_Live_dash_enc/FoxSports2_UY.mpd",
+        "number": 107,
+        "name": "ESPN 6 HD",
+        "callSign": "FOXSPORT3",
+        "id": "stPaOp7uRjk9fBMBh45VKg",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/stPaOp7uRjk9fBMBh45VKg?tags=CH_LOGO",
+        "mpd": "https://edge-live03-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2OTQyMzM2Iiwic2lwIjoiMTg2LjEyLjE4NC4yMzkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiI5MWUxNThjZGNiYTE4Njg4Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM0MiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.YZK8yoxg2huL_EkF1yQH-Munx7XvPo-ZjZUyAQCG6X58uRpnAsHGxL8NkNhsgWQbfpUMlDNURZBYpNTQ-4Ws7Q==/live/c7eds/FoxSports3_UY/SA_Live_dash_enc/FoxSports3_UY.mpd",
         "key": "fdac9b45f19959b848f498c8efe15d12:c2a6e7acabc370ef792ffacc5e2610a9",
         "headers": {
           "Origin": "https://portal.app.flow.com.py",
@@ -1066,13 +1067,13 @@
         },
         "status": "ok"
       },
-      {
-        "number": 107,
-        "name": "ESPN 6 HD",
-        "callSign": "FOXSPORT3",
-        "id": "stPaOp7uRjk9fBMBh45VKg",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/stPaOp7uRjk9fBMBh45VKg?tags=CH_LOGO",
-        "mpd": "https://edge-live03-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2OTQyMzM2Iiwic2lwIjoiMTg2LjEyLjE4NC4yMzkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiI5MWUxNThjZGNiYTE4Njg4Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM0MiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.YZK8yoxg2huL_EkF1yQH-Munx7XvPo-ZjZUyAQCG6X58uRpnAsHGxL8NkNhsgWQbfpUMlDNURZBYpNTQ-4Ws7Q==/live/c7eds/FoxSports3_UY/SA_Live_dash_enc/FoxSports3_UY.mpd",
+		{
+        "number": 106,
+        "name": "ESPN 7 HD",
+        "callSign": "FOXSPORT2",
+        "id": "zBcxv9_i-yRUV5K_KUVvmQ",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/zBcxv9_i-yRUV5K_KUVvmQ?tags=CH_LOGO",
+        "mpd": "https://edge-live03-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2OTQyMzM2Iiwic2lwIjoiMTg2LjEyLjE4NC4yMzkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiI5MWUxNThjZGNiYTE4Njg4Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM0MiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.YZK8yoxg2huL_EkF1yQH-Munx7XvPo-ZjZUyAQCG6X58uRpnAsHGxL8NkNhsgWQbfpUMlDNURZBYpNTQ-4Ws7Q==/live/c7eds/FoxSports2_UY/SA_Live_dash_enc/FoxSports2_UY.mpd",
         "key": "fdac9b45f19959b848f498c8efe15d12:c2a6e7acabc370ef792ffacc5e2610a9",
         "headers": {
           "Origin": "https://portal.app.flow.com.py",
@@ -1127,40 +1128,7 @@
         },
         "status": "ok"
       },
-		 {
-        "name": "FOX SPORTS 1 MX",
-        "mpd": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oboxe53wyo/out/v1/f7892a9d706d419a846d738fa22ea33e/cenc.mpd",
-        "key": "2fbdaa3bea0d0323ae011b318d1db716:8726ef7eaf5b9dce15fb6aa9f80bd53f",
-        "logo": "https://i.ibb.co/n8fh45XB/fox-sports-mexico-official-logo-1-by-carwashdumpsterboy-diul2ao-fullview.png"
-      },
-      {
-        "name": "FOX SPORTS 2 MX ",
-        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd",
-        "type": "CLEARKEY",
-        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=8836fb04d62dc64c9f8a39ef8640d5eb&key=d4f05ce56c5231b7cdf53455bea58621",
-        "icono": "https://i.ibb.co/RNpLj4w/Dise-o-sin-t-tulo-8.png"
-      },
-      {
-        "name": "FOX SPORTS 3 MX",
-        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wybgz0orr8/out/v1/2f6d1612abd44f5883917f8a585b955f/cenc.mpd",
-        "type": "CLEARKEY",
-        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=11c8c1c2ef0385cf1e64d44bb9c3a395&key=5769730ffbdc4b2fd8945929d9ace063",
-        "icono": "https://i.ibb.co/f0KqfQY/Dise-o-sin-t-tulo-9.png"
-      },
-      {
-        "name": "FOX DEPORTES",
-        "url": "https://live-news-manifest.tubi.video/live-news-manifest/csm/extlive/tubiprd01,Fox-Sports-Espanol2.m3u8",
-        "type": "CLEARKEY",
-        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=9f327d24c66fbd84e15ab5c9ead7c7a4&key=83837185529c0c4048f81386c2d36426",
-        "icono": "https://i.ibb.co/YBBb0NdH/s15377-ll-h15-ab.png"
-      },
-      {
-        "name": "FOX SPORTS PREMIUM MX",
-        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd",
-        "type": "CLEARKEY",
-        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=9f327d24c66fbd84e15ab5c9ead7c7a4&key=83837185529c0c4048f81386c2d36426",
-        "icono": "https://i.ibb.co/9V35PtY/Dise-o-sin-t-tulo-10.png"
-      },
+	
       
       {
         "number": 109,
@@ -1294,6 +1262,107 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         "status": "ok"
+      }
+		 ]
+  },
+  {
+    "name": "⚽ DEPORTES BRASIL",
+    
+    "samples": [
+      {
+        "name": "PREMIERE CLUBES ADAPTATIVO",
+        
+        "icono": "https://embedtv.digital/assets/images/premiere.png"
+       "mpd": "https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd",
+        "key": "fa38aaa865a57eda7c77444697ba8ed3:56b79c1782b30e6b6fc973b0e8fd4104",
+        "headers": {
+          "Origin": "https://www.primevideo.com",
+          "Referer": "https://www.primevideo.com/",
+          "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+        },
+
+       {
+        "name": "PREMIERE CLUBES 2 ADAPTATIVO",
+         "icono": "https://embedtv.digital/assets/images/premiere.png"
+       "mpd": "https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd",
+        "key": "fa38aaa865a57eda7c77444697ba8ed3:56b79c1782b30e6b6fc973b0e8fd4104",
+        "headers": {
+          "Origin": "https://www.primevideo.com",
+          "Referer": "https://www.primevideo.com/",
+          "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+        },
+
+       {
+        "name": "PREMIERE CLUBES 3 ADAPTATIVO",
+        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/dash/enc/8ci7l7dt0d/out/v1/98fe69f2cdc041388004305e63353268/cenc.mpd",
+        "type": "CLEARKEY",
+        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=9547f9aead1237c8a3b1bf0a91ed9995&key=534fab4541fef31921dd970c65d51848",
+        "icono": "https://embedtv.digital/assets/images/premiere.png"
+      },
+
+       {
+        "name": "PREMIERE CLUBES 4 ADAPTATIVO",
+        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/dash/enc/zytzybatcd/out/v1/4e59aa00f6784bb98170741d40b33e3e/cenc.mpd",
+        "type": "CLEARKEY",
+        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=ce5d18ffd68650affce1985201983ab7&key=397c64e42507d95e5460830918c22a98",
+        "icono": "https://embedtv.digital/assets/images/premiere.png"
+      },
+
+ {
+        "name": "PREMIERE CLUBES 5 ADAPTATIVO",
+        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/dash/enc/j4y12ucrx0/out/v1/9135597c4400465e9e752dc32de587fd/cenc.mpd",
+        "type": "CLEARKEY",
+        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=d5a3ac0b892bfccdf352b6def9cb2764&key=ac0936acc0036fad2273efaa42b1fafd",
+        "icono": "https://embedtv.digital/assets/images/premiere.png"
+      },
+
+       {
+        "name": "PREMIERE CLUBES 6 ADAPTATIVO",
+        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/dash/enc/cydwktwhqj/out/v1/c6e2919fe4e04a73935691f8284a4afe/cenc.mpd",
+        "type": "CLEARKEY",
+        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=05cedc366ce4ec735ee4b33fcefbf01f&key=475d6dd40eaba6896e02b26a6cf34d95",
+        "icono": "https://embedtv.digital/assets/images/premiere.png"
+      },
+      
+ {
+        "name": "PREMIERE CLUBES 7 ADAPTATIVO",
+        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/dash/enc/wczqphrl5k/out/v1/7a20b4be236a4a9484fdf5cdfcbe79d5/cenc.mpd",
+        "type": "CLEARKEY",
+        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=7ce96e01eee54fb77e5cc4e7b753d6b0&key=184f94303d3357b9a7381ccdeee9b611",
+        "icono": "https://embedtv.digital/assets/images/premiere.png"
+      },
+
+       {
+        "name": "PREMIERE CLUBES 8 ADAPTATIVO",
+        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/dash/enc/dabubydklo/out/v1/c272f10312ac4e81bcf2183509703dd1/cenc.mpd",
+        "type": "CLEARKEY",
+        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=7ba384f9d983c731ab1e3702c16e2faf&key=f28adca4375e8a041fd22aef26440009",
+        "icono": "https://embedtv.digital/assets/images/premiere.png"
+      },
+
+ {
+        "name": "SPORTV 1 ADAPTATIVO",
+        "url": "https://m3ukodi.com/php/clearkey_hextobase64/results.php?keyid%5B%5D=2245f48a5998442f835099d30f2e0305&key%5B%5D=f48f6ce816fe86d8c10587e9a7e927a3",
+        "type": "CLEARKEY",
+        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=2245f48a5998442f835099d30f2e0305&key=f48f6ce816fe86d8c10587e9a7e927a3",
+        "icono": "https://i.postimg.cc/L4PGjPJG/download-18.jpg"
+      },
+
+       {
+        "name": "SPORTV 2 ADAPTATIVO",
+        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/dash/enc/dabubydklo/out/v1/c272f10312ac4e81bcf2183509703dd1/cenc.mpd",
+        "type": "CLEARKEY",
+        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=7ba384f9d983c731ab1e3702c16e2faf&key=f28adca4375e8a041fd22aef26440009",
+        "icono": "https://i.postimg.cc/L4PGjPJG/download-18.jpg"
+      },
+
+      
+       {
+        "name": "SPORTV 3 ADAPTATIVO",
+        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/dash/enc/dabubydklo/out/v1/c272f10312ac4e81bcf2183509703dd1/cenc.mpd",
+        "type": "CLEARKEY",
+        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=7ba384f9d983c731ab1e3702c16e2faf&key=f28adca4375e8a041fd22aef26440009",
+        "icono": "https://i.postimg.cc/L4PGjPJG/download-18.jpg"
       }
       
     ]
