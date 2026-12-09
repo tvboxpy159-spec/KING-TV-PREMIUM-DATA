@@ -676,6 +676,131 @@
         },
         "status": "ok"
       }
+    ]
+  },
+  {
+    "name": "🇨🇱CANALES DE CHILE",
+    "samples": [
+      {
+        "name": "CHILEVISION",
+        "icono": "https://i.ibb.co/B27gzhQd/R-3.png",
+        "url": "https://39osta28l0q8tvo4.tamalpsdrtd.lat/v3/director/VE1OTE5NDJiZTQ3NDUwLTNmOGEtODdkNC0yOTE5LWJjZTBhNmQ3/master.m3u8"
+      },
+      {
+        "name": "MEGA",
+        "url": "http://magmaplayer.com/stream/m3u8/BGR3KmL1Zy8kBGRhZGH2YwD3YwZkKmR3AQZjBD/hls/652.m3u8",
+        "icono": "https://i.ibb.co/kgdYmTbh/R-2.png",
+        "headers": {
+          "X-Hash": "UZv9PYwTVFHicIW56nv6lhpXTOr6KMiuUg_428hLH_ZOI9zH9X23vK5cKHpE_qd060wOsTrCSvA-UWHIxKft01_tWIUzMPcno1R3VRmpjR_8Uwi5SR0bEJs9pbjoqRdCC60ojOqjT3B_woiTXhH3FlxnxtEdUtLn_d3T92bS-D0-PkvCquRGUgdwUJYb2JdG8VTlyNMkna_XkxATPAicPw",
+          "X-Did": "704b97090ad1fb5e",
+          "X-Version": "8/1.0.7",
+          "User-Agent": "Magma Player/8",
+          "Accept-Encoding": "gzip",
+          "Connection": "Keep-Alive"
+        }
+      },
+      {
+        "name": "EL TRECE",
+        "url": "http://magmaplayer.com/stream/m3u8/ZGHmKmZ2ZS8kBGRhZGH2YwD3YwZkKmR3AQZjBD/hls/360.m3u8",
+        "icono": "https://i.ibb.co/bgkRhzM9/canal-13-chile-2018-logo-8-FA6-D195-CE-seeklogo-com.png",
+        "headers": {
+          "X-Hash": "UZv9PYwTVFHicIW56nv6lhpXTOr6KMiuUg_428hLH_ZOI9zH9X23vK5cKHpE_qd060wOsTrCSvA-UWHIxKft01_tWIUzMPcno1R3VRmpjR_8Uwi5SR0bEJs9pbjoqRdCC60ojOqjT3B_woiTXhH3FlxnxtEdUtLn_d3T92bS-D0-PkvCquRGUgdwUJYb2JdG8VTlyNMkna_XkxATPAicPw",
+          "X-Did": "704b97090ad1fb5e",
+          "X-Version": "8/1.0.7",
+          "User-Agent": "Magma Player/8",
+          "Accept-Encoding": "gzip",
+          "Connection": "Keep-Alive"
+        }
+      },
+      {
+        "name": "TV CHILE",
+        "url": "http://magmaplayer.com/stream/m3u8/AmxmKmx1BS8kBGRhZGH2YwD3YwZkKmR3AQZjBD/hls/958.m3u8",
+        "icono": "https://i.ibb.co/sJPckbgD/oYFto0V.png",
+        "headers": {
+          "X-Hash": "UZv9PYwTVFHicIW56nv6lhpXTOr6KMiuUg_428hLH_ZOI9zH9X23vK5cKHpE_qd060wOsTrCSvA-UWHIxKft01_tWIUzMPcno1R3VRmpjR_8Uwi5SR0bEJs9pbjoqRdCC60ojOqjT3B_woiTXhH3FlxnxtEdUtLn_d3T92bS-D0-PkvCquRGUgdwUJYb2JdG8VTlyNMkna_XkxATPAicPw",
+          "X-Did": "704b97090ad1fb5e",
+          "X-Version": "8/1.0.7",
+          "User-Agent": "Magma Player/8",
+          "Accept-Encoding": "gzip",
+          "Connection": "Keep-Alive"
+        }
+      },
+      {
+        "name": "TVN",
+        "icono": "https://i.ibb.co/qnw8XDw/Logotipo-de-Televisi-n-Nacional-de-Chile.png",
+        "url": "https://marine2.miplay.cl:443/tvnchile/tracks-v1a1/mono.m3u8"
+      },
+      {
+        "name": "LA RED",
+        "icono": "https://i.ibb.co/3Yf8pJg/La-Red-Logo-2021.png",
+        "url": "https://unlimited1-cl-isp.dps.live/lared/lared.smil/playlist.m3u8"
+      },
+      {
+        "name": "ANTOFAGASTA TV",
+        "icono": "https://i.ibb.co/MxSnqF3D/Logos-canales-150x80-03-300x160.png",
+        "url": "https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8"
+      },
+      {
+        "name": "CNN CHILE",
+        "icono": "https://i.ibb.co/znyk1NW/cnn.png",
+        "url": "https://jireh-6-hls-video-us-isp.dps.live/hls-video/lvcl5/cnn/cnn.smil/cnn/livestream1/chunks.m3u8?dpssid=55d2a33681917e2f59e1c5892457ff6b&sid=ba5t1l1xb21675155147673ace6c9b300&ndvc=0"
+      },
+      {
+        "name": "BIO BIO TV",
+        "icono": "https://i.ibb.co/gZ5BbRN9/radio-biobio-logo-dark.png",
+        "url": "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8?did=b21378984870673ace8b76a45"
+      },
+      {
+        "name": "PORTAL TV",
+        "icono": "https://i.ibb.co/PvpSWFpC/R-4.png",
+        "url": "https://panel.tvstream.cl:1936/8040/8040/playlist.m3u8"
+      },
+      {
+        "name": "STGO TV",
+        "icono": "https://i.ibb.co/G3ccB8xK/logo-Header.png",
+        "url": "https://stv4.janus.cl/playlist/stream.m3u8"
+      },
+      {
+        "name": "TELETRAK",
+        "icono": "https://i.ibb.co/WvX3zcC/teletrack.png",
+        "url": "https://teletraktv.janus.cl/playlist/stream.m3u8"
+      },
+      {
+        "name": "TV SENADO",
+        "icono": "https://i.ibb.co/SRbmPhb/channels4-profile.jpg",
+        "url": "https://janus-tv-ply.senado.cl/playlist/playlist.m3u8"
+      },
+      {
+        "name": "TVEX",
+        "icono": "https://i.ibb.co/MDdFmxd7/logo-tevex-nuevo-2.png",
+        "url": "https://v2.tustreaming.cl/tevex/index.m3u8"
+      },
+      {
+        "name": "UESTV",
+        "icono": "https://i.ibb.co/d0p2B9TG/logo-UESTV-1080x1055.png",
+        "url": "https://tls-cl.cdnz.cl/uestv/live/playlist.m3u8"
+      },
+      {
+        "name": "TERROR TV",
+        "icono": "https://i.ibb.co/1b8hm69/OIP-11.jpg",
+        "url": "https://tv.streaming-chile.com:19360/8140/8140.m3u8"
+      },
+      {
+        "name": "TVR",
+        "icono": "https://i.ibb.co/mrpXfL9m/R.png",
+        "url": "https://redirector.dps.live/hls/tvr/playlist.m3u8"
+      },
+      {
+        "name": "NUEVO TIEMPO",
+        "icono": "https://i.ibb.co/TMGJfpqN/Novo-Tempo-Logo-Vector-svg.png",
+        "url": "https://stream.live.novotempo.com/tv/smil:tvnuevotiempo.smil/playlist.m3u8"
+      },
+      {
+        "name": "CLICKTV",
+        "icono": "https://i.ibb.co/gZqHJMrp/clicktv.png",
+        "url": "https://v2.tustreaming.cl/clicktv/playlist.m3u8"
+      }
+      
   ]
   },
   {
