@@ -684,19 +684,6 @@
         "name": "INTERIOR DE ARGENTINA ​🇦🇷",
         "samples": [
            
-			 {
-                "name": "LATINA AR",
-                "url": "https://stmvideo6.livecastv.com/latina/latina/playlist.m3u8",
-                "type": "CLEARKEY",
-                "icono": "https://i.postimg.cc/Pq87bCYP/download-22.png",
-                "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=dde29700ee0423e1afe3828c6f251295&key=1928b62bc191bd26c357137d7d909868",
-                "headers": {
-                    "Origin": "https://web.app.flow.com.ar",
-                    "Referer": "https://web.app.flow.com.ar/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-			
 		
             {
                 "name": "13 Max Televisi\\u00f3n",
@@ -878,24 +865,9 @@
                 "url": "https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8",
                 "type": "HLS",
                 "icono": "https://pbs.twimg.com/media/FDDBNt6WYAArZVM?format=jpg&name=4096x4096"
-            },
-            {
-                "name": "SOMOS AMBA",
-                "url": "http://liketv.pro:80/NovaBoxtv504/JWJNnMCeFU/17497.ts",
-                "type": "HLS",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Logo_Canales_Somos_de_Cablevisi%C3%B3n.png"
-            },
-            {
-                "name": "EL DESTAPE",
-                "url": "http://m.mtd.llc:2082/eldestape/index_fkr.mpd",
-                "type": "CLEARKEY",
-                "icono": "https://i.ibb.co/yFbrg0L/eldestape.png",
-                "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=f4e509e988c595b2ebe01a53ae9f9f88&key=2e7e05d9053f97638edb6d5e8d791fd6",
-                "headers": {
-                    "Origin": "https://www.telecentroplay.com.ar",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                }
-				
+            }
+           
+           
 			}
   ]
   },
