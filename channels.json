@@ -2506,8 +2506,11 @@
       "User-Agent": "Magma Player/10",
       "Accept-Encoding": "gzip",
       "Connection": "Keep-Alive"
+        "Host": "tv.m3uts.xyz"
+      "conecction": "Keep-Alive"
     }
   }
+
     ]
   }
 ]
