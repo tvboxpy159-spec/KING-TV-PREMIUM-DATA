@@ -2496,19 +2496,17 @@
     "name": "⏰24/7 FULL",
     "samples": [ 
   {
-    "name": "DRAGON BALL SUPER",
-    "url": "http://tv.m3uts.xyz/stream/secure/WlYZl8IvyM9KRyB0/305.m3u8",
-    "icono": "https://i.postimg.cc/R0jn22RF/images-(31).png",
-    "headers": {
-      "X-Hash": "BwBXQGUpMR3PQE6_NXhkxLmj8YTI8GZWix3LYiH8xx8xmjcPzU4jpbahkIOQCPZoLodq6gtXGjzBWP-dmvscydEZHmTZsW8CdGW_aAf4GjKAIzn9v-bfxgLngba0jHAjzSYr_hHLGuzSGy7X8yXXYxlWVE142v2dD4sSrMHgitUKhUZm7Br02wKE4bt5gAvxgPR-T_pnsP-QMVRb_Pep5pVDC9pGPuXroJucZ0f-ZU0Buf0qKxoE54D79XAfTjZxh6AZANCJrrMbN9G2yiAtUcydu036x-3a8RHdmuVQ0yC3f4TrWT1gHJlSO0XpaPpFdvzcvt8FCdnxPTJBykH90Nh42pksE8Riw56ZnUTpqZq43DBrhvXav8cPCAym7bF2X_meQooTepAct_WvcjaDbHukKmSfRNmGQUTSEMQ8okEvVsxp1bdz9u9NmKwNgU3ZwjRfAM_42yV1nFkyMkLrL1j2NB0cq_ZilVMGpTKjkEdRNH7cC6Ren968iV0Pb1MBGeGQhOZDM65Kmcg42A6H2o8l-EDj61rfFsVsy8D4sqoP-9eTvqeJt0KTlAMDz_RPj9kDLz0VHMzxEIS0X-RWLg",
-      "X-Did": "3db485a932e81c10",
-      "X-App": "ps",
-      "X-Version": "10/1.0.9",
-      "User-Agent": "Magma Player/10",
-      "Accept-Encoding": "gzip",
-      "Connection": "Keep-Alive"
-        "Host": "tv.m3uts.xyz"
-      "conecction": "Keep-Alive"
+       "name": "AMERICA",
+        "url": "http://magmaplayer.com/stream/m3u8/BGNkKmZ1KmR2BP4lAQZhZGt0YwR3Ay8kAmDmZQZ/hls/35.m3u8",
+        "icono": "https://i.ibb.co/P6Xz8Jc/Am-rica-Televisi-n-svg.png",
+        "headers": {
+          "X-Hash": "UZv9PYwTVFHicIW56nv6lhpXTOr6KMiuUg_428hLH_ZOI9zH9X23vK5cKHpE_qd060wOsTrCSvA-UWHIxKft01_tWIUzMPcno1R3VRmpjR_8Uwi5SR0bEJs9pbjoqRdCC60ojOqjT3B_woiTXhH3FlxnxtEdUtLn_d3T92bS-D0-PkvCquRGUgdwUJYb2JdG8VTlyNMkna_XkxATPAicPw",
+          "X-Did": "704b97090ad1fb5e",
+          "X-Version": "10/1.0.9",
+          "User-Agent": "Magma Player/10",
+          "Accept-Encoding": "gzip",
+          "Connection": "Keep-Alive"
+     
     }
   }
 
