@@ -1272,100 +1272,31 @@
       {
         "name": "PREMIERE CLUBES ADAPTATIVO",
         
-        "icono": "https://embedtv.digital/assets/images/premiere.png"
+        "icono": "https://embedtv.digital/assets/images/premiere.png",
        "mpd": "https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd",
         "key": "fa38aaa865a57eda7c77444697ba8ed3:56b79c1782b30e6b6fc973b0e8fd4104",
         "headers": {
           "Origin": "https://www.primevideo.com",
           "Referer": "https://www.primevideo.com/",
           "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-        },
+          },
+        "status": "ok"
+      },
 
        {
         "name": "PREMIERE CLUBES 2 ADAPTATIVO",
-         "icono": "https://embedtv.digital/assets/images/premiere.png"
+         "icono": "https://embedtv.digital/assets/images/premiere.png",
        "mpd": "https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd",
         "key": "fa38aaa865a57eda7c77444697ba8ed3:56b79c1782b30e6b6fc973b0e8fd4104",
         "headers": {
           "Origin": "https://www.primevideo.com",
           "Referer": "https://www.primevideo.com/",
           "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-        },
-
-       {
-        "name": "PREMIERE CLUBES 3 ADAPTATIVO",
-        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/dash/enc/8ci7l7dt0d/out/v1/98fe69f2cdc041388004305e63353268/cenc.mpd",
-        "type": "CLEARKEY",
-        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=9547f9aead1237c8a3b1bf0a91ed9995&key=534fab4541fef31921dd970c65d51848",
-        "icono": "https://embedtv.digital/assets/images/premiere.png"
-      },
-
-       {
-        "name": "PREMIERE CLUBES 4 ADAPTATIVO",
-        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/dash/enc/zytzybatcd/out/v1/4e59aa00f6784bb98170741d40b33e3e/cenc.mpd",
-        "type": "CLEARKEY",
-        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=ce5d18ffd68650affce1985201983ab7&key=397c64e42507d95e5460830918c22a98",
-        "icono": "https://embedtv.digital/assets/images/premiere.png"
-      },
-
- {
-        "name": "PREMIERE CLUBES 5 ADAPTATIVO",
-        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/dash/enc/j4y12ucrx0/out/v1/9135597c4400465e9e752dc32de587fd/cenc.mpd",
-        "type": "CLEARKEY",
-        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=d5a3ac0b892bfccdf352b6def9cb2764&key=ac0936acc0036fad2273efaa42b1fafd",
-        "icono": "https://embedtv.digital/assets/images/premiere.png"
-      },
-
-       {
-        "name": "PREMIERE CLUBES 6 ADAPTATIVO",
-        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/dash/enc/cydwktwhqj/out/v1/c6e2919fe4e04a73935691f8284a4afe/cenc.mpd",
-        "type": "CLEARKEY",
-        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=05cedc366ce4ec735ee4b33fcefbf01f&key=475d6dd40eaba6896e02b26a6cf34d95",
-        "icono": "https://embedtv.digital/assets/images/premiere.png"
-      },
-      
- {
-        "name": "PREMIERE CLUBES 7 ADAPTATIVO",
-        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/dash/enc/wczqphrl5k/out/v1/7a20b4be236a4a9484fdf5cdfcbe79d5/cenc.mpd",
-        "type": "CLEARKEY",
-        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=7ce96e01eee54fb77e5cc4e7b753d6b0&key=184f94303d3357b9a7381ccdeee9b611",
-        "icono": "https://embedtv.digital/assets/images/premiere.png"
-      },
-
-       {
-        "name": "PREMIERE CLUBES 8 ADAPTATIVO",
-        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/dash/enc/dabubydklo/out/v1/c272f10312ac4e81bcf2183509703dd1/cenc.mpd",
-        "type": "CLEARKEY",
-        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=7ba384f9d983c731ab1e3702c16e2faf&key=f28adca4375e8a041fd22aef26440009",
-        "icono": "https://embedtv.digital/assets/images/premiere.png"
-      },
-
- {
-        "name": "SPORTV 1 ADAPTATIVO",
-        "url": "https://m3ukodi.com/php/clearkey_hextobase64/results.php?keyid%5B%5D=2245f48a5998442f835099d30f2e0305&key%5B%5D=f48f6ce816fe86d8c10587e9a7e927a3",
-        "type": "CLEARKEY",
-        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=2245f48a5998442f835099d30f2e0305&key=f48f6ce816fe86d8c10587e9a7e927a3",
-        "icono": "https://i.postimg.cc/L4PGjPJG/download-18.jpg"
-      },
-
-       {
-        "name": "SPORTV 2 ADAPTATIVO",
-        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/dash/enc/dabubydklo/out/v1/c272f10312ac4e81bcf2183509703dd1/cenc.mpd",
-        "type": "CLEARKEY",
-        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=7ba384f9d983c731ab1e3702c16e2faf&key=f28adca4375e8a041fd22aef26440009",
-        "icono": "https://i.postimg.cc/L4PGjPJG/download-18.jpg"
-      },
-
-      
-       {
-        "name": "SPORTV 3 ADAPTATIVO",
-        "url": "https://ottb.live.cf.ww.aiv-cdn.net/iad-nitro/live/dash/enc/dabubydklo/out/v1/c272f10312ac4e81bcf2183509703dd1/cenc.mpd",
-        "type": "CLEARKEY",
-        "drm_license_uri": "https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=7ba384f9d983c731ab1e3702c16e2faf&key=f28adca4375e8a041fd22aef26440009",
-        "icono": "https://i.postimg.cc/L4PGjPJG/download-18.jpg"
-         },
+          },
         "status": "ok"
       }
+
+   
       
     ]
   },
