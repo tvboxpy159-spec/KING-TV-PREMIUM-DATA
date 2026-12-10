@@ -794,7 +794,58 @@
   {
     "name": "🇵🇾PARAGUAY INTERIOR",
     "samples": [
-      {
+        {
+          "name": "HEI NOW",
+          "image": "https://i.imgur.com/oMHiGRN.png",
+          "url": "https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion"
+        },
+        {
+          "name": "E40",
+          "image": "https://i.ibb.co/jz9XkvP/e40.png",
+          "url": "https://rds3gen.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion"
+        },
+		  {
+          "name": "TV CHAQUEÑA",
+          "image": "https://i.postimg.cc/wTZxC8bG/tv-chaquena.png",
+          "url": "https://rds3gen.desdeparaguay.net/tvchaquena/tvchaquena/playlist.m3u8"
+        },
+		 {
+          "name": "TVAIRE CORONEL OVIEDO",
+          "image": "https://i.postimg.cc/LX4WNDTj/tva.png",
+          "url": "https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8"
+        },
+ {
+          "name": "CÁRITAS TV",
+          "image": "https://i.postimg.cc/P5nLVXQ2/caritas-tv.png",
+          "url": "https://rds3gen.desdeparaguay.net/caritastv/caritastv/chunklist.m3u8"
+        },
+
+        {
+          "name": "BRUNO MASI TV",
+          "image": "https://i.ibb.co/pK5SNMT/bruno-masi-tv.png",
+          "url": "https://rds3gen.desdeparaguay.net/brunomasitv/brunomasitv/playlist.m3u8"
+        },
+		{
+          "name": "FARRA TV",
+          "image": "https://i.imgur.com/bXWzstH.png",
+          "url": "https://stream.farra.com.py/live/farra_low.m3u8"
+        },
+
+
+
+
+
+
+
+
+
+
+
+
+		
+		
+		
+		{
         "number": 281,
         "name": "ÑANDEPORTETEPE TV",
         "callSign": "ÑANDEPORTETEPE TV",
@@ -1205,7 +1256,32 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         "status": "ok"
-      }
+      },
+		{
+          "name": "REDE MINAS BR",
+          "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/chunklist_w115990305_b2771072.m3u8",
+          "image": "https://i.postimg.cc/85wczdN9/download-32.png"
+        },
+		 {
+          "name": "TV MAIS BR",
+          "url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8",
+          "image": "https://i.postimg.cc/tRwytvSP/download-70.jpg"
+        },
+		     {
+          "name": "TV BRASIL",
+          "url": "https://tvbrasil-stream.ebc.com.br/index.m3u8",
+          "image": "https://i.postimg.cc/65x9SxzP/TVBRASIL.png"
+        },
+        {
+          "name": "TV CULTURA",
+          "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
+          "image": "https://m.media-amazon.com/images/I/51yXxzQXi1L.png"
+        },
+        {
+          "name": "TV CULTURAL FAST",
+          "url": "https://jmp2.uk/plu-62e010e6cd663f0007e57dc8.m3u8",
+          "image": "https://images.pluto.tv/channels/62e010e6cd663f0007e57dc8/colorLogoSVG.svg"
+        }
 
              ]
   },
@@ -2097,7 +2173,85 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         "status": "ok"
-      }
+      },
+
+{
+          "name": "TYC SPORTS FAN",
+          "image": "https://freecast.com/_next/image?url=https%3A%2F%2Fd3e3bui7xn67l.cloudfront.net%2Fcms_media%2Fmedia%2Flive%2Fchannel%2Ff9ed6770-e2fe-4147-81f6-a083cf6390d4-1771856213.119908.256x256.jpg&w=128&q=75",
+          "url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8"
+        },
+        {
+          "name": "CHILEVISION DEPORTES (SOLO CHILE)",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdPHoAXsb35yNW6Z-R7Z7t_g7PzsgWr8rD_ZmcqQetQA&s=10",
+          "url": "https://redirector.dps.live/hls/chvdeportes/playlist.m3u8"
+        },
+        {
+          "name": "PLUTO TV FUTBOL",
+          "image": "https://images.pluto.tv/channels/63c6e37e636b7e0007ccb635/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-63c6e37e636b7e0007ccb635.m3u8"
+        },
+        {
+          "name": "PLUTO TV DEPORTES",
+          "image": "https://images.pluto.tv/channels/5dcde07af1c85b0009b18651/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-5dcde07af1c85b0009b18651.m3u8"
+        },
+        {
+          "name": "BEIN SPORTS Ñ",
+          "image": "https://i.imgur.com/J5aurrb.png",
+          "url": "https://la18hd.su/vivo/canales.php?stream=beinsportes",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 15; sdk_gphone64_x86_64 Build/AE3A.240806.043; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/124.0.6367.219 Mobile Safari/537.36",
+            "Referer": "https://la18hd.su/vivo/canales.php?stream=beinsportes",
+            "Origin": "https://la18hd.su"
+          }
+        },
+        {
+          "name": "BEIN SPORTS XTRA Ñ",
+          "image": "https://i.imgur.com/V562tpO.png",
+          "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
+        },
+
+		{
+          "name": "Rally Tv",
+          "image": "https://i.ibb.co/r1gcP2y/image.png",
+          "url": "https://dv1e2nq0r4g7p.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n8rallqdrsy49/playlist.m3u8",
+          "type": "hls"
+        },
+
+		{
+          "name": "Nascar",
+          "image": "https://i.ibb.co/200mKsrT/image.png",
+          "url": "https://amg00115-amg00115c1-nascar-northamerica-6927.playouts.now.amagi.tv/playlist.m3u8",
+          "type": "hls"
+        },
+		 {
+          "name": "Speed Sport",
+          "image": "https://i.ibb.co/RpXS2q5Y/image.png",
+          "url": "https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8",
+          "type": "hls"
+        },
+		  {
+          "name": "GE TV",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Logo_GE_TV.svg/960px-Logo_GE_TV.svg.png",
+          "url": "https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+          }
+        },
+		{
+          "name": "TENNIS CHANNEL",
+          "image": "https://i.imgur.com/tsljAnY.png",
+          "url": "https://jmp2.uk/plu-6870c9333ffa5e0c914e9205.m3u8"
+        },
+
+
+
+
+
+
+
+
+		
 ]
   },
   {
@@ -2679,138 +2833,8 @@
         "status": "ok"
       }
 
-]
-  },
-  {
-    "name": "❤️ NOVELAS SOLO PERSONAL",
-    "samples": [
-      {
-        "number": 70,
-        "name": "CANAL DE LAS ESTRELLAS",
-        "callSign": "ESTRELLAS",
-        "id": "_kgmFqamO2LVQh4NrsRpjA",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/_kgmFqamO2LVQh4NrsRpjA?tags=CH_LOGO",
-        "mpd": "https://cdn-py.cvattv.com.ar/live/c6eds/Canal_de_las_estrellas/SA_Live_dash_enc/Canal_de_las_estrellas.mpd",
-        "key": "de5029988df5bb682986df4fb5ed3e70:0170fc52a8dc136055e0cfd0a77d5761",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 71,
-        "name": "TELEMUNDO HD",
-        "callSign": "TELEMUNDOH",
-        "id": "TuOPfNE6Hir1JE4yflHx1A",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/TuOPfNE6Hir1JE4yflHx1A?tags=CH_LOGO",
-        "mpd": "https://cdn-py.cvattv.com.ar/live/c7eds/Telemundo_HD/SA_Live_dash_enc/Telemundo_HD.mpd",
-        "key": "8f1780497a311eb5e38ea03085888c47:0dbdebc8d5336c970ac8c904e9bcd034",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 72,
-        "name": "PASIONES",
-        "callSign": "PASIONES",
-        "id": "UXOPMKA8jylVCKBQUsufyw",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/UXOPMKA8jylVCKBQUsufyw?tags=CH_LOGO",
-        "mpd": "https://cdn-py.cvattv.com.ar/live/c7eds/Pasiones/SA_Live_dash_enc/Pasiones.mpd",
-        "key": "dcf5f8c4d5b8d1f68a68dbe8a5c8d490:b888f5f0c1cc6e097a67a56c25e2f490",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 73,
-        "name": "TNT NOVELAS",
-        "callSign": "TNTNOVELAS",
-        "id": "NHkxUfsgs3z-DC1t0Jf2mA",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/NHkxUfsgs3z-DC1t0Jf2mA?tags=CH_LOGO",
-        "mpd": "https://cdn-py.cvattv.com.ar/out/v1/TNT_NOVELAS/SA_Live_dash_enc/TBS.mpd",
-        "key": "c62c95f2180545198eb91df4cc32e3fc:6a21b6ef5adb8689dda7c3cc1eec0c35",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 74,
-        "name": "TLNOVELAS",
-        "callSign": "TLNOV",
-        "id": "fKkBD9R5bUMO1feOQQdzhw",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/fKkBD9R5bUMO1feOQQdzhw?tags=CH_LOGO",
-        "mpd": "https://cdn-py.cvattv.com.ar/live/c6eds/Telenovelas/SA_Live_dash_enc/Telenovelas.mpd",
-        "key": "62bf7b8ec759904f0676d24b0baef659:16435593f900bd954071486abdc8bd81",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      }
-		
-    ]
-  },
-  {
-    "name": "🙏 RELIGIOSOS",
-    "samples": [
-      {
-        "number": 80,
-        "name": "EWTN",
-        "callSign": "EWTN",
-        "id": "lMNtmsIs9OfsJ-ZxIG92zA",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/lMNtmsIs9OfsJ-ZxIG92zA?tags=CH_LOGO",
-        "mpd": "https://edge-live03-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2OTQyMzM2Iiwic2lwIjoiMTg2LjEyLjE4NC4yMzkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiI5MWUxNThjZGNiYTE4Njg4Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM0MiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.YZK8yoxg2huL_EkF1yQH-Munx7XvPo-ZjZUyAQCG6X58uRpnAsHGxL8NkNhsgWQbfpUMlDNURZBYpNTQ-4Ws7Q==/live/c6eds/EWTN/SA_Live_dash_enc/EWTN.mpd",
-        "key": "5c535a3ea83cce6c38a8af04a0760789:1a15d611780ac05139d7322e01096d44",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 81,
-        "name": "CANAL LUZ",
-        "callSign": "CANAL LUZ",
-        "id": "skR_HWeVKregO8eFKeplew",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/skR_HWeVKregO8eFKeplew?tags=CH_LOGO",
-        "mpd": "https://edge-live03-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2OTQyMzM2Iiwic2lwIjoiMTg2LjEyLjE4NC4yMzkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiI5MWUxNThjZGNiYTE4Njg4Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM0MiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.YZK8yoxg2huL_EkF1yQH-Munx7XvPo-ZjZUyAQCG6X58uRpnAsHGxL8NkNhsgWQbfpUMlDNURZBYpNTQ-4Ws7Q==/live/c7eds/CANAL_LUZ/SA_Live_dash_enc/CANAL_LUZ.mpd",
-        "key": "10a8ee790a2db7be6705933bd0757d57:610abdabea96d111bbce6beaaa470782",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
-      {
-        "number": 82,
-        "name": "DAYSTAR",
-        "callSign": "DAYSTAR",
-        "id": "FFhFxULf0K51e_tXUuG-Ew",
-        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/FFhFxULf0K51e_tXUuG-Ew?tags=CH_LOGO",
-        "mpd": "https://edge-live03-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2OTQyMzM2Iiwic2lwIjoiMTg2LjEyLjE4NC4yMzkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiI5MWUxNThjZGNiYTE4Njg4Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM0MiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.YZK8yoxg2huL_EkF1yQH-Munx7XvPo-ZjZUyAQCG6X58uRpnAsHGxL8NkNhsgWQbfpUMlDNURZBYpNTQ-4Ws7Q==/live/c7eds/Daystar/SA_Live_dash_enc/Daystar.mpd",
-        "key": "80713dc775639c89db2dcbffeff2358d:e3fef4df1c74d010a5e021297e5bbf46",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      }
-  
+
+
    ]
   },
   {
@@ -3657,7 +3681,13 @@
         },
         "status": "ok"
       },
-      {
+     {
+          "name": "SONY NOVELAS",
+          "image": "https://pelisjuanita.com/tv/logos/sony-novelas.png",
+          "url": "https://8d4a17fe54c04f04bb010a8d291c7d41.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-mx_SonyOneNovelas/playlist.m3u8"
+        },
+		
+		{
         "number": 201,
         "name": "SONY MOVIES",
         "callSign": "SONYMOVIES",
@@ -4078,194 +4108,215 @@
         "url": "https://7bb2f486b8cd470296181dff19a115d0.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-830-ES-SONYONEHITSCOMEDIA-LG_ES/playlist.m3u8"
       }
       ]
-  
   },
   {
-    "name": "🎬CANALES 24/7 CINES VIP",
+    "name": "❤️ NOVELAS SOLO PERSONAL",
+    "samples": [
+     
+		 {
+          "name": "Canal VIX",
+          "image": "https://i.postimg.cc/7PJ6pRNy/canal-vix.png",
+          "url": "https://d36vag51su2f9u.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rjlh25phsoano/server/distrib/7GnqnNT9v6Prt6lj/zuvPJYoOOdEMDNF2j2mvmg.XD-5XW7bmDpD5yWfV328oU9NWPX1Y7dhiYqJY3ymkerRKjKvBm9YaKmRu09CS8ak3vKkgVwPUO3_k0fGhRTEqiM6VVMAQRZ3BajxAKTNLztc3UzxLEvwclMk_xuZaPti2iQdDj7x8B9VIacgVxB6nPh8e9-_CaBQXtdfGZ-hf5fbtm5YEJTk8bxZMjA7NHu0J1zj4SG_9elXTTj4sJ5PP8hj9EcpM_08XHwoobu1NQTtftlO8dfbnTpEQrG7AlU7Z82dozEUrKZJxDjrjsMtug/manifest.m3u8"
+        },
+		 {
+          "name": "LAS ESTRELLAS",
+          "url": "https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Las_Estrellas_logo_%282016%29.png"
+        },
+
+ {
+          "name": "Azteca Internacional",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Azteca_Internacional_logo_2023.png",
+          "url": "https://azt-mun.otteravision.com/azt/mun/mun.m3u8"
+        },
+
+		 {
+          "name": "TV AZTECA",
+          "url": "https://azt-cl.otteravision.com/azt/cl/cl.m3u8",
+          "image": "https://static.wikia.nocookie.net/laislaelreality/images/2/27/Tv_azteca.jpg/revision/latest?cb=20140911045925&path-prefix=es"
+        },
+		    {
+          "name": "TODO NOVELAS, MAS PASIONES",
+          "url": "https://448a93b8.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVG9kb05vdmVsYXNfSExT/playlist.m3u8",
+          "image": "https://ipuntotv.com/IMAGES/Cabezales/4625.jpg"
+        },
+		{
+          "name": "TLN",
+          "url": "http://televisa-televisa-1-it.samsung.wurl.tv/playlist.m3u8",
+          "image": "https://i.ibb.co/KHSrKnN/7314320.png",
+          "license_type": "clearkey"
+        },
+
+		   {
+          "name": "PLUTO.TV NOVELAS",
+          "image": "https://images.pluto.tv/channels/5dcde0cc2efd2700090b7ff4/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-5dcde0cc2efd2700090b7ff4.m3u8"
+        },
+
+		{
+          "name": "PLUTO.TV NOVELAS CONTINENTALES",
+          "image": "https://images.pluto.tv/channels/686eed4c677f2f98b4a1ccd4/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-686eed4c677f2f98b4a1ccd4.m3u8"
+        },
+        {
+          "name": "PLUTO.TV NOVELAS DE MEXICO",
+          "image": "https://images.pluto.tv/channels/6474a7958e3c0a0008b97cae/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-6474a7958e3c0a0008b97cae.m3u8"
+        },
+        {
+          "name": "SIN NO HAY PARAÍSO",
+          "image": "https://images.pluto.tv/channels/604bdf4e6d0abc0007ba77ad/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-604bdf4e6d0abc0007ba77ad.m3u8"
+        },
+        {
+          "name": "LA SELECC10N",
+          "image": "https://images.pluto.tv/channels/63211ba9cad976000794f988/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-63211ba9cad976000794f988.m3u8"
+        },
+        {
+          "name": "PLUTO.TV NOVELAS DE VENEZUELA",
+          "image": "https://images.pluto.tv/channels/6474a86917f5e100089a0c1c/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-6474a86917f5e100089a0c1c.m3u8"
+        },
+        {
+          "name": "PLUTO.TV AMOR Y MENTIRA",
+          "image": "https://images.pluto.tv/channels/698a45156dc3c71eb1ba6599/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-698a45156dc3c71eb1ba6599.m3u8"
+        },
+
+
+
+
+		
+		
+		
+		{
+        "number": 70,
+        "name": "CANAL DE LAS ESTRELLAS",
+        "callSign": "ESTRELLAS",
+        "id": "_kgmFqamO2LVQh4NrsRpjA",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/_kgmFqamO2LVQh4NrsRpjA?tags=CH_LOGO",
+        "mpd": "https://cdn-py.cvattv.com.ar/live/c6eds/Canal_de_las_estrellas/SA_Live_dash_enc/Canal_de_las_estrellas.mpd",
+        "key": "de5029988df5bb682986df4fb5ed3e70:0170fc52a8dc136055e0cfd0a77d5761",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 71,
+        "name": "TELEMUNDO HD",
+        "callSign": "TELEMUNDOH",
+        "id": "TuOPfNE6Hir1JE4yflHx1A",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/TuOPfNE6Hir1JE4yflHx1A?tags=CH_LOGO",
+        "mpd": "https://cdn-py.cvattv.com.ar/live/c7eds/Telemundo_HD/SA_Live_dash_enc/Telemundo_HD.mpd",
+        "key": "8f1780497a311eb5e38ea03085888c47:0dbdebc8d5336c970ac8c904e9bcd034",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 72,
+        "name": "PASIONES",
+        "callSign": "PASIONES",
+        "id": "UXOPMKA8jylVCKBQUsufyw",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/UXOPMKA8jylVCKBQUsufyw?tags=CH_LOGO",
+        "mpd": "https://cdn-py.cvattv.com.ar/live/c7eds/Pasiones/SA_Live_dash_enc/Pasiones.mpd",
+        "key": "dcf5f8c4d5b8d1f68a68dbe8a5c8d490:b888f5f0c1cc6e097a67a56c25e2f490",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 73,
+        "name": "TNT NOVELAS",
+        "callSign": "TNTNOVELAS",
+        "id": "NHkxUfsgs3z-DC1t0Jf2mA",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/NHkxUfsgs3z-DC1t0Jf2mA?tags=CH_LOGO",
+        "mpd": "https://cdn-py.cvattv.com.ar/out/v1/TNT_NOVELAS/SA_Live_dash_enc/TBS.mpd",
+        "key": "c62c95f2180545198eb91df4cc32e3fc:6a21b6ef5adb8689dda7c3cc1eec0c35",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+      {
+        "number": 74,
+        "name": "TLNOVELAS",
+        "callSign": "TLNOV",
+        "id": "fKkBD9R5bUMO1feOQQdzhw",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/fKkBD9R5bUMO1feOQQdzhw?tags=CH_LOGO",
+        "mpd": "https://cdn-py.cvattv.com.ar/live/c6eds/Telenovelas/SA_Live_dash_enc/Telenovelas.mpd",
+        "key": "62bf7b8ec759904f0676d24b0baef659:16435593f900bd954071486abdc8bd81",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      }
+		
+    ]
+  },
+  {
+    "name": "🙏 RELIGIOSOS",
     "samples": [
       {
-        "name": "CINE ACCIÓN",
-        "url": "http://tv.m3uts.xyz/stream/secure/xVEvj_woNWVUnPKG/157.m3u8",
-        "icono": "httid://x.playerlatino.live/cine247.png",
+        "number": 80,
+        "name": "EWTN",
+        "callSign": "EWTN",
+        "id": "lMNtmsIs9OfsJ-ZxIG92zA",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/lMNtmsIs9OfsJ-ZxIG92zA?tags=CH_LOGO",
+        "mpd": "https://edge-live03-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2OTQyMzM2Iiwic2lwIjoiMTg2LjEyLjE4NC4yMzkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiI5MWUxNThjZGNiYTE4Njg4Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM0MiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.YZK8yoxg2huL_EkF1yQH-Munx7XvPo-ZjZUyAQCG6X58uRpnAsHGxL8NkNhsgWQbfpUMlDNURZBYpNTQ-4Ws7Q==/live/c6eds/EWTN/SA_Live_dash_enc/EWTN.mpd",
+        "key": "5c535a3ea83cce6c38a8af04a0760789:1a15d611780ac05139d7322e01096d44",
         "headers": {
-          "X-App": "id",
-          "X-Version": "10/1.0.9",
-          "X-Hash": "nXDcinmbTpUfgqVHzgJZ0i1bySexwL__LM5HQbCo64giMGvmFkAPRrR4GAny7k1B0QP4HyWYD-lk700bv2owACLLRYHT_jZdzJ7BmWS9kvlUFWAbeQY389u7UEIGtjkBD6zphBnu2OHwM8BExwY5LUVqlbcNdqYHChs3kQl7sxVgAeOBs9PZuT6Ew7aIdX6KPODhtEeI-bo5POnckMmJ5e08asWpBgp50LQoWOqMKXTHfRYSnvJJl1LYLA8PayfvjSXSeRvoJfNBtrZ2QURLtwdqZgmgjaH6NtK-9kTPC7FjbByH34V0BZRrx7Ze1hNkK4gHV17UFrKLNPrZDWXAAyjIzY1TYFmo54NT2uxHl4_FPdcJNRbkk-l_EZEfCGVp9S82oDl0lI165xBrBahJ_BHso5YHKE9RThbswawfcZYSXiGMPtIvkj-CRoE1-OeiH5QEbktCohUBFWfaCtQaX5v1xBu1n89mxbloqs2jzLWY64q9ArpYhQouw4v42-NoJEK1gW59wiXyukEbWQ-zJg",
-          "X-Did": "5326b76fd36cf9e9",
-          "User-Agent": "Magma Player/10",
-          "Accept-Encoding": "gzip",
-          "Connection": "Keep-Alive"
-        }
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
       },
       {
-        "name": "MARVEL ACCIÓN",
-        "url": "httid://magmaplayer.com/stream/m3u8/ZwxmKmR3A18lBQNmBwWuZQN6ZwNjAwcyZJRkBwAxAmD6AGSyZQcwZQuzBzIzZy8kAmDlZGp/hls/177.m3u8",
-        "icono": "httid://x.playerlatino.live/cine247.png",
+        "number": 81,
+        "name": "CANAL LUZ",
+        "callSign": "CANAL LUZ",
+        "id": "skR_HWeVKregO8eFKeplew",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/skR_HWeVKregO8eFKeplew?tags=CH_LOGO",
+        "mpd": "https://edge-live03-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2OTQyMzM2Iiwic2lwIjoiMTg2LjEyLjE4NC4yMzkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiI5MWUxNThjZGNiYTE4Njg4Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM0MiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.YZK8yoxg2huL_EkF1yQH-Munx7XvPo-ZjZUyAQCG6X58uRpnAsHGxL8NkNhsgWQbfpUMlDNURZBYpNTQ-4Ws7Q==/live/c7eds/CANAL_LUZ/SA_Live_dash_enc/CANAL_LUZ.mpd",
+        "key": "10a8ee790a2db7be6705933bd0757d57:610abdabea96d111bbce6beaaa470782",
         "headers": {
-          "X-App": "id",
-          "X-Version": "10/1.0.9",
-          "X-Hash": "nXDcinmbTpUfgqVHzgJZ0i1bySexwL__LM5HQbCo64giMGvmFkAPRrR4GAny7k1B0QP4HyWYD-lk700bv2owACLLRYHT_jZdzJ7BmWS9kvlUFWAbeQY389u7UEIGtjkBD6zphBnu2OHwM8BExwY5LUVqlbcNdqYHChs3kQl7sxVgAeOBs9PZuT6Ew7aIdX6KPODhtEeI-bo5POnckMmJ5e08asWpBgp50LQoWOqMKXTHfRYSnvJJl1LYLA8PayfvjSXSeRvoJfNBtrZ2QURLtwdqZgmgjaH6NtK-9kTPC7FjbByH34V0BZRrx7Ze1hNkK4gHV17UFrKLNPrZDWXAAyjIzY1TYFmo54NT2uxHl4_FPdcJNRbkk-l_EZEfCGVp9S82oDl0lI165xBrBahJ_BHso5YHKE9RThbswawfcZYSXiGMPtIvkj-CRoE1-OeiH5QEbktCohUBFWfaCtQaX5v1xBu1n89mxbloqs2jzLWY64q9ArpYhQouw4v42-NoJEK1gW59wiXyukEbWQ-zJg",
-          "X-Did": "5326b76fd36cf9e9",
-          "User-Agent": "Magma Player/10",
-          "Accept-Encoding": "gzip",
-          "Connection": "Keep-Alive"
-        }
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
       },
       {
-        "name": "CINE TERROR",
-        "url": "httid://magmaplayer.com/stream/m3u8/AmplKmR4ZI8lBQNmBwWuZQN6ZwNjAwcyZJRkBwAxAmD6AGSyZQcwZQuzBzIzZy8kAmDlZGp/hls/181.m3u8",
-        "icono": "httid://x.playerlatino.live/cine247.png",
+        "number": 82,
+        "name": "DAYSTAR",
+        "callSign": "DAYSTAR",
+        "id": "FFhFxULf0K51e_tXUuG-Ew",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/FFhFxULf0K51e_tXUuG-Ew?tags=CH_LOGO",
+        "mpd": "https://edge-live03-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2OTQyMzM2Iiwic2lwIjoiMTg2LjEyLjE4NC4yMzkiLCJwYXRoIjoiL2xpdmUvYzdlZHMvVW5pdmVyc28vU0FfTGl2ZV9obHNfZmFpcnBsYXkvIiwic2Vzc2lvbl9jZG5faWQiOiI5MWUxNThjZGNiYTE4Njg4Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM0MiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.YZK8yoxg2huL_EkF1yQH-Munx7XvPo-ZjZUyAQCG6X58uRpnAsHGxL8NkNhsgWQbfpUMlDNURZBYpNTQ-4Ws7Q==/live/c7eds/Daystar/SA_Live_dash_enc/Daystar.mpd",
+        "key": "80713dc775639c89db2dcbffeff2358d:e3fef4df1c74d010a5e021297e5bbf46",
         "headers": {
-          "X-App": "id",
-          "X-Version": "10/1.0.9",
-          "X-Hash": "nXDcinmbTpUfgqVHzgJZ0i1bySexwL__LM5HQbCo64giMGvmFkAPRrR4GAny7k1B0QP4HyWYD-lk700bv2owACLLRYHT_jZdzJ7BmWS9kvlUFWAbeQY389u7UEIGtjkBD6zphBnu2OHwM8BExwY5LUVqlbcNdqYHChs3kQl7sxVgAeOBs9PZuT6Ew7aIdX6KPODhtEeI-bo5POnckMmJ5e08asWpBgp50LQoWOqMKXTHfRYSnvJJl1LYLA8PayfvjSXSeRvoJfNBtrZ2QURLtwdqZgmgjaH6NtK-9kTPC7FjbByH34V0BZRrx7Ze1hNkK4gHV17UFrKLNPrZDWXAAyjIzY1TYFmo54NT2uxHl4_FPdcJNRbkk-l_EZEfCGVp9S82oDl0lI165xBrBahJ_BHso5YHKE9RThbswawfcZYSXiGMPtIvkj-CRoE1-OeiH5QEbktCohUBFWfaCtQaX5v1xBu1n89mxbloqs2jzLWY64q9ArpYhQouw4v42-NoJEK1gW59wiXyukEbWQ-zJg",
-          "X-Did": "5326b76fd36cf9e9",
-          "User-Agent": "Magma Player/10",
-          "Accept-Encoding": "gzip",
-          "Connection": "Keep-Alive"
-        }
-      },
-      {
-        "name": "CINE ACCIÓN SAGAS",
-        "url": "httid://magmaplayer.com/stream/m3u8/ZwV2KmR2ZS8lBQNmBwWuZQN6ZwNjAwcyZJRkBwAxAmD6AGSyZQcwZQuzBzIzZy8kAmDlZGp/hls/160.m3u8",
-        "icono": "httid://x.playerlatino.live/cine247.png",
-        "headers": {
-          "X-App": "id",
-          "X-Version": "10/1.0.9",
-          "X-Hash": "nXDcinmbTpUfgqVHzgJZ0i1bySexwL__LM5HQbCo64giMGvmFkAPRrR4GAny7k1B0QP4HyWYD-lk700bv2owACLLRYHT_jZdzJ7BmWS9kvlUFWAbeQY389u7UEIGtjkBD6zphBnu2OHwM8BExwY5LUVqlbcNdqYHChs3kQl7sxVgAeOBs9PZuT6Ew7aIdX6KPODhtEeI-bo5POnckMmJ5e08asWpBgp50LQoWOqMKXTHfRYSnvJJl1LYLA8PayfvjSXSeRvoJfNBtrZ2QURLtwdqZgmgjaH6NtK-9kTPC7FjbByH34V0BZRrx7Ze1hNkK4gHV17UFrKLNPrZDWXAAyjIzY1TYFmo54NT2uxHl4_FPdcJNRbkk-l_EZEfCGVp9S82oDl0lI165xBrBahJ_BHso5YHKE9RThbswawfcZYSXiGMPtIvkj-CRoE1-OeiH5QEbktCohUBFWfaCtQaX5v1xBu1n89mxbloqs2jzLWY64q9ArpYhQouw4v42-NoJEK1gW59wiXyukEbWQ-zJg",
-          "X-Did": "5326b76fd36cf9e9",
-          "User-Agent": "Magma Player/10",
-          "Accept-Encoding": "gzip",
-          "Connection": "Keep-Alive"
-        }
-      },
-      {
-        "name": "CINE FANTASÍA",
-        "url": "httid://magmaplayer.com/stream/m3u8/BQR2KmR2A18lBQNmBwWuZQN6ZwNjAwcyZJRkBwAxAmD6AGSyZQcwZQuzBzIzZy8kAmDlZGp/hls/167.m3u8",
-        "icono": "httid://x.playerlatino.live/cine247.png",
-        "headers": {
-          "X-App": "id",
-          "X-Version": "10/1.0.9",
-          "X-Hash": "nXDcinmbTpUfgqVHzgJZ0i1bySexwL__LM5HQbCo64giMGvmFkAPRrR4GAny7k1B0QP4HyWYD-lk700bv2owACLLRYHT_jZdzJ7BmWS9kvlUFWAbeQY389u7UEIGtjkBD6zphBnu2OHwM8BExwY5LUVqlbcNdqYHChs3kQl7sxVgAeOBs9PZuT6Ew7aIdX6KPODhtEeI-bo5POnckMmJ5e08asWpBgp50LQoWOqMKXTHfRYSnvJJl1LYLA8PayfvjSXSeRvoJfNBtrZ2QURLtwdqZgmgjaH6NtK-9kTPC7FjbByH34V0BZRrx7Ze1hNkK4gHV17UFrKLNPrZDWXAAyjIzY1TYFmo54NT2uxHl4_FPdcJNRbkk-l_EZEfCGVp9S82oDl0lI165xBrBahJ_BHso5YHKE9RThbswawfcZYSXiGMPtIvkj-CRoE1-OeiH5QEbktCohUBFWfaCtQaX5v1xBu1n89mxbloqs2jzLWY64q9ArpYhQouw4v42-NoJEK1gW59wiXyukEbWQ-zJg",
-          "X-Did": "5326b76fd36cf9e9",
-          "User-Agent": "Magma Player/10",
-          "Accept-Encoding": "gzip",
-          "Connection": "Keep-Alive"
-        }
-      },
-      {
-        "name": "CINE INFANTIL",
-        "url": "httid://magmaplayer.com/stream/m3u8/ZGt1KmR2BI8lBQNmBwWuZQN6ZwNjAwcyZJRkBwAxAmD6AGSyZQcwZQuzBzIzZy8kAmDlZGp/hls/169.m3u8",
-        "icono": "httid://x.playerlatino.live/cine247.png",
-        "headers": {
-          "X-App": "id",
-          "X-Version": "10/1.0.9",
-          "X-Hash": "nXDcinmbTpUfgqVHzgJZ0i1bySexwL__LM5HQbCo64giMGvmFkAPRrR4GAny7k1B0QP4HyWYD-lk700bv2owACLLRYHT_jZdzJ7BmWS9kvlUFWAbeQY389u7UEIGtjkBD6zphBnu2OHwM8BExwY5LUVqlbcNdqYHChs3kQl7sxVgAeOBs9PZuT6Ew7aIdX6KPODhtEeI-bo5POnckMmJ5e08asWpBgp50LQoWOqMKXTHfRYSnvJJl1LYLA8PayfvjSXSeRvoJfNBtrZ2QURLtwdqZgmgjaH6NtK-9kTPC7FjbByH34V0BZRrx7Ze1hNkK4gHV17UFrKLNPrZDWXAAyjIzY1TYFmo54NT2uxHl4_FPdcJNRbkk-l_EZEfCGVp9S82oDl0lI165xBrBahJ_BHso5YHKE9RThbswawfcZYSXiGMPtIvkj-CRoE1-OeiH5QEbktCohUBFWfaCtQaX5v1xBu1n89mxbloqs2jzLWY64q9ArpYhQouw4v42-NoJEK1gW59wiXyukEbWQ-zJg",
-          "X-Did": "5326b76fd36cf9e9",
-          "User-Agent": "Magma Player/10",
-          "Accept-Encoding": "gzip",
-          "Connection": "Keep-Alive"
-        }
-      },
-      {
-        "name": "CINE ROMANCE",
-        "url": "httid://magmaplayer.com/stream/m3u8/BQx2KmR3BI8lBQNmBwWuZQN6ZwNjAwcyZJRkBwAxAmD6AGSyZQcwZQuzBzIzZy8kAmDlZGp/hls/179.m3u8",
-        "icono": "httid://x.playerlatino.live/cine247.png",
-        "headers": {
-          "X-App": "id",
-          "X-Version": "10/1.0.9",
-          "X-Hash": "nXDcinmbTpUfgqVHzgJZ0i1bySexwL__LM5HQbCo64giMGvmFkAPRrR4GAny7k1B0QP4HyWYD-lk700bv2owACLLRYHT_jZdzJ7BmWS9kvlUFWAbeQY389u7UEIGtjkBD6zphBnu2OHwM8BExwY5LUVqlbcNdqYHChs3kQl7sxVgAeOBs9PZuT6Ew7aIdX6KPODhtEeI-bo5POnckMmJ5e08asWpBgp50LQoWOqMKXTHfRYSnvJJl1LYLA8PayfvjSXSeRvoJfNBtrZ2QURLtwdqZgmgjaH6NtK-9kTPC7FjbByH34V0BZRrx7Ze1hNkK4gHV17UFrKLNPrZDWXAAyjIzY1TYFmo54NT2uxHl4_FPdcJNRbkk-l_EZEfCGVp9S82oDl0lI165xBrBahJ_BHso5YHKE9RThbswawfcZYSXiGMPtIvkj-CRoE1-OeiH5QEbktCohUBFWfaCtQaX5v1xBu1n89mxbloqs2jzLWY64q9ArpYhQouw4v42-NoJEK1gW59wiXyukEbWQ-zJg",
-          "X-Did": "5326b76fd36cf9e9",
-          "User-Agent": "Magma Player/10",
-          "Accept-Encoding": "gzip",
-          "Connection": "Keep-Alive"
-        }
-      },
-      {
-        "name": "CINE NAVIDEÑO",
-        "url": "httid://magmaplayer.com/stream/m3u8/ZmL0KmRjAGusZwtjZmblLGNjBwVjZQL6MGSuZGbmMQp0BwHkMGN6LmN4MwcyMwWsZGp0ZwR3/hls/1058.m3u8",
-        "icono": "httid://x.playerlatino.live/cine247.png",
-        "headers": {
-          "X-App": "id",
-          "X-Version": "10/1.0.9",
-          "X-Hash": "nXDcinmbTpUfgqVHzgJZ0i1bySexwL__LM5HQbCo64giMGvmFkAPRrR4GAny7k1B0QP4HyWYD-lk700bv2owACLLRYHT_jZdzJ7BmWS9kvlUFWAbeQY389u7UEIGtjkBD6zphBnu2OHwM8BExwY5LUVqlbcNdqYHChs3kQl7sxVgAeOBs9PZuT6Ew7aIdX6KPODhtEeI-bo5POnckMmJ5e08asWpBgp50LQoWOqMKXTHfRYSnvJJl1LYLA8PayfvjSXSeRvoJfNBtrZ2QURLtwdqZgmgjaH6NtK-9kTPC7FjbByH34V0BZRrx7Ze1hNkK4gHV17UFrKLNPrZDWXAAyjIzY1TYFmo54NT2uxHl4_FPdcJNRbkk-l_EZEfCGVp9S82oDl0lI165xBrBahJ_BHso5YHKE9RThbswawfcZYSXiGMPtIvkj-CRoE1-OeiH5QEbktCohUBFWfaCtQaX5v1xBu1n89mxbloqs2jzLWY64q9ArpYhQouw4v42-NoJEK1gW59wiXyukEbWQ-zJg",
-          "X-Did": "5326b76fd36cf9e9",
-          "User-Agent": "Magma Player/10",
-          "Accept-Encoding": "gzip",
-          "Connection": "Keep-Alive"
-        }
-      },
-      {
-        "name": "CINE ZOMBIES",
-        "url": "httid://magmaplayer.com/stream/m3u8/BGxmKmR4AS8lBQNmBwWuZQN6ZwNjAwcyZJRkBwAxAmD6AGSyZQcwZQuzBzIzZy8kAmDlZGp/hls/184.m3u8",
-        "icono": "httid://x.playerlatino.live/cine247.png",
-        "headers": {
-          "X-App": "id",
-          "X-Version": "10/1.0.9",
-          "X-Hash": "nXDcinmbTpUfgqVHzgJZ0i1bySexwL__LM5HQbCo64giMGvmFkAPRrR4GAny7k1B0QP4HyWYD-lk700bv2owACLLRYHT_jZdzJ7BmWS9kvlUFWAbeQY389u7UEIGtjkBD6zphBnu2OHwM8BExwY5LUVqlbcNdqYHChs3kQl7sxVgAeOBs9PZuT6Ew7aIdX6KPODhtEeI-bo5POnckMmJ5e08asWpBgp50LQoWOqMKXTHfRYSnvJJl1LYLA8PayfvjSXSeRvoJfNBtrZ2QURLtwdqZgmgjaH6NtK-9kTPC7FjbByH34V0BZRrx7Ze1hNkK4gHV17UFrKLNPrZDWXAAyjIzY1TYFmo54NT2uxHl4_FPdcJNRbkk-l_EZEfCGVp9S82oDl0lI165xBrBahJ_BHso5YHKE9RThbswawfcZYSXiGMPtIvkj-CRoE1-OeiH5QEbktCohUBFWfaCtQaX5v1xBu1n89mxbloqs2jzLWY64q9ArpYhQouw4v42-NoJEK1gW59wiXyukEbWQ-zJg",
-          "X-Did": "5326b76fd36cf9e9",
-          "User-Agent": "Magma Player/10",
-          "Accept-Encoding": "gzip",
-          "Connection": "Keep-Alive"
-        }
-      },
-      {
-        "name": "CINE COMEDIA",
-        "url": "http://magmaplayer.com/stream/m3u8/AQV2KmR2Zy8lBQNmBwWuZQN6ZwNjAwcyZJRkBwAxAmD6AGSyZQcwZQuzBzIzZy8kAmDlZGp/hls/162.m3u8",
-        "icono": "httid://x.playerlatino.live/cine247.png",
-        "headers": {
-          "X-App": "id",
-          "X-Version": "10/1.0.9",
-          "X-Hash": "nXDcinmbTpUfgqVHzgJZ0i1bySexwL__LM5HQbCo64giMGvmFkAPRrR4GAny7k1B0QP4HyWYD-lk700bv2owACLLRYHT_jZdzJ7BmWS9kvlUFWAbeQY389u7UEIGtjkBD6zphBnu2OHwM8BExwY5LUVqlbcNdqYHChs3kQl7sxVgAeOBs9PZuT6Ew7aIdX6KPODhtEeI-bo5POnckMmJ5e08asWpBgp50LQoWOqMKXTHfRYSnvJJl1LYLA8PayfvjSXSeRvoJfNBtrZ2QURLtwdqZgmgjaH6NtK-9kTPC7FjbByH34V0BZRrx7Ze1hNkK4gHV17UFrKLNPrZDWXAAyjIzY1TYFmo54NT2uxHl4_FPdcJNRbkk-l_EZEfCGVp9S82oDl0lI165xBrBahJ_BHso5YHKE9RThbswawfcZYSXiGMPtIvkj-CRoE1-OeiH5QEbktCohUBFWfaCtQaX5v1xBu1n89mxbloqs2jzLWY64q9ArpYhQouw4v42-NoJEK1gW59wiXyukEbWQ-zJg",
-          "X-Did": "5326b76fd36cf9e9",
-          "User-Agent": "Magma Player/10",
-          "Accept-Encoding": "gzip",
-          "Connection": "Keep-Alive"
-        }
-      },
-      {
-        "name": "CINE COMEDIA 2",
-        "url": "http://magmaplayer.com/stream/m3u8/ZGNjKmR2AS8lBQNmBwWuZQN6ZwNjAwcyZJRkBwAxAmD6AGSyZQcwZQuzBzIzZy8kAmDlZGt/hls/164.m3u8",
-        "icono": "httid://x.playerlatino.live/cine247.png",
-        "headers": {
-          "X-App": "id",
-          "X-Version": "10/1.0.9",
-          "X-Hash": "nXDcinmbTpUfgqVHzgJZ0i1bySexwL__LM5HQbCo64giMGvmFkAPRrR4GAny7k1B0QP4HyWYD-lk700bv2owACLLRYHT_jZdzJ7BmWS9kvlUFWAbeQY389u7UEIGtjkBD6zphBnu2OHwM8BExwY5LUVqlbcNdqYHChs3kQl7sxVgAeOBs9PZuT6Ew7aIdX6KPODhtEeI-bo5POnckMmJ5e08asWpBgp50LQoWOqMKXTHfRYSnvJJl1LYLA8PayfvjSXSeRvoJfNBtrZ2QURLtwdqZgmgjaH6NtK-9kTPC7FjbByH34V0BZRrx7Ze1hNkK4gHV17UFrKLNPrZDWXAAyjIzY1TYFmo54NT2uxHl4_FPdcJNRbkk-l_EZEfCGVp9S82oDl0lI165xBrBahJ_BHso5YHKE9RThbswawfcZYSXiGMPtIvkj-CRoE1-OeiH5QEbktCohUBFWfaCtQaX5v1xBu1n89mxbloqs2jzLWY64q9ArpYhQouw4v42-NoJEK1gW59wiXyukEbWQ-zJg",
-          "X-Did": "5326b76fd36cf9e9",
-          "User-Agent": "Magma Player/10",
-          "Accept-Encoding": "gzip",
-          "Connection": "Keep-Alive"
-        }
-      },
-      {
-        "name": "CINE FICCIÓN",
-        "url": "http://magmaplayer.com/stream/m3u8/AwN1KmR2A18lBQNmBwWuZQN6ZwNjAwcyZJRkBwAxAmD6AGSyZQcwZQuzBzIzZy8kAmDlZGt/hls/167.m3u8",
-        "icono": "httid://x.playerlatino.live/cine247.png",
-        "headers": {
-          "X-App": "id",
-          "X-Version": "10/1.0.9",
-          "X-Hash": "nXDcinmbTpUfgqVHzgJZ0i1bySexwL__LM5HQbCo64giMGvmFkAPRrR4GAny7k1B0QP4HyWYD-lk700bv2owACLLRYHT_jZdzJ7BmWS9kvlUFWAbeQY389u7UEIGtjkBD6zphBnu2OHwM8BExwY5LUVqlbcNdqYHChs3kQl7sxVgAeOBs9PZuT6Ew7aIdX6KPODhtEeI-bo5POnckMmJ5e08asWpBgp50LQoWOqMKXTHfRYSnvJJl1LYLA8PayfvjSXSeRvoJfNBtrZ2QURLtwdqZgmgjaH6NtK-9kTPC7FjbByH34V0BZRrx7Ze1hNkK4gHV17UFrKLNPrZDWXAAyjIzY1TYFmo54NT2uxHl4_FPdcJNRbkk-l_EZEfCGVp9S82oDl0lI165xBrBahJ_BHso5YHKE9RThbswawfcZYSXiGMPtIvkj-CRoE1-OeiH5QEbktCohUBFWfaCtQaX5v1xBu1n89mxbloqs2jzLWY64q9ArpYhQouw4v42-NoJEK1gW59wiXyukEbWQ-zJg",
-          "X-Did": "5326b76fd36cf9e9",
-          "User-Agent": "Magma Player/10",
-          "Accept-Encoding": "gzip",
-          "Connection": "Keep-Alive"
-        }
-      },
-      {
-        "name": "CINE INFANTIL SAGAS",
-        "url": "http://magmaplayer.com/stream/m3u8/ZwR1KmR1BI8lBQNmBwWuZQN6ZwNjAwcyZJRkBwAxAmD6AGSyZQcwZQuzBzIzZy8kAmDlZGt/hls/159.m3u8",
-        "icono": "httid://x.playerlatino.live/cine247.png",
-        "headers": {
-          "X-App": "id",
-          "X-Version": "10/1.0.9",
-          "X-Hash": "nXDcinmbTpUfgqVHzgJZ0i1bySexwL__LM5HQbCo64giMGvmFkAPRrR4GAny7k1B0QP4HyWYD-lk700bv2owACLLRYHT_jZdzJ7BmWS9kvlUFWAbeQY389u7UEIGtjkBD6zphBnu2OHwM8BExwY5LUVqlbcNdqYHChs3kQl7sxVgAeOBs9PZuT6Ew7aIdX6KPODhtEeI-bo5POnckMmJ5e08asWpBgp50LQoWOqMKXTHfRYSnvJJl1LYLA8PayfvjSXSeRvoJfNBtrZ2QURLtwdqZgmgjaH6NtK-9kTPC7FjbByH34V0BZRrx7Ze1hNkK4gHV17UFrKLNPrZDWXAAyjIzY1TYFmo54NT2uxHl4_FPdcJNRbkk-l_EZEfCGVp9S82oDl0lI165xBrBahJ_BHso5YHKE9RThbswawfcZYSXiGMPtIvkj-CRoE1-OeiH5QEbktCohUBFWfaCtQaX5v1xBu1n89mxbloqs2jzLWY64q9ArpYhQouw4v42-NoJEK1gW59wiXyukEbWQ-zJg",
-          "X-Did": "5326b76fd36cf9e9",
-          "User-Agent": "Magma Player/10",
-          "Accept-Encoding": "gzip",
-          "Connection": "Keep-Alive"
-        }
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
       }
-
+  
 			
     ]
   },
@@ -5359,7 +5410,485 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         "status": "ok"
-      }
+      },
+		   {
+          "name": "MTV Biggest Pop",
+          "image": "https://images.pluto.tv/channels/6047fabfce6e8e00070bcc9f/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8"
+        },
+        {
+          "name": "MTV Spankin' New",
+          "image": "https://images.pluto.tv/channels/5d14fdb8ca91eedee1633117/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8"
+        },
+        {
+          "name": "MTV Flow Latino",
+          "image": "https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8"
+        },
+        {
+          "name": "MTV CLASSICS",
+          "image": "https://images.pluto.tv/channels/66a11a21a79dea0008aa90ca/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8"
+        },
+        {
+          "name": "MTV ROCKS",
+          "image": "https://images.pluto.tv/channels/66a01b52a4ee27000808ea36/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8"
+        },
+        {
+          "name": "STINGRAY TIKTOK RADIO",
+          "image": "https://images.pluto.tv/channels/63dac1b78795f300086d5ca6/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-63dac1b78795f300086d5ca6.m3u8"
+        },
+        {
+          "name": "CONCERT CHANNEL",
+          "image": "https://images.pluto.tv/channels/6868152657543d1f8be4ece3/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-6868152657543d1f8be4ece3.m3u8"
+        },
+
+		 {
+          "name": "MUSIC BOX HITS",
+          "image": "https://musicboxhits.com/music_box_hits_logo.png",
+          "url": "https://dash2.antik.sk/stream/hisi_mb_hits/playlist_cbcs.mpd",
+          "license_type": "widevine",
+          "license_key": "https://drm.antik.sk/widevine/key",
+          "headers": {
+            "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+            "Referer": "https://webtv.sk/"
+          }
+        },
+        {
+          "name": "MUSIC BOX DANCE",
+          "image": "https://musicboxdance.com/music_box_dance_logo.png",
+          "url": "https://dash2.antik.sk/stream/hisi_mb_dance/playlist_cbcs.mpd",
+          "license_type": "widevine",
+          "license_key": "https://drm.antik.sk/widevine/key",
+          "headers": {
+            "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+            "Referer": "https://webtv.sk/"
+          }
+        },
+        {
+          "name": "MUSIC BOX CLASSIC",
+          "image": "https://musicboxclassic.com/music_box_classic_logo.png",
+          "url": "https://dash2.antik.sk/stream/hisi_mb_classics/playlist_cbcs.mpd",
+          "license_type": "widevine",
+          "license_key": "https://drm.antik.sk/widevine/key",
+          "headers": {
+            "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+            "Referer": "https://webtv.sk/"
+          }
+        },
+        {
+          "name": "MUSIC BOX SEXY",
+          "image": "https://musicboxsexy.com/music_box_sexy_logo.png",
+          "url": "https://dash2.antik.sk/stream/hisi_mb_sexy/playlist_cbcs.mpd",
+          "license_type": "widevine",
+          "license_key": "https://drm.antik.sk/widevine/key",
+          "headers": {
+            "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+            "Referer": "https://webtv.sk/"
+          }
+        },
+        {
+          "name": "Holidayscapes",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500038R6_20251230T035626SQUARE.png",
+          "url": "https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8"
+        },
+        {
+          "name": "Conciertos Por Stingray",
+          "image": "https://images.pluto.tv/channels/5f85ca40eda1b10007b967cd/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-5f85ca40eda1b10007b967cd.m3u8"
+        },
+        {
+          "name": "Stingray Qello Concerts",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500024YB_20260421T141917SQUARE.png",
+          "url": "https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Classic Rock",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000180U_20250630T232430SQUARE.png",
+          "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8"
+        },
+
+
+		 {
+          "name": "MUSIC BOX HITS",
+          "image": "https://musicboxhits.com/music_box_hits_logo.png",
+          "url": "https://dash2.antik.sk/stream/hisi_mb_hits/playlist_cbcs.mpd",
+          "license_type": "widevine",
+          "license_key": "https://drm.antik.sk/widevine/key",
+          "headers": {
+            "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+            "Referer": "https://webtv.sk/"
+          }
+        },
+        {
+          "name": "MUSIC BOX DANCE",
+          "image": "https://musicboxdance.com/music_box_dance_logo.png",
+          "url": "https://dash2.antik.sk/stream/hisi_mb_dance/playlist_cbcs.mpd",
+          "license_type": "widevine",
+          "license_key": "https://drm.antik.sk/widevine/key",
+          "headers": {
+            "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+            "Referer": "https://webtv.sk/"
+          }
+        },
+        {
+          "name": "MUSIC BOX CLASSIC",
+          "image": "https://musicboxclassic.com/music_box_classic_logo.png",
+          "url": "https://dash2.antik.sk/stream/hisi_mb_classics/playlist_cbcs.mpd",
+          "license_type": "widevine",
+          "license_key": "https://drm.antik.sk/widevine/key",
+          "headers": {
+            "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+            "Referer": "https://webtv.sk/"
+          }
+        },
+        {
+          "name": "MUSIC BOX SEXY",
+          "image": "https://musicboxsexy.com/music_box_sexy_logo.png",
+          "url": "https://dash2.antik.sk/stream/hisi_mb_sexy/playlist_cbcs.mpd",
+          "license_type": "widevine",
+          "license_key": "https://drm.antik.sk/widevine/key",
+          "headers": {
+            "User-Agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2",
+            "Referer": "https://webtv.sk/"
+          }
+        },
+        {
+          "name": "Holidayscapes",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500038R6_20251230T035626SQUARE.png",
+          "url": "https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8"
+        },
+        {
+          "name": "Conciertos Por Stingray",
+          "image": "https://images.pluto.tv/channels/5f85ca40eda1b10007b967cd/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-5f85ca40eda1b10007b967cd.m3u8"
+        },
+        {
+          "name": "Stingray Qello Concerts",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500024YB_20260421T141917SQUARE.png",
+          "url": "https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Classic Rock",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000180U_20250630T232430SQUARE.png",
+          "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8"
+        },
+
+		 {
+          "name": "Stingray Classica",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Stingray_Classica_Logo_10.2019.svg/3840px-Stingray_Classica_Logo_10.2019.svg.png",
+          "url": "https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray CMusic",
+          "image": "https://i.imgur.com/3UppN5P.png",
+          "url": "https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray DJAZZ",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500025GS_20240826T191202SQUARE.png",
+          "url": "https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Movie Music",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700003DP_20260421T141750SQUARE.png",
+          "url": "https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Easy Listening",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500011J3_20260421T143139SQUARE.png",
+          "url": "https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Flashback 70s",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500008IJ_20260421T143136SQUARE.png",
+          "url": "https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Hit List",
+          "image": "https://i.imgur.com/lgpIwId.png",
+          "url": "https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Holiday Hits",
+          "image": "https://i.imgur.com/4xVVKH8.png",
+          "url": "https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Hot Country",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300021KV_20251230T035621SQUARE.png",
+          "url": "https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Karaoke Por Stingray",
+          "image": "https://images.pluto.tv/channels/5f85cf621d6d2200079f1de0/colorLogoPNG.png",
+          "url": "https://jmp2.uk/plu-5f85cf621d6d2200079f1de0.m3u8"
+        },
+        {
+          "name": "Stingray Karaoke US",
+          "image": "https://i.imgur.com/9TLTLS3.png",
+          "url": "https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Hip Hop",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500010MT_20260421T141910SQUARE.png",
+          "url": "https://jmp2.uk/stvp-USBD3500010MT"
+        },
+        {
+          "name": "Stingray Euro Hits",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700002UF_20260421T143051SQUARE.png",
+          "url": "https://lotus.stingray.com/manifest/ose-214ads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Soft Hits",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700007GV_20260421T143101SQUARE.png",
+          "url": "https://jmp2.uk/stvp-US4700007GV"
+        },
+        {
+          "name": "Stingray Jukebox Oldies",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700006XL_20260421T143057SQUARE.png",
+          "url": "https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Country Greats",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700005EA_20260421T143054SQUARE.png",
+          "url": "https://jmp2.uk/stvp-US4700005EA"
+        },
+        {
+          "name": "Stingray Hot Country",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300021KV_20251230T035621SQUARE.png",
+          "url": "https://jmp2.uk/stvp-USBD3300021KV"
+        },
+        {
+          "name": "Stingray Greatest Hits",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500022DN_20251230T035623SQUARE.png",
+          "url": "https://jmp2.uk/stvp-USBD3500022DN"
+        },
+        {
+          "name": "Stingray Naturescape",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAK3508705A_20250630T232500SQUARE.png",
+          "url": "https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Nothin' But 90s",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000149S_20260421T143145SQUARE.png",
+          "url": "https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Pop Adult",
+          "image": "https://i.imgur.com/H2ugC9L.png",
+          "url": "https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Remember the 80s",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300022QK_20260421T143132SQUARE.png",
+          "url": "https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Rock Alternative",
+          "image": "https://i.imgur.com/mt8ulVX.png",
+          "url": "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Romance Latino",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500017CE_20260421T141914SQUARE.png",
+          "url": "https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Smooth Jazz",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD35000128A_20260421T143142SQUARE.png",
+          "url": "https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Soul Storm",
+          "image": "https://i.imgur.com/dU1KC3f.png",
+          "url": "https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray The Spa",
+          "image": "https://i.imgur.com/ywAN923.png",
+          "url": "https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Today's KPOP",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500016NH_20250630T232451SQUARE.png",
+          "url": "https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Today's Latin Pop",
+          "image": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500009Y3_20260421T141859SQUARE.png",
+          "url": "https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray Urban Beat",
+          "image": "https://i.imgur.com/Os3kRRP.png",
+          "url": "https://lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u8"
+        },
+        {
+          "name": "Stingray iConcerts",
+          "image": "https://i.postimg.cc/2ygd92x5/stingray-iconcerts.png",
+          "url": "https://dash2.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8"
+        },
+
+		
+  {
+          "name": "MOVIE MUSIC BY STINGRAY",
+          "image": "https://i.postimg.cc/mrFCmvpg/movie-music-by-stingray.png",
+          "url": "https://d3f4oii5n0oeqi.cloudfront.net/11701/88814585/hls/master.m3u8?ads.xumo_channelId=88814585"
+        },
+        {
+          "name": "TIKTOK RADIO",
+          "image": "https://i.postimg.cc/LsbR87mL/tiktok-radio.png",
+          "url": "https://d3f4oii5n0oeqi.cloudfront.net/11701/88814594/hls/master.m3u8?ads.xumo_channelId=88814594"
+        },
+        {
+          "name": "BOX PLAYLIST",
+          "image": "https://i.ibb.co/RHVnH98/box-playlist.png",
+          "url": "https://d3e900fnvjyq99.cloudfront.net/d/BKFNLVLBL20NVRK6FYE0/hls3/now_-1m_15s/m.m3u8"
+        },
+        {
+          "name": "VClassicTV",
+          "image": "https://i.postimg.cc/ZK6g0tTn/vclassic-tv.png",
+          "url": "https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8"
+        },
+        {
+          "name": "VClassicTV Tropical",
+          "image": "https://i.postimg.cc/SRLDDptg/vclassic-tv-tropical.png",
+          "url": "https://5eaccbab48461.streamlock.net:1936/8076/8076/playlist.m3u8"
+        },
+        {
+          "name": "CANELA MUSIC HITS",
+          "image": "https://i.postimg.cc/QCWpnNFS/CANELA-HITS-0-16x9.webp",
+          "url": "https://amg00658-amg00658c45-canelatv-international-7232.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00658-canelamediafast-canelamusichits-canelatvinternational/playlist.m3u8"
+        },
+        {
+          "name": "CANELA REGIONAL MX",
+          "image": "https://i.postimg.cc/bNk5Zpmk/CANELA-REGIONAL-MX-0-16x9.webp",
+          "url": "https://amg00658-amg00658c46-canelatv-international-7298.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-channelb-canelatvinternational/playlist.m3u8"
+        },
+        {
+          "name": "MI GENTE 3.0",
+          "image": "https://i.ibb.co/QMJ9YNS/mi-gente-3-0.png",
+          "url": "https://byecableiptvnew3.ddns.net:443/ENVIVOMIGENTE/index.m3u8"
+        },
+        {
+          "name": "TOP TV",
+          "image": "https://i.ibb.co/svkq8Y7H/Top-TV-logo-svg.png",
+          "url": "https://isaocorp.cloudecast.com/toptv/tracks-v1a1/mono.m3u8"
+        },
+        {
+          "name": "NEW KPOP",
+          "image": "https://i.ibb.co/BGxBxvX/new-kpop.png",
+          "url": "https://d3sp12rkfenklh.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8590bzk53m6cd/live/newid_338_fd18dfd9/samsung_tvplus/index.m3u8?apikey=b97c7a7d0c82424bb607e141ef215779&auth=2fc034f7-8ea7eec6-1badd192-856e5919"
+        },
+        {
+          "name": "K-POP BY CJ ENM",
+          "image": "https://i.ibb.co/WkFpM7k/k-pop-cj-enm.png",
+          "url": "https://d3kmrn2mstrnk5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7ppcp3lxg7oer/f4acc9ba_daae_4ed0_b836_32126cead919/hls/playlist.m3u8"
+        },
+        {
+          "name": "TRACE URBAN",
+          "image": "https://i.imgur.com/DLIbUMx.png",
+          "url": "https://amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rakutenus/playlist.m3u8"
+        },
+        {
+          "name": "TRACE HITS",
+          "image": "https://i.imgur.com/Vvxz6KX.png",
+          "url": "https://channels.trace.plus/Traceprod/URBAN_FR/.m3u8"
+        },
+        {
+          "name": "TRACE LATINA",
+          "image": "https://i.imgur.com/CUVAi4u.png",
+          "url": "https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist1080P.m3u8"
+        },
+        {
+          "name": "TRACE GOSPEL",
+          "image": "https://i.imgur.com/X0UmU3K.png",
+          "url": "https://channels.trace.plus/Traceprod/GOSPEL_FR/.m3u8"
+        },
+        {
+          "name": "TRACE BRASIL",
+          "image": "https://i.imgur.com/DFBocPu.png",
+          "url": "https://amg01131-tracetv-amg01131c4-stirr-us-4390.playouts.now.amagi.tv/playlist.m3u8"
+        },
+        {
+          "name": "TRACE UK",
+          "image": "https://a.jsrdn.com/hls/23073/trace-uk/logo_20240627_183320_70.png",
+          "url": "https://channels.trace.plus/Traceprod/UK_FAST/abr.m3u8"
+        },
+        {
+          "name": "COOL SUMMER",
+          "image": "https://i.ibb.co/7k7VVLd/cool-summer.png",
+          "url": "https://d3mza6qljp67l5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rpc4qub3zg7qt/csts.m3u8"
+        },
+        {
+          "name": "CMC TV",
+          "image": "https://media.tvup.cloud/canales/color_lg_5b1e8713dd713247dee47267.png",
+          "url": "https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/chunklist.m3u8"
+        },
+        {
+          "name": "DEF JAM",
+          "image": "https://i.ibb.co/Bq0jhwL/def-jam.png",
+          "url": "https://d1t9jj3kgy7bur.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m84lyt8jpwc3r/gigs.m3u8"
+        },
+        {
+          "name": "HIP HOP TV",
+          "image": "https://i.ibb.co/JrGSVR4/hip-hop-tv.png",
+          "url": "https://9ea6ba0f84904cf4b17433f6a489638b.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Samsung-it_HipHopTV/playlist.m3u8"
+        },
+        {
+          "name": "ROCK TV",
+          "image": "https://i.ibb.co/myJgqVR/ROCK-TV.png",
+          "url": "https://3ff10b5c36cb4729a63d9a2eb5e629f7.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Samsung-it_RockTV/playlist.m3u8"
+        },
+        {
+          "name": "70-80 it",
+          "image": "https://i.ibb.co/HTm3wJW/70-80-it.png",
+          "url": "https://585b674743bbb.streamlock.net/9050/9050/chunklist_w2077975936.m3u8"
+        },
+        {
+          "name": "NOW 70s",
+          "image": "https://i.ibb.co/nyVp8rQ/NOW-70s.png",
+          "url": "http://118.142.17.190:8278/now70hls/playlist.m3u8"
+        },
+        {
+          "name": "NOW 80s",
+          "image": "https://i.ibb.co/MxMq06s1/NOW-80s-logo.png",
+          "url": "http://118.142.17.190:8278/now80hls/playlist.m3u8"
+        },
+        {
+          "name": "NOW 90s 00s",
+          "image": "https://i.postimg.cc/Jn7T2Zmz/now-90s00s.png",
+          "url": "http://118.142.17.190:8278/now00hls/playlist.m3u8"
+        },
+        {
+          "name": "NOW ROCK",
+          "image": "https://i.postimg.cc/BQ8g5X43/NOW-Rock-logo.png",
+          "url": "http://118.142.17.190:8278/now90hls/playlist.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "name": "RETRO PLUS SEÑAL 1",
+          "image": "https://i.postimg.cc/nzGHPFxc/407b41e3649e464cd4a478c2858e6e2e1b3b85536634ab2188f23eb5402fe438.png",
+          "url": "https://video06.logicahost.com.br/retropluslive01/retropluslive01/playlist.m3u8"
+        },
+        {
+          "name": "RETRO PLUS SEÑAL 2",
+          "image": "https://i.postimg.cc/nzGHPFxc/407b41e3649e464cd4a478c2858e6e2e1b3b85536634ab2188f23eb5402fe438.png",
+          "url": "https://video06.logicahost.com.br/retropluslive02/retropluslive02/playlist.m3u8"
+        },
+        {
+          "name": "RADIO CAPITAL",
+          "image": "https://i.postimg.cc/4xkSmztV/Radio-Capital-logo-2020-svg.png",
+          "url": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8"
+        }
+   
     ]
   },
   {
