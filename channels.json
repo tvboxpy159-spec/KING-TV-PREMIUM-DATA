@@ -788,7 +788,141 @@
         },
         "status": "ok"
       }
-   
+
+		
+        ]
+  },
+  {
+    "name": "🇵🇾PARAGUAY INTERIOR",
+    "samples": [
+      {
+        "number": 281,
+        "name": "ÑANDEPORTETEPE TV",
+        "callSign": "ÑANDEPORTETEPE TV",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/3RPPL5bF/subida-be72041f.jpg",
+        "mpd": "https://stmv3.voxtvhd.com.br/nandeportetepe/nandeportetepe/playlist.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      }
+      
+		
+		{
+        "number": 280,
+        "name": "CANAL 8 INTERIOR",
+        "callSign": "CANAL 8 INTERIOR",
+        "id": "YrkCRN4Ac20IiEOGuMSpfw",
+        "logo": "https://i.postimg.cc/MHjFRM9r/4958546164668108119-(1).jpg",
+        "mpd": "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "mpd_download_failed"
+      },
+      {
+        "number": 281,
+        "name": "PANAMBI TV",
+        "callSign": "PANAMBI TV",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/rFDfDrDC/images-(91).jpg",
+        "mpd": "https://video.wilohosting.com:19360/cadenamastertv/cadenamastertv.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "mpd_download_failed"
+      },
+      {
+        "number": 281,
+        "name": "7 CAAGUAZU",
+        "callSign": "7 CAAGUAZU",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/VNm9WrNP/images-(92).jpg",
+        "mpd": "https://video.wilohosting.com:19360/canal7tvcablecaaguazu/canal7tvcablecaaguazu.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "mpd_download_failed"
+      },
+      {
+        "number": 281,
+        "name": "OASIS TV",
+        "callSign": "OASIS TV",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/dVq9cHbJ/images-(93).jpg",
+        "mpd": "https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      },
+    {
+        "number": 281,
+        "name": "OVIEDO TV",
+        "callSign": "OVIEDO TV",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/5NktfjGg/images-(94).jpg",
+        "mpd": "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      },
+{
+        "number": 281,
+        "name": "ALMAYA TV",
+        "callSign": "ALMAYA TV",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/SKbkK9GJ/images-(95).jpg",
+        "mpd": "https://video.hostingcaaguazu.com:19360/almayatv/almayatv.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      },
+{
+        "number": 281,
+        "name": "MBOCAYATY TV",
+        "callSign": "MBOCAYATY TV",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/nrC62VkF/descarga-(18).jpg",
+        "mpd": "https://video.wilohosting.com:19360/mbocayatytv/mbocayatytv.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      }
+
+
+
+
+
+		
         ]
   },
   {
