@@ -1437,7 +1437,272 @@
         },
         "status": "ok"
       }
-           
+		
+		        ]
+  },
+  {
+    "name": "🇦🇷ARGENTINA SIN BLOQUEOS",
+    "samples": [
+      {
+        "number": 281,
+        "name": "TELEFE",
+        "callSign": "TELEFE",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/DwW6fjvP/descarga-(12).png",
+        "mpd": "http://200.80.230.125:5056/Live/2a23744c7d708be79c0781f603b71e2a/telefe.playlist.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      },
+      
+		
+		{
+        "number": 280,
+        "name": "TRCE ARG",
+        "callSign": "TRECE ARG",
+        "id": "YrkCRN4Ac20IiEOGuMSpfw",
+        "logo": "https://i.postimg.cc/DwW6fjvP/descarga-(12).png",
+        "mpd": "http://200.80.230.125:5056/Live/2a23744c7d708be79c0781f603b71e2a/eltrece.playlist.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "mpd_download_failed"
+      },
+      {
+        "number": 281,
+        "name": "TV PUBLICA",
+        "callSign": "TV PUBLICA",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/DwW6fjvP/descarga-(12).png",
+        "mpd": "http://200.80.230.125:5056/Live/2a23744c7d708be79c0781f603b71e2a/tvpublica.playlist.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "mpd_download_failed"
+      },
+      {
+        "number": 281,
+        "name": "AMERICA",
+        "callSign": "AMERICA",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/DwW6fjvP/descarga-(12).png",
+        "mpd": "http://200.80.230.125:5056/Live/2a23744c7d708be79c0781f603b71e2a/americatv.playlist.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "mpd_download_failed"
+      },
+      {
+        "number": 281,
+        "name": "TN NOTICIAS",
+        "callSign": "TN NOTICIAS",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/DwW6fjvP/descarga-(12).png",
+        "mpd": "http://200.80.230.125:5056/Live/2a23744c7d708be79c0781f603b71e2a/tn.playlist.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      },
+    {
+        "number": 281,
+        "name": "RURAL",
+        "callSign": "RURAL",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/DwW6fjvP/descarga-(12).png",
+        "mpd": "http://200.80.230.125:5056/Live/2a23744c7d708be79c0781f603b71e2a/rural.playlist.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      },
+{
+        "number": 281,
+        "name": "ARGENTINISIMA",
+        "callSign": "ARGENTINISIMA",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/DwW6fjvP/descarga-(12).png",
+        "mpd": "http://200.80.230.125:5056/Live/2a23744c7d708be79c0781f603b71e2a/argentinisima.playlist.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      },
+{
+        "number": 281,
+        "name": "TIERRA MIA",
+        "callSign": "TIERRA MIA",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/DwW6fjvP/descarga-(12).png",
+        "mpd": "http://200.80.230.125:5056/Live/2a23744c7d708be79c0781f603b71e2a/tierramiatv.playlist.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      },
+           {
+        "number": 281,
+        "name": "C5N",
+        "callSign": "C5N",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/DwW6fjvP/descarga-(12).png",
+        "mpd": "http://200.80.230.125:5056/Live/2a23744c7d708be79c0781f603b71e2a/c5n.playlist.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      },
+		{
+        "number": 281,
+        "name": "CRONICA",
+        "callSign": "CRONICA",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/DwW6fjvP/descarga-(12).png",
+        "mpd": "http://200.80.230.125:5056/Live/2a23744c7d708be79c0781f603b71e2a/CronicaTv.playlist.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      },
+		{
+        "number": 281,
+        "name": "A24",
+        "callSign": "A24",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/DwW6fjvP/descarga-(12).png",
+        "mpd": "http://200.80.230.125:5056/Live/2a23744c7d708be79c0781f603b71e2a/a24.playlist.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      },
+		{
+        "number": 281,
+        "name": "LA NACION",
+        "callSign": "LA NACION",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/DwW6fjvP/descarga-(12).png",
+        "mpd": "http://200.80.230.125:5056/Live/2a23744c7d708be79c0781f603b71e2a/lntv.playlist.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      },
+
+		{
+        "number": 281,
+        "name": "NET TV",
+        "callSign": "NET TV",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/DwW6fjvP/descarga-(12).png",
+        "mpd": "http://200.80.230.125:5056/Live/2a23744c7d708be79c0781f603b71e2a/CanalNet_720.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      },
+		
+		{
+        "number": 281,
+        "name": "5 SATELITAL",
+        "callSign": "5 SATELITAL",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/DwW6fjvP/descarga-(12).png",
+        "mpd": "http://200.80.230.125:5056/Live/2a23744c7d708be79c0781f603b71e2a/t5satelital.playlist.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      },
+		{
+        "number": 281,
+        "name": "NUEVE LITORAL",
+        "callSign": "NUEVE LITORAL",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/DwW6fjvP/descarga-(12).png",
+        "mpd": "http://200.80.230.125:5056/Live/2a23744c7d708be79c0781f603b71e2a/nuevelitoral_360.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      },
+		{
+        "number": 281,
+        "name": "7 SALTA",
+        "callSign": "7 SALTA",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/DwW6fjvP/descarga-(12).png",
+        "mpd": "http://200.80.230.125:5056/Live/2a23744c7d708be79c0781f603b71e2a/canal7salta.playlist.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      },
+		{
+        "number": 281,
+        "name": "CANAL LUZ",
+        "callSign": "CANAL LUZ",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/DwW6fjvP/descarga-(12).png",
+        "mpd": "http://200.80.230.125:5056/Live/2a23744c7d708be79c0781f603b71e2a/canalluz.playlist.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+       },
+        "status": "mpd_download_failed"
+      }
+		
 			
   ]
   },
