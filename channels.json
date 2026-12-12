@@ -1029,7 +1029,7 @@
   "name": "EVENTOS WEB",
   "category": "EVENTOS WEB",
   "logo": "",
-  "url": "https://futbollibrehoy.org/embed/eventos.html?r=aHR0cHM6Ly90dmY5MC5jb20vMS5waHA/c3RyZWFtPWVzcG4z",
+  "url": "https://api.wdtv.app/api/hls?t=eyJ1cmwiOiJodHRwczovL2ZobHNwb3J0OTU2LmNkcTgwNW5ldGgueHl6L3Rva2VuLUxpUGRzbWR6d29TMm1mQUZyS3JTaVJXeFJEMXpqd2klMkJaZ2d5eVppYjJMR1NlbCUyRjNaVGdUTmtpUWExRnQxeCUyQk91d0hrOVhoQWVjTzJGbUlYQmhGdThueWFCZmd2OVk2akl4VDFCWXJYQXhVJTNEYS9jZmFsbC9zMjAwMS92M2IvNzE1cHNzcG5uVUUwcFFiaVkzT2ZMS3hoWkdPNHAzRWdadjUwbzNOJTNEL2hlZHkvc3hfMTAyMDY0OC9pbmRleC5tM3U4IiwiY29udGV4dCI6eyJyZWZlcmVyIjoiaHR0cHM6Ly9tb3JnYW4wMWNmLjhsM2R1c3Bva2VuNTg3dWNsb2NrLmNmZC8iLCJjb3VudHJ5IjoiVVMiLCJjb250aW5lbnQiOiJOQSIsInNhbHQiOiIwMCIsIm1heFJldHJ5VGltZXMiOiIyIiwibWluRmV0Y2hUaW1lb3V0IjoiMy4yIn0sImV4cCI6MTc5NzEzOTgwMH0.VqTGoGIzeK_pFRUSQQljJBuH_Kgq01UQ9PL3rGxs1_I&wt=web%7ERiver+Plate+vs+Rosario+Central&wexp=1797206400&wsig=F3eZc9w7p7e3EgTq22C1cqh_2zLA6VQIvmyGfOD--4E",
   "type": "webview",
   "webViewType": true
 }
