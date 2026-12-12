@@ -11,8 +11,8 @@
         "mpd": "https://edge-live04-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTc5NDQzIiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NhbmFsXzhfQ0JBL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI4ODM1OTYxODUxZTU4ODU0Iiwic2Vzc2lvbl9pZCI6IjM4MDI3ZmJjOWJhMTZkOGIxMDEyN2MxZmE4MjMzYmEzLTE3OTcwMDY2NDItNzM2IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY3NjEyMDgtLWZsb3c6OTk5OTAwMDA2NzYxMjA4OlAiLCJkZXZpY2VfaWQiOiIzODAyN2ZiYzliYTE2ZDhiMTAxMjdjMWZhODIzM2JhMyIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjM2MyIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.BQ_zJ6brj1VJUto-rvxyWUJJuVNyr2yunHC8k6sX3MbxhORbT5-QHRKLzYchKxvk5Jvl2WLd2tXEtYYxHWQuwQ==/live/c3eds/Canal2_PY/SA_Live_dash_enc/Canal2_PY.mpd",
         "key": "13aebb8125517cba1db5e883acc6b13a:8cc191e144359f7c637420ff1a62af3f",
         "headers": {
-          "Origin": "https://web.app.flow.com.ar",
-          "Referer": "https://web.app.flow.com.ar/",
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
         },
         "status": "ok"
