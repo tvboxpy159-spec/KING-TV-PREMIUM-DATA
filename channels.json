@@ -1024,7 +1024,15 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         "status": "mpd_download_failed"
-      }
+      },
+		{
+  "name": "EVENTOS WEB",
+  "category": "EVENTOS WEB",
+  "logo": "",
+  "url": "https://futbollibrehoy.org/embed/eventos.html?r=aHR0cHM6Ly90dmY5MC5jb20vMS5waHA/c3RyZWFtPWVzcG4z",
+  "type": "webview",
+  "webViewType": true
+}
     
     
     ]
