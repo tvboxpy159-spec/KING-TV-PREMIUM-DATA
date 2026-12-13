@@ -967,12 +967,13 @@
        },
         "status": "mpd_download_failed"
       }
- ]
+		
+        ]
   },
   {
-    "name": "▶️ EVENTOS DIARIOS",
+    "name": "▶️ TIGO SPORTS PY",
     "samples": [
-   {
+{
     "id": "evento001",
     "title": "UFC EVENTO",
     "competition": "UFC",
@@ -981,15 +982,6 @@
     "status": "EN VIVO",
     "iframe": "https://web.wdtv.app/embed/v/bQ2zZxHA7GZN"
      },
-        "status": "mpd_download_failed"
-      }
-		
-        ]
-  },
-  {
-    "name": "▶️ TIGO SPORTS PY",
-    "samples": [
-
     {
         "number": 280,
         "name": "TIGO 1",
