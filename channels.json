@@ -968,19 +968,7 @@
         "status": "mpd_download_failed"
       }
 
-		        ]
-  },
-  {
-    "name": "▶️ EVENTOS DEPORTIVOS WEB",
-    "samples": [
-      		{
-  "name": "EVENTOS DEPORTIVOS WEB",
-  "category": "EVENTOS DEPORTIVOS WEB",
-  "logo": "https://i.postimg.cc/jdKDm62Q/d982ccb7-756b-4e05-976e-d3785fd6f77b.png",
-  "url": "https://web.wdtv.app/",
-  "type": "webview",
-  "webViewType": true
-}
+	
       
 
 
