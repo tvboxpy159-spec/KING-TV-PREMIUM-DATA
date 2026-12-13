@@ -967,21 +967,312 @@
        },
         "status": "mpd_download_failed"
       }
+
+[
+  {
+    "name": "▶️ EVENTOS DEPORTIVOS",
+    "samples": [
+      {
+        "id": "v-1533",
+        "title": "19:30 · New York Knicks vs Miami Heat",
+        "url": "https://api.wdtv.app/m3u/new-york-knicks-vs-miami-heat/efvFMUoyWWLF.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls",
+        "logo": "https://web.wdtv.app/api/stream/poster/r07pOBAcM0nhOW13A8_8PB.png"
+      },
+      {
+        "id": "v-1537",
+        "title": "20:00 · Minnesota Timberwolves vs Phoenix Suns",
+        "url": "https://api.wdtv.app/m3u/minnesota-timberwolves-vs-phoenix-suns/4VJXGuC9qEJG.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls",
+        "logo": "https://web.wdtv.app/api/stream/poster/fvu-vXg2KiCyp3-Kd9j7XD.png"
+      },
+      {
+        "id": "v-1550",
+        "title": "20:00 · Washington Capitals vs Colorado Avalanche",
+        "url": "https://api.wdtv.app/m3u/washington-capitals-vs-colorado-avalanche/KALf9GXBfVUz.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1538",
+        "title": "20:30 · Denver Nuggets vs Utah Jazz",
+        "url": "https://api.wdtv.app/m3u/denver-nuggets-vs-utah-jazz/znjCa6UnuP7s.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1539",
+        "title": "21:00 · Atlanta Hawks vs Portland Trail Blazers",
+        "url": "https://api.wdtv.app/m3u/atlanta-hawks-vs-portland-trail-blazers/QXsNAQzgbkf3.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1551",
+        "title": "21:00 · Vancouver Canucks vs Los Angeles Kings",
+        "url": "https://api.wdtv.app/m3u/vancouver-canucks-vs-los-angeles-kings/ouG8b7tE6W9M.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1552",
+        "title": "21:00 · Nashville Predators vs Seattle Kraken",
+        "url": "https://api.wdtv.app/m3u/nashville-predators-vs-seattle-kraken/bThyNNuth3Ys.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1598",
+        "title": "Mañana 04:30 · Kocaelispor vs Genclerbirligi S.K.",
+        "url": "https://api.wdtv.app/m3u/kocaelispor-vs-genclerbirligi-s-k/7EgUBFYbVmQX.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1593",
+        "title": "Mañana 05:15 · PSV Eindhoven vs SC Telstar",
+        "url": "https://api.wdtv.app/m3u/psv-eindhoven-vs-sc-telstar/YfckeGvuLcAb.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1569",
+        "title": "Mañana 05:30 · Lazio vs AS Roma",
+        "url": "https://api.wdtv.app/m3u/lazio-vs-as-roma/d6w7YQNZcVgb.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1565",
+        "title": "Mañana 07:00 · Atletico Madrid vs Valencia CF",
+        "url": "https://api.wdtv.app/m3u/atletico-madrid-vs-valencia-cf/GMnsKgjA8R3b.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1599",
+        "title": "Mañana 07:00 · Caykur Rizespor vs İstanbul Başakşehir FK",
+        "url": "https://api.wdtv.app/m3u/caykur-rizespor-vs-istanbul-basaksehir-fk/pUnTMEw8LYEw.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1600",
+        "title": "Mañana 07:00 · Goztepe vs Konyaspor",
+        "url": "https://api.wdtv.app/m3u/goztepe-vs-konyaspor/5cTaMkLZQu6r.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1594",
+        "title": "Mañana 07:30 · Groningen vs Feyenoord",
+        "url": "https://api.wdtv.app/m3u/groningen-vs-feyenoord/YcXZUf9bso3s.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1595",
+        "title": "Mañana 07:30 · Willem II vs ADO Den Haag",
+        "url": "https://api.wdtv.app/m3u/willem-ii-vs-ado-den-haag/vx8SeCSZd6vD.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1561",
+        "title": "Mañana 08:00 · Arsenal vs Bournemouth",
+        "url": "https://api.wdtv.app/m3u/arsenal-vs-bournemouth/NwLAXDCG9fgb.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1562",
+        "title": "Mañana 08:00 · Brighton vs Everton",
+        "url": "https://api.wdtv.app/m3u/brighton-vs-everton/RCmioXjELMgn.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1563",
+        "title": "Mañana 08:00 · Sunderland vs Nottingham Forest",
+        "url": "https://api.wdtv.app/m3u/sunderland-vs-nottingham-forest/e2WgDRrZxyYC.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1570",
+        "title": "Mañana 08:00 · Inter Milan vs Torino",
+        "url": "https://api.wdtv.app/m3u/inter-milan-vs-torino/3kJGvQNSPdYP.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1586",
+        "title": "Mañana 08:00 · Lorient vs LOSC Lille",
+        "url": "https://api.wdtv.app/m3u/lorient-vs-losc-lille/VfvrDFXnS63A.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1573",
+        "title": "Mañana 08:30 · 1. FSV Mainz 05 vs SC Freiburg",
+        "url": "https://api.wdtv.app/m3u/1-fsv-mainz-05-vs-sc-freiburg/dSwLAPqoJA6F.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1566",
+        "title": "Mañana 09:15 · Deportivo vs Athletic Club",
+        "url": "https://api.wdtv.app/m3u/deportivo-vs-athletic-club/TEnyYViZR8FA.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1590",
+        "title": "Mañana 09:30 · Casa Pia AC vs Nacional da Madeira",
+        "url": "https://api.wdtv.app/m3u/casa-pia-ac-vs-nacional-da-madeira/wGU3HCYZ8NJ5.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1591",
+        "title": "Mañana 09:30 · Moreirense vs FC Famalicao",
+        "url": "https://api.wdtv.app/m3u/moreirense-vs-fc-famalicao/QcsFbNKWxfv5.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1596",
+        "title": "Mañana 09:45 · AZ Alkmaar vs NEC Nijmegen",
+        "url": "https://api.wdtv.app/m3u/az-alkmaar-vs-nec-nijmegen/33ZDSxSttFF7.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1601",
+        "title": "Mañana 10:00 · Fenerbahce vs Trabzonspor",
+        "url": "https://api.wdtv.app/m3u/fenerbahce-vs-trabzonspor/paN6AAj6L6k4.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1587",
+        "title": "Mañana 10:15 · Stade Rennais FC vs AS Monaco",
+        "url": "https://api.wdtv.app/m3u/stade-rennais-fc-vs-as-monaco/VTdWPogKDtfy.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1564",
+        "title": "Mañana 10:30 · Coventry City vs Aston Villa",
+        "url": "https://api.wdtv.app/m3u/coventry-city-vs-aston-villa/JNKhaMqyj43Z.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1574",
+        "title": "Mañana 10:30 · TSG Hoffenheim vs FC Bayern Munich",
+        "url": "https://api.wdtv.app/m3u/tsg-hoffenheim-vs-fc-bayern-munich/7UeXisxWquhK.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1571",
+        "title": "Mañana 11:00 · Parma vs Fiorentina",
+        "url": "https://api.wdtv.app/m3u/parma-vs-fiorentina/QJkmRjXCMHdo.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1567",
+        "title": "Mañana 11:30 · Real Sociedad vs Getafe",
+        "url": "https://api.wdtv.app/m3u/real-sociedad-vs-getafe/Vj9YtVcRcA9q.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1576",
+        "title": "Mañana 12:00 · Cincinnati Bengals vs Kansas City Chiefs",
+        "url": "https://api.wdtv.app/m3u/cincinnati-bengals-vs-kansas-city-chiefs/WM7gLbqEN9Tz.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1577",
+        "title": "Mañana 12:00 · Cleveland Browns vs Atlanta Falcons",
+        "url": "https://api.wdtv.app/m3u/cleveland-browns-vs-atlanta-falcons/Ydhxb4t2aDEN.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1578",
+        "title": "Mañana 12:00 · Detroit Lions vs Tennessee Titans",
+        "url": "https://api.wdtv.app/m3u/detroit-lions-vs-tennessee-titans/WhXe6c3CrvcH.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1579",
+        "title": "Mañana 12:00 · Miami Dolphins vs Chicago Bears",
+        "url": "https://api.wdtv.app/m3u/miami-dolphins-vs-chicago-bears/5ax9uk8UbmDU.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1580",
+        "title": "Mañana 12:00 · New York Jets vs Denver Broncos",
+        "url": "https://api.wdtv.app/m3u/new-york-jets-vs-denver-broncos/9JUwaRSDSgnc.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1581",
+        "title": "Mañana 12:00 · Philadelphia Eagles vs Indianapolis Colts",
+        "url": "https://api.wdtv.app/m3u/philadelphia-eagles-vs-indianapolis-colts/36TcSkFhRUTZ.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1582",
+        "title": "Mañana 12:00 · Washington Commanders vs Houston Texans",
+        "url": "https://api.wdtv.app/m3u/washington-commanders-vs-houston-texans/TSzrM4UfWN2S.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1583",
+        "title": "Mañana 12:00 · Carolina Panthers vs New Orleans Saints",
+        "url": "https://api.wdtv.app/m3u/carolina-panthers-vs-new-orleans-saints/vTQDTHZH6qd8.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1584",
+        "title": "Mañana 12:00 · Baltimore Ravens vs Tampa Bay Buccaneers",
+        "url": "https://api.wdtv.app/m3u/baltimore-ravens-vs-tampa-bay-buccaneers/XYEj5XmzZbFx.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1589",
+        "title": "Mañana 12:00 · Carolina Hurricanes vs Boston Bruins",
+        "url": "https://api.wdtv.app/m3u/carolina-hurricanes-vs-boston-bruins/CkFHHtDE7f7J.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1592",
+        "title": "Mañana 12:00 · Vitoria Guimaraes vs Alverca",
+        "url": "https://api.wdtv.app/m3u/vitoria-guimaraes-vs-alverca/YAFNkb34TpaU.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1575",
+        "title": "Mañana 12:30 · SV Werder Bremen vs Bayer 04 Leverkusen",
+        "url": "https://api.wdtv.app/m3u/sv-werder-bremen-vs-bayer-04-leverkusen/dwmozGEVV7cu.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1597",
+        "title": "Mañana 13:00 · AFC Ajax vs SC Cambuur Leeuwarden",
+        "url": "https://api.wdtv.app/m3u/afc-ajax-vs-sc-cambuur-leeuwarden/6BjGxatNyyWz.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1572",
+        "title": "Mañana 13:45 · Napoli vs AC Milan",
+        "url": "https://api.wdtv.app/m3u/napoli-vs-ac-milan/B3pxrtUCcfN4.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1588",
+        "title": "Mañana 13:45 · Lyon vs Marseille",
+        "url": "https://api.wdtv.app/m3u/lyon-vs-marseille/zUwnCqZpjEfw.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1568",
+        "title": "Mañana 14:00 · Real Madrid vs Osasuna",
+        "url": "https://api.wdtv.app/m3u/real-madrid-vs-osasuna/mAFMhCLCGBGE.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      },
+      {
+        "id": "v-1585",
+        "title": "Mañana 14:00 · Brooklyn Nets vs Boston Celtics",
+        "url": "https://api.wdtv.app/m3u/brooklyn-nets-vs-boston-celtics/NQrjSEbcfwJL.m3u8?l=M2YbB3dBnKNP",
+        "type": "hls"
+      }
+
+
+
+		
 		
         ]
   },
   {
     "name": "▶️ TIGO SPORTS PY",
     "samples": [
-{
-    "id": "evento001",
-    "title": "UFC EVENTO",
-    "competition": "UFC",
-    "date": "2026-12-13",
-    "poster": "https://tusitio.com/ufc.jpg",
-    "status": "EN VIVO",
-    "iframe": "https://web.wdtv.app/embed/v/bQ2zZxHA7GZN"
-     },
+
     {
         "number": 280,
         "name": "TIGO 1",
