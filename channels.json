@@ -968,7 +968,19 @@
         "status": "mpd_download_failed"
       }
 
-		
+		        ]
+  },
+  {
+    "name": "▶️ EVENTOS DEPORTIVOS WEB",
+    "samples": [
+      		{
+  "name": "EVENTOS DEPORTIVOS WEB",
+  "category": "EVENTOS DEPORTIVOS WEB",
+  "logo": "https://i.postimg.cc/jdKDm62Q/d982ccb7-756b-4e05-976e-d3785fd6f77b.png",
+  "url": "https://web.wdtv.app/",
+  "type": "webview",
+  "webViewType": true
+}
       
 
 
@@ -978,8 +990,8 @@
   {
     "name": "▶️ TIGO SPORTS PY",
     "samples": [
-      
-      {
+
+    {
         "number": 280,
         "name": "TIGO 1",
         "callSign": "TIGO 1",
@@ -1024,14 +1036,7 @@
         },
         "status": "mpd_download_failed"
       },
-		{
-  "name": "EVENTOS DEPORTIVOS WEB",
-  "category": "EVENTOS DEPORTIVOS WEB",
-  "logo": "",
-  "url": "https://wdtv.app/api/",
-  "type": "webview",
-  "webViewType": true
-}
+
 		
     
     
