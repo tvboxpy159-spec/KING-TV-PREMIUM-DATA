@@ -977,7 +977,7 @@
   "name": "EVENTOS DEPORTIVOS WEB",
   "category": "EVENTOS DEPORTIVOS WEB",
   "logo": "https://i.postimg.cc/jdKDm62Q/d982ccb7-756b-4e05-976e-d3785fd6f77b.png",
-  "url": "https://api.wdtv.app/api/free/events",
+  "url": "",
   "type": "webview",
   "webViewType": true
 }
