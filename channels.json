@@ -968,11 +968,20 @@
         "status": "mpd_download_failed"
       }
 
-[
+
+      
+
+
+
+		
+		
+        ]
+  },
   {
-    "name": "▶️ EVENTOS DEPORTIVOS",
+    "name": "▶️ TIGO SPORTS Y EVENTOS DIARIOS",
     "samples": [
-      {
+
+   {
         "id": "v-1533",
         "title": "19:30 · New York Knicks vs Miami Heat",
         "url": "https://api.wdtv.app/m3u/new-york-knicks-vs-miami-heat/efvFMUoyWWLF.m3u8?l=M2YbB3dBnKNP",
@@ -1261,19 +1270,11 @@
         "title": "Mañana 14:00 · Brooklyn Nets vs Boston Celtics",
         "url": "https://api.wdtv.app/m3u/brooklyn-nets-vs-boston-celtics/NQrjSEbcfwJL.m3u8?l=M2YbB3dBnKNP",
         "type": "hls"
-      }
-
-
-
+      },
 		
 		
-        ]
-  },
-  {
-    "name": "▶️ TIGO SPORTS PY",
-    "samples": [
-
-    {
+		
+		{
         "number": 280,
         "name": "TIGO 1",
         "callSign": "TIGO 1",
