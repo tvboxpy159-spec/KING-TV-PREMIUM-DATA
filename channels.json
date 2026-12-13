@@ -980,7 +980,9 @@
     "poster": "https://tusitio.com/ufc.jpg",
     "status": "EN VIVO",
     "iframe": "https://web.wdtv.app/embed/v/bQ2zZxHA7GZN"
-  }
+     },
+        "status": "mpd_download_failed"
+      }
 		
         ]
   },
