@@ -968,8 +968,737 @@
         "status": "mpd_download_failed"
       }
 
+	
+        ]
+  },
+  {
+    "name": "▶️ EVENTOS DIARIOS",
+    "samples": [
+	{
+{
+  "name": "▶️ EVENTOS DIARIOS",
+  "samples": [
+    {
+      "number": 281,
+      "name": "EVENTOS 1 WEB",
+      "callSign": "EVENTOS 1 WEB",
+      "id": "v-1533",
+      "logo": "https://web.wdtv.app/api/stream/poster/r07pOBAcM0nhOW13A8_8PB.png",
+      "mpd": "https://api.wdtv.app/m3u/new-york-knicks-vs-miami-heat/efvFMUoyWWLF.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 282,
+      "name": "EVENTOS 2 WEB",
+      "callSign": "EVENTOS 2 WEB",
+      "id": "v-1537",
+      "logo": "https://web.wdtv.app/api/stream/poster/fvu-vXg2KiCyp3-Kd9j7XD.png",
+      "mpd": "https://api.wdtv.app/m3u/minnesota-timberwolves-vs-phoenix-suns/4VJXGuC9qEJG.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 283,
+      "name": "EVENTOS 3 WEB",
+      "callSign": "EVENTOS 3 WEB",
+      "id": "v-1550",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/washington-capitals-vs-colorado-avalanche/KALf9GXBfVUz.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 284,
+      "name": "EVENTOS 4 WEB",
+      "callSign": "EVENTOS 4 WEB",
+      "id": "v-1538",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/denver-nuggets-vs-utah-jazz/znjCa6UnuP7s.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 285,
+      "name": "EVENTOS 5 WEB",
+      "callSign": "EVENTOS 5 WEB",
+      "id": "v-1539",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/atlanta-hawks-vs-portland-trail-blazers/QXsNAQzgbkf3.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 286,
+      "name": "EVENTOS 6 WEB",
+      "callSign": "EVENTOS 6 WEB",
+      "id": "v-1551",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/vancouver-canucks-vs-los-angeles-kings/ouG8b7tE6W9M.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 287,
+      "name": "EVENTOS 7 WEB",
+      "callSign": "EVENTOS 7 WEB",
+      "id": "v-1552",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/nashville-predators-vs-seattle-kraken/bThyNNuth3Ys.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 288,
+      "name": "EVENTOS 8 WEB",
+      "callSign": "EVENTOS 8 WEB",
+      "id": "v-1598",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/kocaelispor-vs-genclerbirligi-s-k/7EgUBFYbVmQX.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 289,
+      "name": "EVENTOS 9 WEB",
+      "callSign": "EVENTOS 9 WEB",
+      "id": "v-1593",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/psv-eindhoven-vs-sc-telstar/YfckeGvuLcAb.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 290,
+      "name": "EVENTOS 10 WEB",
+      "callSign": "EVENTOS 10 WEB",
+      "id": "v-1569",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/lazio-vs-as-roma/d6w7YQNZcVgb.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 291,
+      "name": "EVENTOS 11 WEB",
+      "callSign": "EVENTOS 11 WEB",
+      "id": "v-1565",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/atletico-madrid-vs-valencia-cf/GMnsKgjA8R3b.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 292,
+      "name": "EVENTOS 12 WEB",
+      "callSign": "EVENTOS 12 WEB",
+      "id": "v-1599",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/caykur-rizespor-vs-istanbul-basaksehir-fk/pUnTMEw8LYEw.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 293,
+      "name": "EVENTOS 13 WEB",
+      "callSign": "EVENTOS 13 WEB",
+      "id": "v-1600",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/goztepe-vs-konyaspor/5cTaMkLZQu6r.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 294,
+      "name": "EVENTOS 14 WEB",
+      "callSign": "EVENTOS 14 WEB",
+      "id": "v-1594",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/groningen-vs-feyenoord/YcXZUf9bso3s.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 295,
+      "name": "EVENTOS 15 WEB",
+      "callSign": "EVENTOS 15 WEB",
+      "id": "v-1595",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/willem-ii-vs-ado-den-haag/vx8SeCSZd6vD.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 296,
+      "name": "EVENTOS 16 WEB",
+      "callSign": "EVENTOS 16 WEB",
+      "id": "v-1561",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/arsenal-vs-bournemouth/NwLAXDCG9fgb.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 297,
+      "name": "EVENTOS 17 WEB",
+      "callSign": "EVENTOS 17 WEB",
+      "id": "v-1562",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/brighton-vs-everton/RCmioXjELMgn.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 298,
+      "name": "EVENTOS 18 WEB",
+      "callSign": "EVENTOS 18 WEB",
+      "id": "v-1563",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/sunderland-vs-nottingham-forest/e2WgDRrZxyYC.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 299,
+      "name": "EVENTOS 19 WEB",
+      "callSign": "EVENTOS 19 WEB",
+      "id": "v-1570",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/inter-milan-vs-torino/3kJGvQNSPdYP.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 300,
+      "name": "EVENTOS 20 WEB",
+      "callSign": "EVENTOS 20 WEB",
+      "id": "v-1586",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/lorient-vs-losc-lille/VfvrDFXnS63A.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 301,
+      "name": "EVENTOS 21 WEB",
+      "callSign": "EVENTOS 21 WEB",
+      "id": "v-1573",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/1-fsv-mainz-05-vs-sc-freiburg/dSwLAPqoJA6F.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 302,
+      "name": "EVENTOS 22 WEB",
+      "callSign": "EVENTOS 22 WEB",
+      "id": "v-1566",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/deportivo-vs-athletic-club/TEnyYViZR8FA.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 303,
+      "name": "EVENTOS 23 WEB",
+      "callSign": "EVENTOS 23 WEB",
+      "id": "v-1590",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/casa-pia-ac-vs-nacional-da-madeira/wGU3HCYZ8NJ5.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 304,
+      "name": "EVENTOS 24 WEB",
+      "callSign": "EVENTOS 24 WEB",
+      "id": "v-1591",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/moreirense-vs-fc-famalicao/QcsFbNKWxfv5.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 305,
+      "name": "EVENTOS 25 WEB",
+      "callSign": "EVENTOS 25 WEB",
+      "id": "v-1596",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/az-alkmaar-vs-nec-nijmegen/33ZDSxSttFF7.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 306,
+      "name": "EVENTOS 26 WEB",
+      "callSign": "EVENTOS 26 WEB",
+      "id": "v-1601",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/fenerbahce-vs-trabzonspor/paN6AAj6L6k4.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 307,
+      "name": "EVENTOS 27 WEB",
+      "callSign": "EVENTOS 27 WEB",
+      "id": "v-1587",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/stade-rennais-fc-vs-as-monaco/VTdWPogKDtfy.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 308,
+      "name": "EVENTOS 28 WEB",
+      "callSign": "EVENTOS 28 WEB",
+      "id": "v-1564",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/coventry-city-vs-aston-villa/JNKhaMqyj43Z.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 309,
+      "name": "EVENTOS 29 WEB",
+      "callSign": "EVENTOS 29 WEB",
+      "id": "v-1574",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/tsg-hoffenheim-vs-fc-bayern-munich/7UeXisxWquhK.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 310,
+      "name": "EVENTOS 30 WEB",
+      "callSign": "EVENTOS 30 WEB",
+      "id": "v-1571",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/parma-vs-fiorentina/QJkmRjXCMHdo.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 311,
+      "name": "EVENTOS 31 WEB",
+      "callSign": "EVENTOS 31 WEB",
+      "id": "v-1567",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/real-sociedad-vs-getafe/Vj9YtVcRcA9q.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 312,
+      "name": "EVENTOS 32 WEB",
+      "callSign": "EVENTOS 32 WEB",
+      "id": "v-1576",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/cincinnati-bengals-vs-kansas-city-chiefs/WM7gLbqEN9Tz.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 313,
+      "name": "EVENTOS 33 WEB",
+      "callSign": "EVENTOS 33 WEB",
+      "id": "v-1577",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/cleveland-browns-vs-atlanta-falcons/Ydhxb4t2aDEN.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 314,
+      "name": "EVENTOS 34 WEB",
+      "callSign": "EVENTOS 34 WEB",
+      "id": "v-1578",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/detroit-lions-vs-tennessee-titans/WhXe6c3CrvcH.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 315,
+      "name": "EVENTOS 35 WEB",
+      "callSign": "EVENTOS 35 WEB",
+      "id": "v-1579",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/miami-dolphins-vs-chicago-bears/5ax9uk8UbmDU.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 316,
+      "name": "EVENTOS 36 WEB",
+      "callSign": "EVENTOS 36 WEB",
+      "id": "v-1580",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/new-york-jets-vs-denver-broncos/9JUwaRSDSgnc.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 317,
+      "name": "EVENTOS 37 WEB",
+      "callSign": "EVENTOS 37 WEB",
+      "id": "v-1581",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/philadelphia-eagles-vs-indianapolis-colts/36TcSkFhRUTZ.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 318,
+      "name": "EVENTOS 38 WEB",
+      "callSign": "EVENTOS 38 WEB",
+      "id": "v-1582",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/washington-commanders-vs-houston-texans/TSzrM4UfWN2S.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 319,
+      "name": "EVENTOS 39 WEB",
+      "callSign": "EVENTOS 39 WEB",
+      "id": "v-1583",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/carolina-panthers-vs-new-orleans-saints/vTQDTHZH6qd8.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 320,
+      "name": "EVENTOS 40 WEB",
+      "callSign": "EVENTOS 40 WEB",
+      "id": "v-1584",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/baltimore-ravens-vs-tampa-bay-buccaneers/XYEj5XmzZbFx.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 321,
+      "name": "EVENTOS 41 WEB",
+      "callSign": "EVENTOS 41 WEB",
+      "id": "v-1589",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/carolina-hurricanes-vs-boston-bruins/CkFHHtDE7f7J.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 322,
+      "name": "EVENTOS 42 WEB",
+      "callSign": "EVENTOS 42 WEB",
+      "id": "v-1592",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/vitoria-guimaraes-vs-alverca/YAFNkb34TpaU.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 323,
+      "name": "EVENTOS 43 WEB",
+      "callSign": "EVENTOS 43 WEB",
+      "id": "v-1575",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/sv-werder-bremen-vs-bayer-04-leverkusen/dwmozGEVV7cu.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 324,
+      "name": "EVENTOS 44 WEB",
+      "callSign": "EVENTOS 44 WEB",
+      "id": "v-1597",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/afc-ajax-vs-sc-cambuur-leeuwarden/6BjGxatNyyWz.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 325,
+      "name": "EVENTOS 45 WEB",
+      "callSign": "EVENTOS 45 WEB",
+      "id": "v-1572",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/napoli-vs-ac-milan/B3pxrtUCcfN4.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 326,
+      "name": "EVENTOS 46 WEB",
+      "callSign": "EVENTOS 46 WEB",
+      "id": "v-1588",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/lyon-vs-marseille/zUwnCqZpjEfw.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 327,
+      "name": "EVENTOS 47 WEB",
+      "callSign": "EVENTOS 47 WEB",
+      "id": "v-1568",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/real-madrid-vs-osasuna/mAFMhCLCGBGE.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    },
+    {
+      "number": 328,
+      "name": "EVENTOS 48 WEB",
+      "callSign": "EVENTOS 48 WEB",
+      "id": "v-1585",
+      "logo": "",
+      "mpd": "https://api.wdtv.app/m3u/brooklyn-nets-vs-boston-celtics/NQrjSEbcfwJL.m3u8?l=M2YbB3dBnKNP",
+      "key": null,
+      "headers": {
+        "Origin": "https://portal.app.flow.com.ar",
+        "Referer": "https://portal.app.flow.com.ar/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "status": "mpd_download_failed"
+    }
 
-      
 
 
 
@@ -978,7 +1707,7 @@
         ]
   },
   {
-    "name": "▶️ TIGO SPORTS Y EVENTOS DIARIOS",
+    "name": "▶️ TIGO SPORTS PY",
     "samples": [
 	{
         "number": 280,
@@ -1024,23 +1753,9 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         "status": "mpd_download_failed"
-      },
+      }
 
-		{
-        "number": 281,
-        "name": "EVENTOS 1 WEB",
-        "callSign": "EVENTOS 1 WEB",
-        "id": "C4tG50HQ07Gp-QAvDUyG4g",
-        "logo": "https://i.postimg.cc/RZ5s5L1X/images-(83).jpg",
-        "mpd": "https://api.wdtv.app/m3u/new-york-knicks-vs-miami-heat/efvFMUoyWWLF.m3u8?l=M2YbB3dBnKNP",
-        "key": null,
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "mpd_download_failed"
-      },
+		
     
     
     ]
