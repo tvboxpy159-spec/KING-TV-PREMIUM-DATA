@@ -107,6 +107,21 @@
         },
         "status": "ok"
       },
+		{
+        "number": 7,
+        "name": "TELEFUTURO PRUEBA",
+        "callSign": "TLFUTURO PRUEBA",
+        "id": "-bnHtfXDLsZqhGgrb6QmHQ",
+        "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/-bnHtfXDLsZqhGgrb6QmHQ?tags=CH_LOGO",
+        "mpd": "http://158.172.217.18:8000/play/a0ns/index.m3u8",
+        "key": "ed2e9a12e8ae518192c371b6ee86744b:7eaa24ac6e23fd7be2d48005d916eeb4",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
       {
         "number": 8,
         "name": "UNICANAL",
