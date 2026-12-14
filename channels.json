@@ -3101,62 +3101,46 @@
         "status": "ok"
       },
 		
-  {
+ {
     "name": "ESPN 1",
     "image": "https://i.postimg.cc/xT9kjCFn/ESPN-BRASIL.png",
     "url": "https://cdn-1.netplaygo.com.br/ESPN/tracks-v1a1/mono.m3u8"
   },
-        "status": "ok"
-      },
   {
     "name": "ESPN 2",
     "image": "https://i.postimg.cc/xT9kjCFn/ESPN-BRASIL.png",
     "url": "https://cdn-1.netplaygo.com.br/ESPN_2/tracks-v1a1/mono.m3u8"
   },
-        "status": "ok"
-      },
   {
     "name": "ESPN 3",
     "image": "https://i.postimg.cc/xT9kjCFn/ESPN-BRASIL.png",
     "url": "https://cdn-1.netplaygo.com.br/ESPN_3/tracks-v1a1/mono.m3u8"
   },
-        "status": "ok"
-      },
   {
     "name": "ESPN 4",
     "image": "https://i.postimg.cc/xT9kjCFn/ESPN-BRASIL.png",
     "url": "https://cdn-1.netplaygo.com.br/ESPN_4/tracks-v1a1/mono.m3u8"
   },
-        "status": "ok"
-      },
   {
     "name": "ESPN 5",
     "image": "https://i.postimg.cc/xT9kjCFn/ESPN-BRASIL.png",
     "url": "https://cdn-1.netplaygo.com.br/ESPN_5/tracks-v1a1/mono.m3u8"
   },
-        "status": "ok"
-      },
   {
     "name": "ESPN 6",
     "image": "https://i.postimg.cc/xT9kjCFn/ESPN-BRASIL.png",
     "url": "https://cdn-1.netplaygo.com.br/ESPN_6/tracks-v1a1/mono.m3u8"
   },
-        "status": "ok"
-      },
   {
     "name": "X SPORTS BRASIL",
     "image": "https://i.postimg.cc/SRgzbb4C/descarga-(1).jpg",
     "url": "https://cdn-1.netplaygo.com.br/XSPORTS/tracks-v1a1/mono.m3u8"
   },
-        "status": "ok"
-      },
   {
     "name": "BAND SPORTS BRASIL",
     "image": "https://i.postimg.cc/SRgzbb4C/descarga-(1).jpg",
     "url": "https://cdn-1.netplaygo.com.br/BAN_SPORTS/tracks-v1a1/mono.m3u8"
-  },
-        "status": "ok"
-      }
+  }
 
 			
 
