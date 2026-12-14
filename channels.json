@@ -3099,9 +3099,117 @@
                     "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
  },
         "status": "ok"
-      }
+      },
+			
+ {
+                "name": "ESPN 1",
+                "url": "https://cdn-1.netplaygo.com.br/ESPN/tracks-v1a1/mono.m3u8",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://m3ukodi.com/php/clearkey_hextobase64/results.php?key%5B%5D=7b2322a273843921a43e2c61dac7cae3&keyid%5B%5D=902e5ec0e3d05e665daa32fc23f4f59e",
+                "icono": "https://i.postimg.cc/xT9kjCFn/ESPN-BRASIL.png",
+                "headers": {
+                     "Origin": "https://www.primevideo.com", 
+                  "Referer": "https://www.primevideo.com/", 
+                    "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+ },
+        "status": "ok"
+      },
 
+ {
+                "name": "ESPN 2",
+                "url": "https://cdn-1.netplaygo.com.br/ESPN_2/tracks-v1a1/mono.m3u8",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://m3ukodi.com/php/clearkey_hextobase64/results.php?key%5B%5D=7b2322a273843921a43e2c61dac7cae3&keyid%5B%5D=902e5ec0e3d05e665daa32fc23f4f59e",
+                "icono": "https://i.postimg.cc/xT9kjCFn/ESPN-BRASIL.png",
+                "headers": {
+                     "Origin": "https://www.primevideo.com", 
+                  "Referer": "https://www.primevideo.com/", 
+                    "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+ },
+        "status": "ok"
+      },
 
+ {
+                "name": "ESPN 3",
+                "url": "https://cdn-1.netplaygo.com.br/ESPN_3/tracks-v1a1/mono.m3u8",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://m3ukodi.com/php/clearkey_hextobase64/results.php?key%5B%5D=7b2322a273843921a43e2c61dac7cae3&keyid%5B%5D=902e5ec0e3d05e665daa32fc23f4f59e",
+                "icono": "https://i.postimg.cc/xT9kjCFn/ESPN-BRASIL.png",
+                "headers": {
+                     "Origin": "https://www.primevideo.com", 
+                  "Referer": "https://www.primevideo.com/", 
+                    "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+ },
+        "status": "ok"
+      },
+
+ {
+                "name": "ESPN 4",
+                "url": "https://cdn-1.netplaygo.com.br/ESPN_4/tracks-v1a1/mono.m3u8",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://m3ukodi.com/php/clearkey_hextobase64/results.php?key%5B%5D=7b2322a273843921a43e2c61dac7cae3&keyid%5B%5D=902e5ec0e3d05e665daa32fc23f4f59e",
+                "icono": "https://i.postimg.cc/xT9kjCFn/ESPN-BRASIL.png",
+                "headers": {
+                     "Origin": "https://www.primevideo.com", 
+                  "Referer": "https://www.primevideo.com/", 
+                    "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+ },
+        "status": "ok"
+      },
+
+ {
+                "name": "ESPN 5",
+                "url": "https://cdn-1.netplaygo.com.br/ESPN_5/tracks-v1a1/mono.m3u8",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://m3ukodi.com/php/clearkey_hextobase64/results.php?key%5B%5D=7b2322a273843921a43e2c61dac7cae3&keyid%5B%5D=902e5ec0e3d05e665daa32fc23f4f59e",
+                "icono": "https://i.postimg.cc/xT9kjCFn/ESPN-BRASIL.png",
+                "headers": {
+                     "Origin": "https://www.primevideo.com", 
+                  "Referer": "https://www.primevideo.com/", 
+                    "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+ },
+        "status": "ok"
+      },
+ {
+                "name": "ESPN 6",
+                "url": "https://cdn-1.netplaygo.com.br/ESPN_6/tracks-v1a1/mono.m3u8",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://m3ukodi.com/php/clearkey_hextobase64/results.php?key%5B%5D=7b2322a273843921a43e2c61dac7cae3&keyid%5B%5D=902e5ec0e3d05e665daa32fc23f4f59e",
+                "icono": "https://i.postimg.cc/xT9kjCFn/ESPN-BRASIL.png",
+                "headers": {
+                     "Origin": "https://www.primevideo.com", 
+                  "Referer": "https://www.primevideo.com/", 
+                    "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+ },
+        "status": "ok"
+      },
+			 {
+                "name": "X SPORTS BRASIL",
+                "url": "https://cdn-1.netplaygo.com.br/XSPORTS/tracks-v1a1/mono.m3u8",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://m3ukodi.com/php/clearkey_hextobase64/results.php?key%5B%5D=7b2322a273843921a43e2c61dac7cae3&keyid%5B%5D=902e5ec0e3d05e665daa32fc23f4f59e",
+                "icono": "https://i.postimg.cc/SRgzbb4C/descarga-(1).jpg",
+                "headers": {
+                     "Origin": "https://www.primevideo.com", 
+                  "Referer": "https://www.primevideo.com/", 
+                    "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+ },
+        "status": "ok"
+      },
+			
+			 {
+                "name": "BAND SPORTS BRASIL",
+                "url": "https://cdn-1.netplaygo.com.br/BAN_SPORTS/tracks-v1a1/mono.m3u8",
+                "type": "CLEARKEY",
+                "drm_license_uri": "https://m3ukodi.com/php/clearkey_hextobase64/results.php?key%5B%5D=7b2322a273843921a43e2c61dac7cae3&keyid%5B%5D=902e5ec0e3d05e665daa32fc23f4f59e",
+                "icono": "https://i.postimg.cc/SRgzbb4C/descarga-(1).jpg",
+                "headers": {
+                     "Origin": "https://www.primevideo.com", 
+                  "Referer": "https://www.primevideo.com/", 
+                    "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+ },
+        "status": "ok"
+      }	
 			
     ]
   },
@@ -4428,6 +4536,11 @@
         },
         "status": "ok"
       }
+
+
+
+
+		
 
 		
       ]
