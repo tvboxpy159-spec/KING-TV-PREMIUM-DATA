@@ -4354,162 +4354,972 @@
         "icono": "https://i.postimg.cc/pX47JBKH/download-19.jpg",
         "url": "https://7bb2f486b8cd470296181dff19a115d0.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-830-ES-SONYONEHITSCOMEDIA-LG_ES/playlist.m3u8"
       },
- 
-{
-"name": "A&E Latin America (1080p)",
-"icono": "",
-"url": "http://190.93.224.42/AYE/index.m3u8"
-},
-{
-"name": "AXN Latin America (1080p)",
-"icono": "",
-"url": "http://190.93.224.42/AXN/index.m3u8"
-},
-{
-"name": "Comedy Central Latin America (1080p)",
-"icono": "",
-"url": "http://190.93.224.42/COMEDY-CENTRAL/index.m3u8"
-},
-{
-"name": "Disney Junior (480p)",
-"icono": "",
-"url": "http://tvsen7.aynascope.net/disney/index.m3u8"
-},
-{
-"name": "Disney Junior (480p)",
-"icono": "",
-"url": "http://tvsen7.aynascope.net/disneyjr/index.m3u8"
-},
-{
-"name": "ESPN (432p)",
-"icono": "",
-"url": "http://tvsen7.aynascope.net/espn/index.m3u8"
-},
-{
-"name": "Fox Sports 1 (720p)",
-"icono": "",
-"url": "https://tvsen7.aynascope.net/foxsports1/index.m3u8"
-},
-{
-"name": "Fox Sports 2 (720p)",
-"icono": "",
-"url": "https://tvsen7.aynascope.net/foxsports2/index.m3u8"
-},
-{
-"name": "FX (720p)",
-"icono": "",
-"url": "https://tvsen7.aynascope.net/fx/index.m3u8"
-},
-{
-"name": "FX Latin America (1080p)",
-"icono": "",
-"url": "http://190.93.224.42/FX/index.m3u8"
-},
-{
-"name": "HBO (720p)",
-"icono": "",
-"url": "http://tvsen7.aynascope.net/hbo/index.m3u8"
-},
-{
-"name": "HBO Hits (720p)",
-"icono": "",
-"url": "http://tvsen7.aynascope.net/hbo2/index.m3u8"
-},
-{
-"name": "HGTV (720p)",
-"icono": "",
-"url": "http://tvsen7.aynascope.net/hgtv/index.m3u8"
-},
-{
-"name": "History 2 Latin America (1080p)",
-"icono": "",
-"url": "http://190.93.224.42/HISTORY-2/index.m3u8"
-},
-{
-"name": "History Latin America (1080p)",
-"icono": "",
-"url": "http://190.93.224.42/HISTORY/index.m3u8"
-},
-{
-"name": "Laff (576p)",
-"icono": "",
-"url": "http://tvsen7.aynascope.net/laff/index.m3u8"
-},
-{
-"name": "Lifetime",
-"icono": "",
-"url": "https://tvsen7.aynascope.net/lifetime/index.m3u8"
-},
-{
-"name": "National Geographic Latin America (1080p)",
-"icono": "",
-"url": "http://190.93.224.42/NAT-GEO/index.m3u8"
-},
-{
-"name": "Nick Jr. (720p)",
-"icono": "",
-"url": "http://tvsen7.aynascope.net/nickjr/index.m3u8"
-},
-{
-"name": "Nickelodeon Latin America (1080p)",
-"icono": "",
-"url": "http://190.93.224.42/NICK/index.m3u8"
-},
-{
-"name": "Nicktoons (720p)",
-"icono": "",
-"url": "https://tvsen7.aynascope.net/nicktoons/index.m3u8"
-},
-{
-"name": "Pasiones Latin America (1080p)",
-"icono": "",
-"url": "http://190.93.224.42/PASIONES/index.m3u8"
-},
-{
-"name": "PBS Kids (720p)",
-"icono": "",
-"url": "https://tvsen7.aynascope.net/pbskids/index.m3u8"
-},
-{
-"name": "Sony Channel Andes (1080p)",
-"icono": "",
-"url": "http://190.93.224.42/SONY-CHANNEL/index.m3u8"
-},
-{
-"name": "Studio Universal Latin America (1080p)",
-"icono": "",
-"url": "http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8"
-},
-{
-"name": "SYFY (720p)",
-"icono": "",
-"url": "http://tvsen7.aynascope.net/syfy/index.m3u8"
-},
-{
-"name": "TeenNick (432p)",
-"icono": "",
-"url": "http://tvsen7.aynascope.net/teennick/index.m3u8"
-},
-{
-"name": "Telemundo Internacional (1080p)",
-"icono": "",
-"url": "http://190.93.224.42/TELEMUNDO/index.m3u8"
-},
-{
-"name": "TNT Novelas (1080p)",
-"icono": "",
-"url": "http://190.93.224.42/TNT-NOVELAS/index.m3u8"
-},
-{
-"name": "Willow (720p)",
-"icono": "",
-"url": "http://tvsen7.aynascope.net/rEBp38Ax/index.m3u8"
-},
-{
-"name": "SPACE",
-"icono": "",
-"url": "http://190.93.224.42/SPACE/index.m3u8"
-}
+
+  {
+    "name": "AMC",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01j/index.m3u8"
+  },
+  {
+    "name": "AMC HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01z/index.m3u8"
+  },
+  {
+    "name": "Azcorazon",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a018/index.m3u8"
+  },
+  {
+    "name": "Azmundo",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03n/index.m3u8"
+  },
+  {
+    "name": "CINECANAL HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a044/index.m3u8"
+  },
+  {
+    "name": "Cine Latino",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05a/index.m3u8"
+  },
+  {
+    "name": "CineCanal",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05d/index.m3u8"
+  },
+  {
+    "name": "CineMax",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05b/index.m3u8"
+  },
+  {
+    "name": "DHE",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a064/index.m3u8"
+  },
+  {
+    "name": "DHE HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a024/index.m3u8"
+  },
+  {
+    "name": "Europa HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a022/index.m3u8"
+  },
+  {
+    "name": "FOX",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a07v/index.m3u8"
+  },
+  {
+    "name": "FOX CR",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a07t/index.m3u8"
+  },
+  {
+    "name": "FOX HD GUA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a07u/index.m3u8"
+  },
+  {
+    "name": "Golden",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a035/index.m3u8"
+  },
+  {
+    "name": "HBO Family HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a06a/index.m3u8"
+  },
+  {
+    "name": "HBO HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a067/index.m3u8"
+  },
+  {
+    "name": "HBO Plus HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a069/index.m3u8"
+  },
+  {
+    "name": "HBO XTREME",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a06b/index.m3u8"
+  },
+  {
+    "name": "HBO2 HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a068/index.m3u8"
+  },
+  {
+    "name": "Multicinema",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a037/index.m3u8"
+  },
+  {
+    "name": "Multipremier",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a059/index.m3u8"
+  },
+  {
+    "name": "Paramount HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05q/index.m3u8"
+  },
+  {
+    "name": "SPACE",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a019/index.m3u8"
+  },
+  {
+    "name": "SPACE HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05i/index.m3u8"
+  },
+  {
+    "name": "Sony Movies HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a023/index.m3u8"
+  },
+  {
+    "name": "Star TVE HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a026/index.m3u8"
+  },
+  {
+    "name": "Studio Universal",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05c/index.m3u8"
+  },
+  {
+    "name": "TCM",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a036/index.m3u8"
+  },
+  {
+    "name": "TNT",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01i/index.m3u8"
+  },
+  {
+    "name": "TNT HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a048/index.m3u8"
+  },
+  {
+    "name": "TNT Novelas",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01b/index.m3u8"
+  },
+  {
+    "name": "TNT Series",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01a/index.m3u8"
+  },
+  {
+    "name": "TNT Series HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05r/index.m3u8"
+  },
+  {
+    "name": "UNIVERSAL CINEMA ESTE HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05x/index.m3u8"
+  },
+  {
+    "name": "UNIVERSAL COMEDY HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04j/index.m3u8"
+  },
+  {
+    "name": "UNIVERSAL CRIME HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04i/index.m3u8"
+  },
+  {
+    "name": "UNIVERSAL PREMIERE HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04f/index.m3u8"
+  },
+  {
+    "name": "UNIVERSAL PREMIERE O HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04g/index.m3u8"
+  },
+  {
+    "name": "UNIVERSAL REALITY HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04h/index.m3u8"
+  },
+  {
+    "name": "A&E",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03r/index.m3u8"
+  },
+  {
+    "name": "A&E HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01y/index.m3u8"
+  },
+  {
+    "name": "AXN",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01h/index.m3u8"
+  },
+  {
+    "name": "AXN HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05h/index.m3u8"
+  },
+  {
+    "name": "Canal Azteca - GUA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03c/index.m3u8"
+  },
+  {
+    "name": "Caracol",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a072/index.m3u8"
+  },
+  {
+    "name": "E!",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03q/index.m3u8"
+  },
+  {
+    "name": "E! Entertairment HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01w/index.m3u8"
+  },
+  {
+    "name": "EURO Channel",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02t/index.m3u8"
+  },
+  {
+    "name": "FX",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02r/index.m3u8"
+  },
+  {
+    "name": "FX HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a021/index.m3u8"
+  },
+  {
+    "name": "Film & Arts",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a063/index.m3u8"
+  },
+  {
+    "name": "Film & arts HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01x/index.m3u8"
+  },
+  {
+    "name": "HOLA! TV HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04b/index.m3u8"
+  },
+  {
+    "name": "LIFE TIME",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01d/index.m3u8"
+  },
+  {
+    "name": "Multimedios",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a06h/index.m3u8"
+  },
+  {
+    "name": "Pasiones HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05u/index.m3u8"
+  },
+  {
+    "name": "RCN - GUA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04o/index.m3u8"
+  },
+  {
+    "name": "RCN Novelas",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02s/index.m3u8"
+  },
+  {
+    "name": "SONY",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03o/index.m3u8"
+  },
+  {
+    "name": "SONY HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a043/index.m3u8"
+  },
+  {
+    "name": "STAR CHANNEL",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04y/index.m3u8"
+  },
+  {
+    "name": "STAR CHANNEL HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a041/index.m3u8"
+  },
+  {
+    "name": "Sun Channel",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02w/index.m3u8"
+  },
+  {
+    "name": "TELEMUNDO PR",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a07a/index.m3u8"
+  },
+  {
+    "name": "TVE",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05f/index.m3u8"
+  },
+  {
+    "name": "Telemundo",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a017/index.m3u8"
+  },
+  {
+    "name": "Telemundo HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a020/index.m3u8"
+  },
+  {
+    "name": "Universal",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a058/index.m3u8"
+  },
+  {
+    "name": "Univision HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05v/index.m3u8"
+  },
+  {
+    "name": "WARNER HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a042/index.m3u8"
+  },
+  {
+    "name": "Warner",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03p/index.m3u8"
+  },
+  {
+    "name": "Azteca Deportes",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a06y/index.m3u8"
+  },
+  {
+    "name": "Claro Sports 3 HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a06f/index.m3u8"
+  },
+  {
+    "name": "Deportes TVC - HON",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03a/index.m3u8"
+  },
+  {
+    "name": "ESPN",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03y/index.m3u8"
+  },
+  {
+    "name": "ESPN 4 HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01r/index.m3u8"
+  },
+  {
+    "name": "ESPN 2",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03z/index.m3u8"
+  },
+  {
+    "name": "ESPN 2 HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05m/index.m3u8"
+  },
+  {
+    "name": "ESPN 3",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02z/index.m3u8"
+  },
+  {
+    "name": "ESPN 3 HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05n/index.m3u8"
+  },
+  {
+    "name": "ESPN 4",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a030/index.m3u8"
+  },
+  {
+    "name": "ESPN 5",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a055/index.m3u8"
+  },
+  {
+    "name": "ESPN 5 HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05j/index.m3u8"
+  },
+  {
+    "name": "ESPN 6",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01e/index.m3u8"
+  },
+  {
+    "name": "ESPN 6 HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05o/index.m3u8"
+  },
+  {
+    "name": "ESPN HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05l/index.m3u8"
+  },
+  {
+    "name": "FUTV CR",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04l/index.m3u8"
+  },
+  {
+    "name": "FUTV HD CR",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05k/index.m3u8"
+  },
+  {
+    "name": "Golf Channel HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a027/index.m3u8"
+  },
+  {
+    "name": "Latin America Sport",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a032/index.m3u8"
+  },
+  {
+    "name": "Tigo Sports HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a045/index.m3u8"
+  },
+  {
+    "name": "Baby First",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02q/index.m3u8"
+  },
+  {
+    "name": "CARTOON NETWORK HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a066/index.m3u8"
+  },
+  {
+    "name": "CLAN",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a071/index.m3u8"
+  },
+  {
+    "name": "Cartoon Network",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a011/index.m3u8"
+  },
+  {
+    "name": "Cartoonito",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a013/index.m3u8"
+  },
+  {
+    "name": "Discovery Kids",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04v/index.m3u8"
+  },
+  {
+    "name": "Disney",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04x/index.m3u8"
+  },
+  {
+    "name": "Disney JR",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a014/index.m3u8"
+  },
+  {
+    "name": "SEMILLITAS",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a015/index.m3u8"
+  },
+  {
+    "name": "Tooncast",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03m/index.m3u8"
+  },
+  {
+    "name": "Animal Planet",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03u/index.m3u8"
+  },
+  {
+    "name": "Animal Planet HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01v/index.m3u8"
+  },
+  {
+    "name": "DISC THEATHER HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a049/index.m3u8"
+  },
+  {
+    "name": "Discovery Channel",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03t/index.m3u8"
+  },
+  {
+    "name": "Discovery Channel HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05s/index.m3u8"
+  },
+  {
+    "name": "Discovery Home & Health",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a050/index.m3u8"
+  },
+  {
+    "name": "Discovery ID HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05w/index.m3u8"
+  },
+  {
+    "name": "Discovery Turbo",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04z/index.m3u8"
+  },
+  {
+    "name": "Discovery World HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05t/index.m3u8"
+  },
+  {
+    "name": "History Channel",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03v/index.m3u8"
+  },
+  {
+    "name": "History HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01p/index.m3u8"
+  },
+  {
+    "name": "Home & Health HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04a/index.m3u8"
+  },
+  {
+    "name": "NATGEO WIL",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a078/index.m3u8"
+  },
+  {
+    "name": "Nat Geo HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05p/index.m3u8"
+  },
+  {
+    "name": "National Geographic",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01c/index.m3u8"
+  },
+  {
+    "name": "TLC",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03w/index.m3u8"
+  },
+  {
+    "name": "El Gourmet",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02v/index.m3u8"
+  },
+  {
+    "name": "BBC News",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01l/index.m3u8"
+  },
+  {
+    "name": "CNNE",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01k/index.m3u8"
+  },
+  {
+    "name": "France24",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01m/index.m3u8"
+  },
+  {
+    "name": "360 MUSICA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a077/index.m3u8"
+  },
+  {
+    "name": "Concert Channel",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a057/index.m3u8"
+  },
+  {
+    "name": "Exa TV",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a040/index.m3u8"
+  },
+  {
+    "name": "GARAJE TV",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a07l/index.m3u8"
+  },
+  {
+    "name": "HTV",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a034/index.m3u8"
+  },
+  {
+    "name": "SUPER MUSICA CL",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a07j/index.m3u8"
+  },
+  {
+    "name": "EWTN",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01o/index.m3u8"
+  },
+  {
+    "name": "La voz de Maria",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a054/index.m3u8"
+  },
+  {
+    "name": "RHEMA TV",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05g/index.m3u8"
+  },
+  {
+    "name": "SUYAPA TV",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02e/index.m3u8"
+  },
+  {
+    "name": "Sembrador",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a038/index.m3u8"
+  },
+  {
+    "name": "TBN Enlace",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01n/index.m3u8"
+  },
+  {
+    "name": "Televida RD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a05z/index.m3u8"
+  },
+  {
+    "name": "Adult Swim",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a016/index.m3u8"
+  },
+  {
+    "name": "PXTV",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a031/index.m3u8"
+  },
+  {
+    "name": "Playboy",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a06c/index.m3u8"
+  },
+  {
+    "name": "VENUS",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a039/index.m3u8"
+  },
+  {
+    "name": "11 - Repretel",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02n/index.m3u8"
+  },
+  {
+    "name": "4 Repretel",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03l/index.m3u8"
+  },
+  {
+    "name": "6 - Repretel",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02m/index.m3u8"
+  },
+  {
+    "name": "A+ GUA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a06z/index.m3u8"
+  },
+  {
+    "name": "AME TV",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a07b/index.m3u8"
+  },
+  {
+    "name": "ARGENTINISIMA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a07o/index.m3u8"
+  },
+  {
+    "name": "AZ click HD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a025/index.m3u8"
+  },
+  {
+    "name": "Antena 7- RD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a00w/index.m3u8"
+  },
+  {
+    "name": "CANAL 5 MEXICO",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a07i/index.m3u8"
+  },
+  {
+    "name": "CDN2- RD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02g/index.m3u8"
+  },
+  {
+    "name": "CDTV",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a07g/index.m3u8"
+  },
+  {
+    "name": "CERTV",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04k/index.m3u8"
+  },
+  {
+    "name": "Canal 21 - ESA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04r/index.m3u8"
+  },
+  {
+    "name": "Canal 11 - GUA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02b/index.m3u8"
+  },
+  {
+    "name": "Canal 11 - HON",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a00u/index.m3u8"
+  },
+  {
+    "name": "Canal 12 - ESA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02d/index.m3u8"
+  },
+  {
+    "name": "Canal 13-GUA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02a/index.m3u8"
+  },
+  {
+    "name": "Canal 19 ESA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02p/index.m3u8"
+  },
+  {
+    "name": "Canal 2 - ESA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03g/index.m3u8"
+  },
+  {
+    "name": "Canal 3 - GUA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03e/index.m3u8"
+  },
+  {
+    "name": "Canal 3 Telesistemas HND",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04t/index.m3u8"
+  },
+  {
+    "name": "Canal 4 - ESA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03f/index.m3u8"
+  },
+  {
+    "name": "Canal 5 - HON",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03h/index.m3u8"
+  },
+  {
+    "name": "Canal 6 - ESA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02c/index.m3u8"
+  },
+  {
+    "name": "Canal 7 - GUA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03d/index.m3u8"
+  },
+  {
+    "name": "Canal 7 HD CR",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a01s/index.m3u8"
+  },
+  {
+    "name": "Canal Antigua - GUA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03b/index.m3u8"
+  },
+  {
+    "name": "Canal Claro",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a00s/index.m3u8"
+  },
+  {
+    "name": "Canal VTV HND",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04u/index.m3u8"
+  },
+  {
+    "name": "Canal del Congreso",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04n/index.m3u8"
+  },
+  {
+    "name": "Color Vision 9 - RD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03j/index.m3u8"
+  },
+  {
+    "name": "Digital 15 - RD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02f/index.m3u8"
+  },
+  {
+    "name": "ELIM TV - ESA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a029/index.m3u8"
+  },
+  {
+    "name": "Gobierno GUA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a070/index.m3u8"
+  },
+  {
+    "name": "Guatevision - GUA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a00t/index.m3u8"
+  },
+  {
+    "name": "HCH- HON",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a010/index.m3u8"
+  },
+  {
+    "name": "HILANDO FINO",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a07s/index.m3u8"
+  },
+  {
+    "name": "RNN - RD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a060/index.m3u8"
+  },
+  {
+    "name": "TELENORD 10",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a073/index.m3u8"
+  },
+  {
+    "name": "TELENORD 12",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a075/index.m3u8"
+  },
+  {
+    "name": "TELENORD 8",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a074/index.m3u8"
+  },
+  {
+    "name": "TV Oriente ESA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04m/index.m3u8"
+  },
+  {
+    "name": "TVM25 - ESA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a04s/index.m3u8"
+  },
+  {
+    "name": "Tele Antillas - RD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a00v/index.m3u8"
+  },
+  {
+    "name": "TeleMicro - RD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a03i/index.m3u8"
+  },
+  {
+    "name": "Telecentro - RD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02i/index.m3u8"
+  },
+  {
+    "name": "Teleimpacto",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a06q/index.m3u8"
+  },
+  {
+    "name": "Telesistema RD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a00x/index.m3u8"
+  },
+  {
+    "name": "Teleunion - RD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02j/index.m3u8"
+  },
+  {
+    "name": "Teleuniverso - RD",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02h/index.m3u8"
+  },
+  {
+    "name": "VTV Canal 35 ESA",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02o/index.m3u8"
+  },
+  {
+    "name": "42 - Extra TV 42",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a062/index.m3u8"
+  },
+  {
+    "name": "H2",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a02u/index.m3u8"
+  },
+  {
+    "name": "ID",
+    "icono": "",
+    "url": "http://38.95.86.246:61400/play/a051/index.m3u8"
+  }
 
 
 
