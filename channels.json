@@ -10499,37 +10499,7 @@
         "icono": "https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png?format=webp&trim=true",
         "url": "https://jmp2.uk/plu-620ff0a01f9e8700076c6f9d.m3u8"
       }
-    ]
-  },
-  {
-    "name": "PRUEBA",
-    "samples": [
-      {
-        "name": "AMERICA ARG",
-        "icono": "",
-        "headers": {
-          "X-Flow-Origin": "Android",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-        },
-        "url": "https://edge6-hr.cvattv.com.ar/live/c3eds/AmericaTV/SA_Live_hls_fairplay/AmericaTV.m3u8"
-      },
-      {
-        "name": "Sky Sports: La Liga",
-        "type": "hls",
-        "icono": "http://i.tvcluboficial.com/skysports.png",
-        "headers": {
-          "X-App": "ps",
-          "X-Version": "10/1.0.9",
-          "X-Did": "3db485a932e81c10",
-          "User-Agent": "Magma Player/10"
-        },
-        "url": "http://151.245.32.107:8080/ctv/1079.m3u8"
-      },
-      {
-        "name": "NUNCA LO VEAS",
-        "icono": "https://cdn.worldvectorlogo.com/logos/test.svg",
-        "url": "https://drive.usercontent.google.com/download?id=1aGzU6lQBCPlu7432Ml0v6FCxgXV4ENTO&export=download&authuser=0&confirm=t&uuid=fc1641bf-47fe-4377-b1d8-2075f3eff98b&at=AMrWOn3552Abzh2cllE7qm1XIoK5:1790251889300"
-      }
+   
     ]
   }
 ]
