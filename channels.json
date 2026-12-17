@@ -1,5 +1,72 @@
 [
   {
+    "name": "🏆 TIGO SPORTS PY",
+    "samples": [
+         {
+        "number": 280,
+        "name": "TIGO 1",
+        "callSign": "TIGO 1",
+        "id": "YrkCRN4Ac20IiEOGuMSpfw",
+        "logo": "https://i.postimg.cc/RZ5s5L1X/images-(83).jpg",
+        "mpd": "https://183.giatvcdn.com/ssh101/ssh101/playtv1/chunks.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "mpd_download_failed"
+      },
+      
+      
+      {
+        "number": 280,
+        "name": "TIGO 2",
+        "callSign": "TIGO 2",
+        "id": "YrkCRN4Ac20IiEOGuMSpfw",
+        "logo": "https://i.postimg.cc/RZ5s5L1X/images-(83).jpg",
+        "mpd": "https://d3kzwqwnq1f7tq.cloudfront.net/out/v1/0fd608d0807c48edb4713da6b80e8c34/index.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "mpd_download_failed"
+      },
+      {
+        "number": 281,
+        "name": "TIGO 3",
+        "callSign": "TIGO 3",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/RZ5s5L1X/images-(83).jpg",
+        "mpd": "https://183.giatvcdn.com/ssh101/ssh101/canalpy2027/chunks.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "mpd_download_failed"
+      },
+      {
+        "number": 281,
+        "name": "TIGO 4",
+        "callSign": "TIGO 4",
+        "id": "C4tG50HQ07Gp-QAvDUyG4g",
+        "logo": "https://i.postimg.cc/RZ5s5L1X/images-(83).jpg",
+        "mpd": "https://183.giatvcdn.com/ssh101/ssh101/tvgoti/playlist.m3u8",
+        "key": null,
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "mpd_download_failed"
+      }
+    ]
+  },
+  {
     "name": "🇵🇾 PARAGUAY GLOBAL",
     "samples": [
       {
@@ -1393,56 +1460,6 @@
     ]
   },
   {
-    "name": "▶️ TIGO SPORTS PY",
-    "samples": [
-      {
-        "number": 280,
-        "name": "TIGO 1",
-        "callSign": "TIGO 1",
-        "id": "YrkCRN4Ac20IiEOGuMSpfw",
-        "logo": "https://i.postimg.cc/RZ5s5L1X/images-(83).jpg",
-        "mpd": "https://d3kzwqwnq1f7tq.cloudfront.net/out/v1/0fd608d0807c48edb4713da6b80e8c34/index.m3u8",
-        "key": null,
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "mpd_download_failed"
-      },
-      {
-        "number": 281,
-        "name": "TIGO 2",
-        "callSign": "TIGO 2",
-        "id": "C4tG50HQ07Gp-QAvDUyG4g",
-        "logo": "https://i.postimg.cc/RZ5s5L1X/images-(83).jpg",
-        "mpd": "https://183.giatvcdn.com/ssh101/ssh101/canalpy2027/chunks.m3u8",
-        "key": null,
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "mpd_download_failed"
-      },
-      {
-        "number": 281,
-        "name": "TIGO 3",
-        "callSign": "TIGO 3",
-        "id": "C4tG50HQ07Gp-QAvDUyG4g",
-        "logo": "https://i.postimg.cc/RZ5s5L1X/images-(83).jpg",
-        "mpd": "https://183.giatvcdn.com/ssh101/ssh101/tvgoti/playlist.m3u8",
-        "key": null,
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "mpd_download_failed"
-      }
-    ]
-  },
-  {
     "name": "🇦🇷ARGENTINA GLOBAL",
     "samples": [
       {
@@ -2586,7 +2603,6 @@
         },
         "url": "http://151.245.32.107:8080/ctv/405.m3u8"
       },
-    
       {
         "name": "ESPN MX",
         "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/3528/3528WHORIZONTAL.jpg?size=290x163",
@@ -2647,7 +2663,6 @@
         },
         "url": "http://151.245.32.107:8080/ctv/1165.m3u8"
       },
-     
       {
         "name": "DSPORTS",
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=4f4c3a9912ea752e88f4497864a1bc8b&key=278128004fe8c6ffb2cd2a0c154a241a",
@@ -2691,7 +2706,6 @@
         },
         "url": "https://jmp2.uk/plu-63c6e37e636b7e0007ccb635.m3u8?appName=web"
       },
-      
       {
         "name": "BEIN SPORTS Ñ USA",
         "type": "hls",
@@ -2738,7 +2752,6 @@
         "url": "https://ciades.providers.com.ar/TYC/index.mpd?token=mQg3vISq5tC96WoauXiOxGvoN1UD89vM",
         "type": "CLEARKEY"
       },
-
       {
         "name": "TYC SPORTS FAN",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMQ5Ho-kHmogi_PzgR205SUuIajQW4FAIGSO33cIcIXQ&s=10",
@@ -2747,8 +2760,6 @@
         },
         "url": "https://streams2.sofast.tv/ptnr-hispasat/title-TYC-SPORTS-LATMA/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/18a85327-6b17-4d41-8c2f-41ff8511c1dd/sofastplayout/2f7c083c-a970-4cd4-a634-0b56fed45495/manifest.m3u8"
       },
-      
-     
       {
         "name": "NACION DEPORTES",
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=2fbdaa3bea0d0323ae011b318d1db716&key=8726ef7eaf5b9dce15fb6aa9f80bd53f",
@@ -2837,7 +2848,6 @@
         "url": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/26hxutyti4/out/v1/c7064d5b251a4564b53e0854426b9c8f/cenc.mpd",
         "type": "CLEARKEY"
       },
-     
       {
         "name": "EUROSPORT",
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=0f4751abc997473d9138d17b5944be04&key=a0aefedd2376a54b8b50f9b7c2d50ac7",
@@ -3583,7 +3593,6 @@
         "image": "https://i.postimg.cc/DwNRJGBW/TELEMUNDO.png",
         "url": "https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master_1.m3u8"
       }
-
     ]
   },
   {
@@ -3708,8 +3717,7 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         "status": "ok"
-      },
-    
+      }
     ]
   },
   {
@@ -3990,7 +3998,6 @@
         },
         "status": "ok"
       },
-      
       {
         "name": "UNIVERSAL CINEMA",
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/UNIVERSAL_CINEMA",
@@ -4546,7 +4553,6 @@
         },
         "status": "ok"
       },
-     
       {
         "name": "AMC EN ESPAÑOL",
         "icono": "https://i.imgur.com/L1h6W5Q.png",
@@ -4557,13 +4563,11 @@
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX1dx402Z59SdfLMA5ETxyGb-07WHCYsEE9cOp0XVgZw&s=10",
         "url": "https://jmp2.uk/plu-668c5cb4f01dbe0008dd4082.m3u8"
       },
-     
       {
         "name": "CGTN",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgfC9OeMP8ZuU_GwlxwCQSSIF7_h5TD8vCM45ZR-nvs0iTncF_PCW-b7E&s=10",
         "url": "https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8"
       },
-   
       {
         "name": "GOLDEN EDGE",
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/GOLDEN_EDGE",
@@ -4602,7 +4606,6 @@
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj6Qy-PPHXUAnLvysB0BtxNhvWyTpcCzFWXdL6jYO-og&s=10",
         "url": "https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcdramaspain-rakutenes/playlist.m3u8"
       },
-    
       {
         "name": "GRJNGO",
         "icono": "https://tse1.mm.bing.net/th/id/OIP.cz3dWFe5nyXVR46GXjNdegHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
@@ -4613,8 +4616,7 @@
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE7Vt4A-LYDjn5yc-gSQRIUwsxziEL0IODS1TmbBImXQ&s=10",
         "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8"
       }
-
-]
+    ]
   },
   {
     "name": "🎦 CINES 24/7",
@@ -4631,10 +4633,7 @@
         },
         "url": "http://151.245.32.107:8080/ctv/158.m3u8"
       }
-
-
-      
-   ]
+    ]
   },
   {
     "name": "👶 CANALES 24/7",
@@ -5002,10 +5001,6 @@
         "icono": "https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png?format=webp&trim=true",
         "url": "https://jmp2.uk/plu-620ff0a01f9e8700076c6f9d.m3u8"
       }
-   
-
-      
-      
     ]
   },
   {
@@ -6473,8 +6468,6 @@
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNlHp95TyA7BlKXxbJIF1GglpRLQqaWVm2_CYhmDRkLlaEDElJprM5PvB&s=10",
         "url": "https://db57ce9cb585443b89cc08f6e6d00a61.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-834-ES-SONYONETHEBLACKLIST-LG_ES/playlist.m3u8"
       }
-
-
     ]
   },
   {
@@ -6683,11 +6676,8 @@
         "icono": "https://cdn-01.watch4.com/01/1720621000_wedo-amor_white_logo.png",
         "url": "https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8"
       }
-
-
-      
     ]
- },
+  },
   {
     "name": "❤️ NOVELAS SOLO PERSONAL",
     "samples": [
@@ -7886,7 +7876,6 @@
         },
         "url": "http://151.245.32.107:8080/ctv/267.m3u8"
       },
-  
       {
         "name": "DISCOVERY WORLD",
         "type": "hls",
@@ -9707,11 +9696,6 @@
         },
         "status": "ok"
       }
-  
-
-
-      
- 
     ]
   }
 ]
