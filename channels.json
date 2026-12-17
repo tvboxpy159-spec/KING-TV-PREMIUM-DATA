@@ -3558,6 +3558,22 @@
     },
     "status": "ok"
   },
+      {
+    "number": 260,
+    "name": "UNIVERSAL PREMIERE SIN BLOQUEO",
+    "callSign": "UNPRE",
+    "id": "JngUaJ4nYX8Hzr7f8c-jiQ",
+    "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/JngUaJ4nYX8Hzr7f8c-jiQ?tags=CH_LOGO",
+    "mpd": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ciqsqqxp8g/out/v1/e9283351f50849a8ab602a894772649f/cenc.mpd",
+    "key": "547c1e15b8e93f1077d34f77a7ab018f:ba3f1a0580b46e371a6b02ef2ab2304f",
+    "headers": {
+      "Origin": "https://portal.app.flow.com.ar",
+      "Referer": "https://portal.app.flow.com.ar/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    "status": "ok"
+  },
+		
   {
     "number": 261,
     "name": "UNIVERSAL CINEMA",
@@ -3576,7 +3592,7 @@
 
  {
     "number": 261,
-    "name": "UNIVERSAL CINEMA SIN BLOQUEOS",
+    "name": "UNIVERSAL CINEMA SIN BLOQUEO",
     "callSign": "UNCIN",
     "id": "IyZbZNEen7pnUKXa-I9ImA",
     "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/IyZbZNEen7pnUKXa-I9ImA?tags=CH_LOGO",
@@ -3607,6 +3623,22 @@
     "status": "ok"
   },
   {
+    "number": 262,
+    "name": "UNIVERSAL COMEDY SIN BLOQUEO",
+    "callSign": "UNCOM",
+    "id": "haQF1Irz3hUshx3YSSZnsg",
+    "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/haQF1Irz3hUshx3YSSZnsg?tags=CH_LOGO",
+    "mpd": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/tcwhp6ginq/out/v1/a7f63b59eee140389a64ad9f23a9270c/cenc.mpd",
+    "key": "2190c163d3128b9c19d72801b796fbe9:2003846bde96230830ddaa41232bee1f",
+    "headers": {
+      "Origin": "https://portal.app.flow.com.ar",
+      "Referer": "https://portal.app.flow.com.ar/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    "status": "ok"
+  },
+		
+  {
     "number": 263,
     "name": "UNIVERSAL CRIME",
     "callSign": "UNCRI",
@@ -3621,6 +3653,24 @@
     },
     "status": "ok"
   },
+
+ {
+    "number": 263,
+    "name": "UNIVERSAL CRIME SIN BLOQUE",
+    "callSign": "UNCRI",
+    "id": "O2RhQJBz9JD2otSoZ9K05w",
+    "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/O2RhQJBz9JD2otSoZ9K05w?tags=CH_LOGO",
+    "mpd": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/xuvkx1kkfl/out/v1/6a977f46a77b4a03a1e55db484c1695a/cenc.mpd",
+    "key": "cfc6790cbc2bc791b05c4f8f8126f5b5:b1c5b3c9a8ddc4badf5f49f8a989cf77",
+    "headers": {
+      "Origin": "https://portal.app.flow.com.ar",
+      "Referer": "https://portal.app.flow.com.ar/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    "status": "ok"
+  },
+
+		
   {
     "number": 264,
     "name": "UNIVERSAL REALITY",
@@ -3629,6 +3679,22 @@
     "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/V4vC4ZnflYBOjaaKkiD-Fw?tags=CH_LOGO",
     "mpd": "https://edge-live02-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NTI1MzIxIiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M0ZWRzL0VTUE5fVVkvU0FfTGl2ZV9kYXNoX2NlbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3ODExZjViNWM1ZWJmNWIxIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xODEuMTIuMzYuMTUwIiwiYXVkIjoiMzQxIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.kYdfKFWcl3XPv_7e1kSoM-AYF0VVNFa4E-1u0z1XiYLmY3LPtndWnqZ71Lhyyy6ksnzoHyU73iyGWN4qnVDAaA==/live/c6eds/Universal_Reality/SA_Live_dash_enc/Universal_Reality.mpd",
     "key": "8ebb9535d7a19a2876a1d150fe613c88:c1ad609a9831f56126f3c76ffbc4ca04",
+    "headers": {
+      "Origin": "https://portal.app.flow.com.ar",
+      "Referer": "https://portal.app.flow.com.ar/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    "status": "ok"
+  },
+
+		 {
+    "number": 264,
+    "name": "UNIVERSAL REALITY SIN BLOQUEO",
+    "callSign": "UNREA",
+    "id": "V4vC4ZnflYBOjaaKkiD-Fw",
+    "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/V4vC4ZnflYBOjaaKkiD-Fw?tags=CH_LOGO",
+    "mpd": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/tezhlmgs1w/out/v1/362fef2b778b4531b4e0dd3db6acf805/cenc.mpd",
+    "key": "6824642c08bd3cdb6c08404a894287f9:081aab1fb4e8da70e21bb906e704e5d6",
     "headers": {
       "Origin": "https://portal.app.flow.com.ar",
       "Referer": "https://portal.app.flow.com.ar/",
