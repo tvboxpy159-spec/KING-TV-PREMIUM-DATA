@@ -8,11 +8,11 @@
         "callSign": "INFO FLOW",
         "id": "VqFIC6U0A6r5rRPXKCEE4A",
         "logo": "https://staticm11.app.flow.com.ar/images/content/200/140/VqFIC6U0A6r5rRPXKCEE4A?tags=CH_LOGO",
-        "mpd": "https://edge-mix01-ros.cvattv.com.ar//live/c3eds/Canal2_PY/SA_Live_dash_enc/Canal2_PY.mpd",
+        "mpd": "https://flow-cdn-gcp.app.flow.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3NzAzMzgwIiwic2lwIjoiNDUuMjI4LjY3LjI4IiwicGF0aCI6Ii9saXZlL2M2ZWRzL1RlbGVmZUhEL1NBX0xJVkVfaGxzX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjFhM2U0ZjQxYjYwOTFiMGEiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzM5Iiwic291cmNlcyI6WzIwOSw4NSwyMTAsODYsODhdfQ==.xpgvE3bC6eyI8v1APGCaJXhiTZSbjMLbSzLCT32w4QB7411c-Nya7ARtZRdX5c0Dv1T4i09i8ZhfSw4GOl3JYg==//live/c3eds/Canal2_PY/SA_Live_dash_enc/Canal2_PY.mpd",
         "key": "13aebb8125517cba1db5e883acc6b13a:8cc191e144359f7c637420ff1a62af3f",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
         },
         "status": "ok"
