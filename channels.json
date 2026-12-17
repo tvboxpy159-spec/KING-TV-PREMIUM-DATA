@@ -3208,8 +3208,31 @@
     "url": "https://cdn-1.netplaygo.com.br/BAND_SPORTS/tracks-v1a1/mono.m3u8"
   }
 
-			
-
+			 ]
+  },
+  {
+    "name": "📺TELEMUNDO FULL",
+    "samples": [
+{
+      "name": "TELEMUNDO DEPORTES",
+      "image": "https://i.postimg.cc/DwNRJGBW/TELEMUNDO.png",
+      "url": "https://d1rqgw5gocwo9i.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-stitched/6a4c908e-7980-4fcb-93e3-584472a5f9a3/4.m3u8"
+    },
+    {
+      "name": "TELEMUNDO",
+      "image": "https://i.postimg.cc/DwNRJGBW/TELEMUNDO.png",
+      "url": "https://full-online.xyz/proxy/ssl/index.php?url=http%3A%2F%2F190.61.101.11%3A7050%2Fplay%2Fa080%2F65022424.m3u8"
+    },
+    {
+      "name": "TELEMUNDO NOTICIAS",
+      "image": "https://i.postimg.cc/DwNRJGBW/TELEMUNDO.png",
+      "url": "https://xumo-xumoent-ch827-uj0ch.fast.nbcuni.com/live/master_caption.m3u8"
+    },
+    {
+      "name": "TELEMUNDO ACCION",
+      "image": "https://i.postimg.cc/DwNRJGBW/TELEMUNDO.png",
+      "url": "https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master_1.m3u8"
+    }
 			
     ]
   },
