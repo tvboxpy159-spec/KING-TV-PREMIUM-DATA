@@ -7,7 +7,7 @@
         "name": "TIGO 1",
         "callSign": "TIGO 1",
         "id": "YrkCRN4Ac20IiEOGuMSpfw",
-        "logo": "https://i.postimg.cc/RZ5s5L1X/images-(83).jpg",
+        "logo": "https://i.postimg.cc/q7xb1N2G/tigopy.jpg",
         "mpd": "https://183.giatvcdn.com/ssh101/ssh101/playtv1/chunks.m3u8",
         "key": null,
         "headers": {
@@ -24,7 +24,7 @@
         "name": "TIGO 2",
         "callSign": "TIGO 2",
         "id": "YrkCRN4Ac20IiEOGuMSpfw",
-        "logo": "https://i.postimg.cc/RZ5s5L1X/images-(83).jpg",
+        "logo": "https://i.postimg.cc/q7xb1N2G/tigopy.jpg",
         "mpd": "https://d3kzwqwnq1f7tq.cloudfront.net/out/v1/0fd608d0807c48edb4713da6b80e8c34/index.m3u8",
         "key": null,
         "headers": {
@@ -39,7 +39,7 @@
         "name": "TIGO 3",
         "callSign": "TIGO 3",
         "id": "C4tG50HQ07Gp-QAvDUyG4g",
-        "logo": "https://i.postimg.cc/RZ5s5L1X/images-(83).jpg",
+        "logo": "https://i.postimg.cc/q7xb1N2G/tigopy.jpg",
         "mpd": "https://183.giatvcdn.com/ssh101/ssh101/canalpy2027/chunks.m3u8",
         "key": null,
         "headers": {
@@ -54,7 +54,7 @@
         "name": "TIGO 4",
         "callSign": "TIGO 4",
         "id": "C4tG50HQ07Gp-QAvDUyG4g",
-        "logo": "https://i.postimg.cc/RZ5s5L1X/images-(83).jpg",
+        "logo": "https://i.postimg.cc/q7xb1N2G/tigopy.jpg",
         "mpd": "https://183.giatvcdn.com/ssh101/ssh101/tvgoti/playlist.m3u8",
         "key": null,
         "headers": {
