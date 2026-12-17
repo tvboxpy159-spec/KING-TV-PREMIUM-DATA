@@ -4613,6 +4613,377 @@
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE7Vt4A-LYDjn5yc-gSQRIUwsxziEL0IODS1TmbBImXQ&s=10",
         "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8"
       }
+   ]
+  },
+  {
+    "name": "👶 CANALES 24/7",
+    "samples": [
+      {
+        "name": "MALCOM EN EL MEDIO",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/malcolm.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/641.m3u8"
+      },
+      {
+        "name": "BOB ESPONJA",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyrKuLVxiQOTQ6XwDLjfvbrC8UoHQIYZk3k0lb0I55vA&s=10",
+        "url": "https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8"
+      },
+      {
+        "name": "PEPPA",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/peppapig.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/760.m3u8"
+      },
+      {
+        "name": "LAS TORTUGAS NINJA",
+        "icono": "https://images.pluto.tv/channels/63dd5d7a4e83e700088fbca8/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-63dd5d7a4e83e700088fbca8.m3u8"
+      },
+      {
+        "name": "EL CHAVO",
+        "icono": "https://gia.tv/streams/pptv/211465.png",
+        "url": "https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8"
+      },
+      {
+        "name": "EL CHAPULIN",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/chapulincolorado.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/152.m3u8"
+      },
+      {
+        "name": "CHESPIRITO",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/chespirito.jpg",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/153.m3u8"
+      },
+      {
+        "name": "ALF",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/alf.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/28.m3u8"
+      },
+      {
+        "name": "LOS SIMPSOM",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/lossimpsons.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/635.m3u8"
+      },
+      {
+        "name": "FRIENDS",
+        "type": "hls",
+        "icono": "https://i.pinimg.com/1200x/7b/69/07/7b6907a58833311196f0b2e869b3265d.jpg",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/470.m3u8"
+      },
+      {
+        "name": "TOM & JERRY",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/tomyjerry.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/940.m3u8"
+      },
+      {
+        "name": "LOONEY TUNES CARTOONS",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/looneytunes.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/618.m3u8"
+      },
+      {
+        "name": "LA PANTERA ROSA",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/lapanterarosa.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/597.m3u8"
+      },
+      {
+        "name": "SUPER CAMPEONES",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/supercampeones.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/850.m3u8"
+      },
+      {
+        "name": "THE BIG BAN THEORY",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/thebigbangtheory.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/899.m3u8"
+      },
+      {
+        "name": "SCOOBY",
+        "type": "hls",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfDJwFMkA8OtKsOEIvXzg9twcZ8OQDuOmG7YbaW75VUHEN2GN9pg&s&ec=122332351",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/804.m3u8"
+      },
+      {
+        "name": "LOS 3 CHIFLADOS",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/los3chiflados.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/619.m3u8"
+      },
+      {
+        "name": "CABALLEROS DEL ZODIACO",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/caballeroszodiaco.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/100.m3u8"
+      },
+      {
+        "name": "HEY ARNOLD!",
+        "icono": "https://images.pluto.tv/channels/66c79221b1a34600087e264d/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-66c79221b1a34600087e264d.m3u8"
+      },
+      {
+        "name": "AVATAR: LA LEYENDA DE AANG",
+        "icono": "https://images.pluto.tv/channels/6759ee82bd523200083b4f0f/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8"
+      },
+      {
+        "name": "CSI",
+        "icono": "https://images.pluto.tv/channels/604928d54a4f730007ff76bc/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-604928d54a4f730007ff76bc.m3u8"
+      },
+      {
+        "name": "CSI HD",
+        "icono": "https://images.pluto.tv/channels/604928d54a4f730007ff76bc/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-63eb9255c111bc0008fe6ec4.m3u8"
+      },
+      {
+        "name": "CSI MIAMI",
+        "icono": "https://images.pluto.tv/channels/63eb9255c111bc0008fe6ec4/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-632b5950b515b000079e6b81.m3u8"
+      },
+      {
+        "name": "CSI NEW YORK",
+        "icono": "https://images.pluto.tv/channels/632b606e12a67b0007c9e371/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-632b606e12a67b0007c9e371.m3u8"
+      },
+      {
+        "name": "NCIS",
+        "icono": "https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-63eb947c4e83e70008ab877b.m3u8"
+      },
+      {
+        "name": "NUM3ROS",
+        "icono": "https://images.pluto.tv/channels/67f960680072d6b187a0682e/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-67f960680072d6b187a0682e.m3u8"
+      },
+      {
+        "name": "POKEMON",
+        "icono": "https://images.pluto.tv/channels/6870072ca9d5c45c3e9466f1/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-6870072ca9d5c45c3e9466f1.m3u8"
+      },
+      {
+        "name": "HUNTER X HUNTER",
+        "icono": "https://images.pluto.tv/channels/65d916a2f7f0af0008b6540d/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-65d916a2f7f0af0008b6540d.m3u8"
+      },
+      {
+        "name": "DRAGON BALL SUPER",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/lossimpsons.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/305.m3u8"
+      },
+      {
+        "name": "DRAGON BALL Z",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/dragonballz.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/307.m3u8"
+      },
+      {
+        "name": "DRAGON BALL GT",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/dragonballgt.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/303.m3u8"
+      },
+      {
+        "name": "DRAGON BALL",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/dragonball.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/301.m3u8"
+      },
+      {
+        "name": "LOS ASESINATOS DE MIDSOMER",
+        "icono": "https://images.pluto.tv/channels/6764203df433320008836bc6/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-6764203df433320008836bc6.m3u8"
+      },
+      {
+        "name": "DEATH NOTE",
+        "icono": "https://images.pluto.tv/channels/626c2ed933a2890007e91422/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-626c2ed933a2890007e91422.m3u8"
+      },
+      {
+        "name": "YU-GI-OH!",
+        "icono": "https://i.imgur.com/Tl6aW2u.png",
+        "url": "https://jmp2.uk/plu-5fceaab478f2af00080ff51f.m3u8"
+      },
+      {
+        "name": "NARUTO",
+        "icono": "https://i.imgur.com/M8X3Kvc.png",
+        "url": "https://jmp2.uk/plu-5ee92e72fb286e0007285fec.m3u8"
+      },
+      {
+        "name": "NARUTO SHIPPUDEN",
+        "icono": "https://images.pluto.tv/channels/64c92fea3c3344000869e8a9/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-64c92fea3c3344000869e8a9.m3u8"
+      },
+      {
+        "name": "BORUTO",
+        "icono": "https://images.pluto.tv/channels/656f37f257fe4a000884dfee/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-656f37f257fe4a000884dfee.m3u8"
+      },
+      {
+        "name": "JOJO´S",
+        "icono": "https://images.pluto.tv/channels/66c790f780a0af0008583aa4/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-66c790f780a0af0008583aa4.m3u8"
+      },
+      {
+        "name": "CAPTAIN TSUBASA",
+        "icono": "https://images.pluto.tv/channels/64666345f3f5b1000882bfb4/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-64666345f3f5b1000882bfb4.m3u8"
+      },
+      {
+        "name": "INUYASHA",
+        "icono": "https://images.pluto.tv/channels/66b26665d512590008c507b7/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-66b26665d512590008c507b7.m3u8"
+      },
+      {
+        "name": "ONE PIECE",
+        "icono": "https://images.pluto.tv/channels/5ff4b9ccf938f8000779eb99/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-5ff4b9ccf938f8000779eb99.m3u8"
+      },
+      {
+        "name": "TOKUSATO",
+        "icono": "https://images.pluto.tv/channels/5ff608e60e2996000768c366/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-5ff608e60e2996000768c366.m3u8"
+      },
+      {
+        "name": "LOS ARCHIVOS DEL FBI",
+        "icono": "https://images.pluto.tv/channels/5f1acbed25948a0007ffbe65/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-5f1acbed25948a0007ffbe65.m3u8"
+      },
+      {
+        "name": "KENAN & KEL",
+        "icono": "https://images.pluto.tv/channels/5fcea93ffcf94500071c4b2f/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-5fcea93ffcf94500071c4b2f.m3u8"
+      },
+      {
+        "name": "ICARLY",
+        "icono": "https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png?format=webp&trim=true",
+        "url": "https://jmp2.uk/plu-620ff0a01f9e8700076c6f9d.m3u8"
+      }
+   
+
+      
       
     ]
   },
