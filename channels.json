@@ -2212,32 +2212,6 @@
         }
 
 
-		        ]
-  },
-  {
-    "name": "📺TELEMUNDO FULL",
-    "samples": [
-       
-		  {
-          "name": "TELEMUNDO DEPORTES",
-          "image": "https://i.postimg.cc/DwNRJGBW/TELEMUNDO.png",
-          "url": "https://d1rqgw5gocwo9i.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-stitched/6a4c908e-7980-4fcb-93e3-584472a5f9a3/4.m3u8"
-        },
-		{
-          "name": "TELEMUNDO",
-          "image": "https://i.postimg.cc/DwNRJGBW/TELEMUNDO.png",
-          "url": "https://full-online.xyz/proxy/ssl/index.php?url=http%3A%2F%2F190.61.101.11%3A7050%2Fplay%2Fa080%2F65022424.m3u8"
-        },
-		 {
-          "name": "TELEMUNDO NOTICIAS",
-          "image": "https://i.postimg.cc/DwNRJGBW/TELEMUNDO.png",
-          "url": "https://xumo-xumoent-ch827-uj0ch.fast.nbcuni.com/live/master_caption.m3u8"
-        },
-        {
-          "name": "TELEMUNDO ACCION",
-          "image": "https://i.postimg.cc/DwNRJGBW/TELEMUNDO.png",
-          "url": "https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master_1.m3u8"
-        }
 		
 		
 
@@ -2586,39 +2560,10 @@
         "status": "ok"
       },
 
-		  {
-        "number": 120,
-        "name": "TUDN MX",
-        "callSign": "TUDN MX",
-        "id": "BiLS0HUyqZeE4sC7QI8PJg",
-        "logo": "https://i.postimg.cc/gJKWZJwr/TUDN.png",
-        "mpd": "https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd",
-        "key": "763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
- {
-        "number": 120,
-        "name": "UNIVISION Y DEPORTES",
-        "callSign": "UNICISION Y DEPORTES",
-        "id": "BiLS0HUyqZeE4sC7QI8PJg",
-        "logo": "https://i.postimg.cc/3rSM5zmV/UNIVISION.jpg",
-        "mpd": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/h7me9rjaan/out/v1/c53627bf86f9489d85f9126db5edab1d/cenc.mpd",
-        "key": "8750d84ffe6c292c16c279363bae4f0b:2a15a2498619e051dbc097e35e242634"",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        },
-        "status": "ok"
-      },
+		
 		
 
-{
+        {
           "name": "TYC SPORTS FAN",
           "image": "https://freecast.com/_next/image?url=https%3A%2F%2Fd3e3bui7xn67l.cloudfront.net%2Fcms_media%2Fmedia%2Flive%2Fchannel%2Ff9ed6770-e2fe-4147-81f6-a083cf6390d4-1771856213.119908.256x256.jpg&w=128&q=75",
           "url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8"
