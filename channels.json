@@ -3854,7 +3854,24 @@
   {
     "name": "🎬 CINE Y SERIES",
     "samples": [
-      {
+        {
+        "number": 200,
+        "name": "DISTRITO COMEDIA",
+        "callSign": "DISTRITO COMEDIA",
+        "id": "jgJnzF9fzNCiCuglhl3-EQ",
+        "logo": "https://i.postimg.cc/DZRMm36K/DISTRITO-COMEDIA.png",
+        "mpd": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/jainwiiq5g/out/v1/1094f5319566443cb6a9000810384a1a/cenc.mpd",
+        "key": "2c73635de48c1033f60965175563af02:ac71c079e88f068aad80e947bac1b494",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.ar",
+          "Referer": "https://portal.app.flow.com.ar/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        },
+        "status": "ok"
+      },
+		
+		
+		{
         "number": 200,
         "name": "CINEMAX HD",
         "callSign": "CINEMAX HD",
