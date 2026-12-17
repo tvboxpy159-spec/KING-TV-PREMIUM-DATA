@@ -8338,6 +8338,277 @@
                 "duracion": "82 min",
                 "type": "PELICULA"
             }
-        ]
+  ]
+    },
+    
+
+            
+            
+
+{
+  "name": "🎬 PELÍCULAS CLÁSICAS",
+  "samples": [
+    {
+      "number": 1,
+      "name": "Night of the Living Dead (1968)",
+      "callSign": "Night of the Living Dead",
+      "category": "Horror",
+      "logo": "https://archive.org/download/night-of-the-living-dead-movie-poster/NOTLD2x1200.jpg",
+      "url": "https://archive.org/download/Night.Of.The.Living.Dead_1080p/NightOfTheLivingDead.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 2,
+      "name": "Captain Kidd (1945)",
+      "callSign": "Captain Kidd",
+      "category": "Adventure",
+      "logo": "https://archive.org/download/captain-kidd-poster/Captain_Kidd_Poster.jpg",
+      "url": "https://archive.org/download/captain-kidd-1945_202609/CaptainKidd_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 3,
+      "name": "The Thirteenth Chair (1929)",
+      "callSign": "The Thirteenth Chair",
+      "category": "Mystery",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/The_Thirteenth_Chair_FilmPoster.jpeg/330px-The_Thirteenth_Chair_FilmPoster.jpeg",
+      "url": "https://archive.org/download/the-thirteenth-chair_1929/the-thirteenth-chair_1929.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 4,
+      "name": "Popeye the Sailor meets Sinbad the Sailor (1936)",
+      "callSign": "Popeye meets Sinbad",
+      "category": "Animation",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Popeye_Meets_Sinbad.PNG/330px-Popeye_Meets_Sinbad.PNG",
+      "url": "https://archive.org/download/Popeye_meetsSinbadtheSailor/Popeye_meetsSinbadtheSailor_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 5,
+      "name": "House on Haunted Hill (1959)",
+      "callSign": "House on Haunted Hill",
+      "category": "Horror",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/House_on_Haunted_Hill.jpg/330px-House_on_Haunted_Hill.jpg",
+      "url": "https://archive.org/download/house_on_haunted_hill_ipod/house_on_haunted_hill_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 6,
+      "name": "Carnival of Souls (1962)",
+      "callSign": "Carnival of Souls",
+      "category": "Horror",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Carnival_of_Souls_%281962_pressbook_cover%29.jpg/330px-Carnival_of_Souls_%281962_pressbook_cover%29.jpg",
+      "url": "https://archive.org/download/CarnivalofSouls/CarnivalOfSouls_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 7,
+      "name": "Teenagers from Outer Space (1959)",
+      "callSign": "Teenagers from Outer Space",
+      "category": "Sci-Fi",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Teenagersouterspace.jpg/330px-Teenagersouterspace.jpg",
+      "url": "https://archive.org/download/teenagers_from_outerspace/Teenagers_from_Outer_Space_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 8,
+      "name": "White Zombie (1932)",
+      "callSign": "White Zombie",
+      "category": "Horror",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Poster_-_White_Zombie_01_Crisco_restoration.jpg/330px-Poster_-_White_Zombie_01_Crisco_restoration.jpg",
+      "url": "https://archive.org/download/white_zombie/white_zombie_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 9,
+      "name": "The Most Dangerous Game (1932)",
+      "callSign": "The Most Dangerous Game",
+      "category": "Adventure",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Most_Dangerous_Game_poster.jpg/330px-Most_Dangerous_Game_poster.jpg",
+      "url": "https://archive.org/download/TheMostDangerousGame/TheMostDangerousGame_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 10,
+      "name": "The Screaming Skull (1958)",
+      "callSign": "The Screaming Skull",
+      "category": "Horror",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Poster_for_The_Screaming_Skull.jpg/330px-Poster_for_The_Screaming_Skull.jpg",
+      "url": "https://archive.org/download/TheScreamingSkull/TheScreamingSkull.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 11,
+      "name": "The Brain that Wouldn't Die (1962)",
+      "callSign": "The Brain that Wouldn't Die",
+      "category": "Horror",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Brainthatwouldntdie_film_poster.jpg/330px-Brainthatwouldntdie_film_poster.jpg",
+      "url": "https://archive.org/download/the_brain_that_wouldnt_die/the_brain_that_wouldnt_die_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 12,
+      "name": "The Vampire Bat (1933)",
+      "callSign": "The Vampire Bat",
+      "category": "Horror",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Vampirebat.jpg/330px-Vampirebat.jpg",
+      "url": "https://archive.org/download/TheVampireBat/TheVampireBat_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 13,
+      "name": "Nosferatu (1922)",
+      "callSign": "Nosferatu",
+      "category": "Horror",
+      "logo": "https://m.media-amazon.com/images/M/MV5BNmU0YjQ5OTUtZGJiYS00MWY0LTkxYjYtODEyZGJmYjhkNWIxXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "url": "https://archive.org/download/nosferatu-1922_202504/Nosferatu%20%281922%29.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 14,
+      "name": "Charlie Chaplin's The Vagabond (1916)",
+      "callSign": "The Vagabond",
+      "category": "Comedy",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/The_Vagabond_%281916%29.jpg/330px-The_Vagabond_%281916%29.jpg",
+      "url": "https://archive.org/download/CC_1916_07_10_TheVagabond/CC_1916_07_10_TheVagabond.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 15,
+      "name": "Charlie Chaplin's The Pawnshop (1916)",
+      "callSign": "The Pawnshop",
+      "category": "Comedy",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/%27The_Pawnshop%27.jpg/330px-%27The_Pawnshop%27.jpg",
+      "url": "https://archive.org/download/CC_1916_10_02_ThePawnshop/CC_1916_10_02_ThePawnshop_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 16,
+      "name": "Charlie Chaplin's The Rink (1916)",
+      "callSign": "The Rink",
+      "category": "Comedy",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/The_Rink_%28poster%29.jpg/330px-The_Rink_%28poster%29.jpg",
+      "url": "https://archive.org/download/CC_1916_12_04_TheRink/CC_1916_12_04_TheRink_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 17,
+      "name": "Charlie Chaplin's The Floorwalker (1916)",
+      "callSign": "The Floorwalker",
+      "category": "Comedy",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/5/50/The_Floorwalker_%28poster%29.jpg",
+      "url": "https://archive.org/download/CC_1916_05_15_TheFloorwalker/CC_1916_05_15_TheFloorwalker_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 18,
+      "name": "Charlie Chaplin's The Cure (1917)",
+      "callSign": "The Cure",
+      "category": "Comedy",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Cure_1917_Poster.jpg/330px-Cure_1917_Poster.jpg",
+      "url": "https://archive.org/download/CC_1917_04_16_TheCure/CC_1917_04_16_TheCure_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 19,
+      "name": "The Lost World (1925)",
+      "callSign": "The Lost World",
+      "category": "Adventure",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/The_Lost_World_%281925%29_-_film_poster.jpg/330px-The_Lost_World_%281925%29_-_film_poster.jpg",
+      "url": "https://archive.org/download/lost_world/lost_world_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 20,
+      "name": "D.O.A. (1949)",
+      "callSign": "D.O.A.",
+      "category": "Noir",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/D.O.A._%281950_poster%29.jpg/330px-D.O.A._%281950_poster%29.jpg",
+      "url": "https://archive.org/download/7.3-d.-o.-a.-1949/7.3%20D.O.A.%C2%A0%281949%29%C2%A0.ia.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 21,
+      "name": "Meet John Doe (1941)",
+      "callSign": "Meet John Doe",
+      "category": "Drama",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Poster_-_Meet_John_Doe_01.jpg/330px-Poster_-_Meet_John_Doe_01.jpg",
+      "url": "https://archive.org/download/meet_john_doe/meet_john_doe_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 22,
+      "name": "Charlie Chaplin's Charlie Shanghaied (1915)",
+      "callSign": "Charlie Shanghaied",
+      "category": "Comedy",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Shanghaied_%281915_film_SW_poster%29.jpg",
+      "url": "https://archive.org/download/CC_1915_10_04_CharlieShanghaied/CC_1915_10_04_CharlieShanghaied_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 23,
+      "name": "The Phantom of the Opera (1925)",
+      "callSign": "The Phantom of the Opera",
+      "category": "Horror",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/The_Phantom_of_the_Opera_%281925_film%29.jpg/330px-The_Phantom_of_the_Opera_%281925_film%29.jpg",
+      "url": "https://archive.org/download/ThePhantomoftheOpera/Phantom_of_the_Opera_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 24,
+      "name": "Charlie Chaplin's The Count (1916)",
+      "callSign": "The Count",
+      "category": "Comedy",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/The_Count.jpg/330px-The_Count.jpg",
+      "url": "https://archive.org/download/CC_1916_09_04_TheCount/CC_1916_09_04_TheCount_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 25,
+      "name": "The Iron Mask (1929)",
+      "callSign": "The Iron Mask",
+      "category": "Adventure",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Ironmaskposter.jpg/330px-Ironmaskposter.jpg",
+      "url": "https://archive.org/download/iron_mask/iron_mask_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 26,
+      "name": "Charlie Chaplin's One A.M. (1916)",
+      "callSign": "One A.M.",
+      "category": "Comedy",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/One_A.M._poster.jpg/330px-One_A.M._poster.jpg",
+      "url": "https://archive.org/download/CC_1916_08_07_One_A_M/CC_1916_08_07_One_A_M_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 27,
+      "name": "Charlie Chaplin's Kids Auto Race At Venice (1914)",
+      "callSign": "Kids Auto Race At Venice",
+      "category": "Comedy",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/CC_Kid_Auto_Races_at_Venice_1914_%28poster%29.jpg/330px-CC_Kid_Auto_Races_at_Venice_1914_%28poster%29.jpg",
+      "url": "https://archive.org/download/CC_1914_02_07_KidsAutoRaceAtVenice/CC_1914_02_07_KidsAutoRaceAtVenice_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 28,
+      "name": "Mr. Robinson Crusoe (1932)",
+      "callSign": "Mr. Robinson Crusoe",
+      "category": "Adventure",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Mr-Robinson-Crusoe-1932.jpg/330px-Mr-Robinson-Crusoe-1932.jpg",
+      "url": "https://archive.org/download/mr_robinson_crusoe/video_512kb.mp4",
+      "type": "mp4"
+    },
+    {
+      "number": 29,
+      "name": "Battleship Potemkin (1925)",
+      "callSign": "Battleship Potemkin",
+      "category": "Drama",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Vintage_Potemkin.jpg/330px-Vintage_Potemkin.jpg",
+      "url": "https://archive.org/download/BattleshipPotemkin/Battleship_Potemkin_512kb.mp4",
+      "type": "mp4"
     }
-]
+  ]
+}
+
