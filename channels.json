@@ -4569,7 +4569,152 @@
           "User-Agent": "Magma Player/10"
         },
         "url": "http://151.245.32.107:8080/ctv/158.m3u8"
+      },
+ {
+        "name": "MARVEL ACCION HD",
+        "type": "hls",
+        "icono": "https://i.postimg.cc/XvbNw5YB/f082bad9-179a-45d1-bb90-e8a2b477b63d.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/177.m3u8"
+      },
+
+ {
+        "name": "CINE TERROR HD",
+        "type": "hls",
+        "icono": "https://i.postimg.cc/XvbNw5YB/f082bad9-179a-45d1-bb90-e8a2b477b63d.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/181.m3u8"
+      },
+
+ {
+        "name": "CINE ACCION SAGAS",
+        "type": "hls",
+        "icono": "https://i.postimg.cc/XvbNw5YB/f082bad9-179a-45d1-bb90-e8a2b477b63d.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/160.m3u8"
+      },
+
+{
+        "name": "CINE FANTACIA",
+        "type": "hls",
+        "icono": "https://i.postimg.cc/XvbNw5YB/f082bad9-179a-45d1-bb90-e8a2b477b63d.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/167.m3u8"
+      },
+
+
+{
+        "name": "CINE INFANTIL",
+        "type": "hls",
+        "icono": "https://i.postimg.cc/XvbNw5YB/f082bad9-179a-45d1-bb90-e8a2b477b63d.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/169.m3u8"
+      },
+
+{
+        "name": "CINE ROMANCE",
+        "type": "hls",
+        "icono": "https://i.postimg.cc/XvbNw5YB/f082bad9-179a-45d1-bb90-e8a2b477b63d.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/179.m3u8"
+      },
+{
+        "name": "CINE NAVIDEÑO",
+        "type": "hls",
+        "icono": "https://i.postimg.cc/XvbNw5YB/f082bad9-179a-45d1-bb90-e8a2b477b63d.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/1058.m3u8"
+      },
+
+{
+        "name": "CINE ZOOMBIES",
+        "type": "hls",
+        "icono": "https://i.postimg.cc/XvbNw5YB/f082bad9-179a-45d1-bb90-e8a2b477b63d.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/184.m3u8"
+      },
+
+{
+        "name": "CINE COMEDIA",
+        "type": "hls",
+        "icono": "https://i.postimg.cc/XvbNw5YB/f082bad9-179a-45d1-bb90-e8a2b477b63d.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/162.m3u8"
+      },
+
+
+{
+        "name": "CINE COMEDIA 2",
+        "type": "hls",
+        "icono": "https://i.postimg.cc/XvbNw5YB/f082bad9-179a-45d1-bb90-e8a2b477b63d.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/164.m3u8"
+      },
+
+{
+        "name": "CINE FICCION",
+        "type": "hls",
+        "icono": "https://i.postimg.cc/XvbNw5YB/f082bad9-179a-45d1-bb90-e8a2b477b63d.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        },
+        "url": "http://151.245.32.107:8080/ctv/167.m3u8"
       }
+
+      
     ]
   },
   {
