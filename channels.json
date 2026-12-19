@@ -69,17 +69,26 @@
   {
     "name": "▶️ EVENTOS DIARIOS",
     "samples": [
-      {
-        "number": 1,
-        "name": "19:30 ·RIVER PLATE VS BELGRANO",
-        "callSign": "19:30 ·RIVER PLATE VS BELGRANO",
-        "id": "v-1672",
-        "logo": "https://i.postimg.cc/59Bgp5tb/descarga-(3).jpg",
-        "mpd": "https://5.ftlly.com/tntsports/mono.m3u8?token=06d0c11dbfa6fd6a578ed29ce8dab3c879b2b4fd-20-1797729955-1797711955",
-        "key": null,
-        "headers": {},
-        "status": "hls"
+
+ {
+      "number": 1,
+      "name": "River Plate vs Belgrano",
+      "callSign": "TNT SPORTS",
+      "id": "44829",
+      "logo": "https://i.postimg.cc/59Bgp5tb/descarga-(3).jpg",
+      "url": "https://5.ftlly.com/tntsports/mono.m3u8?token=6ca31228769b039202b845cd6cb5655d9f5d8d21-6f-1797731232-1797713232",
+      "type": "webview",
+      "webViewType": true,
+      "headers": {
+        "Origin": "https://tvf90.com",
+        "Referer": "https://tvf90.com/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
       },
+      "status": "active"
+    },
+
+
+      
       {
         "number": 1,
         "name": "19:30 ·RIVER VS BELGRANO OPC 2",
