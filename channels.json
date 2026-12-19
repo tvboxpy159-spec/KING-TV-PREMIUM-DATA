@@ -86,13 +86,31 @@
       },
       "status": "active"
     },
+ {
+      "number": 1,
+      "name": "River Plate vs Belgrano 2",
+      "callSign": "ESPN 2 MX",
+      "id": "44829",
+      "logo": "https://i.postimg.cc/59Bgp5tb/descarga-(3).jpg",
+      "url": "https://tvf90.com/1.php?stream=espn2mx",
+      "type": "webview",
+      "webViewType": true,
+      "headers": {
+        "Origin": "https://tvf90.com",
+        "Referer": "https://tvf90.com/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      },
+      "status": "active"
+    },
+
+      
 
 
       
       {
         "number": 1,
-        "name": "19:30 ·RIVER VS BELGRANO OPC 2",
-        "callSign": "19:30 ·RIVER VS BELGRANO OPC 2",
+        "name": "19:30 ·RIVER VS BELGRANO OPC 3",
+        "callSign": "19:30 ·RIVER VS BELGRANO OPC 3",
         "id": "v-1672",
         "logo": "https://i.postimg.cc/59Bgp5tb/descarga-(3).jpg",
         "mpd": "https://web.wdtv.app/api/stream/slate/comenzar.m3u8",
