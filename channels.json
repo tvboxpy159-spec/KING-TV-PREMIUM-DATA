@@ -1898,9 +1898,1111 @@
       }
 
 
+]
+  },
+  {
+    "name": "🇵🇪CANALES DE PERÙ",
+    "samples": [
 
+ {
+    "name": "36 TV Huacho (720p)",
+    "url": "https://live-evg10.tv360.bitel.com.pe/bitel/36tvSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/F4NZM3s.jpeg"
+  },
+  {
+    "name": "A&E Latin America (1080p)",
+    "url": "http://138.121.15.230:9002/A&E/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png"
+  },
+  {
+    "name": "ABC Teleshow (720p)",
+    "url": "https://live-evg10.tv360.bitel.com.pe/bitel/abctv/playlist.m3u8",
+    "image": "https://i.imgur.com/cF7gJ2Q.jpeg"
+  },
+  {
+    "name": "ABTelevision (720p)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/abctelevisionSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/tqMDscD.png"
+  },
+  {
+    "name": "Agro TV (Peru) (720p)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/agroSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/1uLGa3w.png"
+  },
+  {
+    "name": "Altura TV (720p)",
+    "url": "https://live-evg10.tv360.bitel.com.pe/bitel/urbanatv/playlist.m3u8",
+    "image": "https://i.imgur.com/U6GwIL7.jpeg"
+  },
+  {
+    "name": "Amazonia TV",
+    "url": "https://servilive.com:3199/live/amazoniatvlive.m3u8",
+    "image": "https://i.imgur.com/sSW7d8e.png"
+  },
+  {
+    "name": "Amazonica TV (720p)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/22ebHAX.jpeg"
+  },
+  {
+    "name": "America Internacional (720p)",
+    "url": "https://api-ott.americatv.com.pe/loggingmediaurlpassthrough/a.m3u8?ads.gdpr=0&ap=1&app_name=Whale+TV%2B&app_store=Browser&brand_name=&cb=&content_categories=IAB19-29%2CIAB12&content_custom_1_param=OTTera&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&content_episode=&content_genre=News&content_id=&content_livestream=1&content_producer_name=OTTera_AmericaTV_AmericaTelevision&content_season=&content_series=&content_title=&coppa=0&device_make=&device_model=&did=&dnt=&dur=&gdpr=1&gdpr_consent=&h=&ic=IAB1&id=10&ip=&language=&lmt=&max_dur=30&min_dur=5&mute=0&partner=whaletv&placement=1&rating=12%2B&skip=0&tag_id=139913&tv_language=&tv_model=&tv_vendor=&ua=&url=&us_privacy=1YNN&version=12&w=&wtv_channel_id=0470",
+    "image": "https://i.imgur.com/4ZTKAGd.png"
+  },
+  {
+    "name": "America Television (1080p)",
+    "url": "http://190.93.224.42/AMERICA-TV/index.m3u8",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Am%C3%A9rica_HD.svg/960px-Am%C3%A9rica_HD.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+  },
+  {
+    "name": "Andes Television (720p)",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/andestvSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/CsW4Op8.png"
+  },
+  {
+    "name": "Andina RTV (720p)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/andinatvSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/KoQPpVh.jpeg"
+  },
+  {
+    "name": "Antares Television",
+    "url": "https://5949aa132c8fb.streamlock.net:1963/iptvantares/liveantarestv/playlist.m3u8",
+    "image": "https://i.imgur.com/05gwtk2.png"
+  },
+  {
+    "name": "Antena 1 (Peru) (1080p)",
+    "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/antenauno.stream/playlist.m3u8",
+    "image": "https://i.imgur.com/Bt0yGtw.jpeg"
+  },
+  {
+    "name": "Antena SUR (720p)",
+    "url": "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
+    "image": "https://i.imgur.com/4aHrD2l.jpeg"
+  },
+  {
+    "name": "Arpegio TV (720p)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/arpegioSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/mxnKK1a.png"
+  },
+  {
+    "name": "AsiriTV (720p) [Not 24/7]",
+    "url": "https://video2.lhdserver.es/asiritv/live.m3u8",
+    "image": "https://i.imgur.com/7bGVFBa.png"
+  },
+  {
+    "name": "Atlantis Radio TV (720p)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/atlantisSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/1eB9roP.png"
+  },
+  {
+    "name": "ATV (Peru) (1080p)",
+    "url": "http://190.93.224.42/ATV/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/ATV_Peru_2025.svg/1920px-ATV_Peru_2025.svg.png"
+  },
+  {
+    "name": "ATV Sur (1080p)",
+    "url": "http://190.93.224.42/ATV-SUR/index.m3u8",
+    "image": "https://i.imgur.com/LnyVa5H.png"
+  },
+  {
+    "name": "ATV+ (1080p)",
+    "url": "http://190.93.224.42/ATV-PLUS/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/ATV%2B_logo_2020.png"
+  },
+  {
+    "name": "Autentica Television (720p) [Not 24/7]",
+    "url": "https://live.obslivestream.com/autenticatvmux/index.m3u8",
+    "image": "https://i.imgur.com/bEJK3RN.png"
+  },
+  {
+    "name": "AXN Latin America Andes (1080p)",
+    "url": "http://181.78.8.199:8000/play/a0cu/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png"
+  },
+  {
+    "name": "Bella Abanquina TV (720p)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/bellaabanquinaSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/bORM4rt.png"
+  },
+  {
+    "name": "Bethel TV (720p)",
+    "url": "https://alfa.betheltv.tv/srt/3_abr/playlist.m3u8",
+    "image": "https://i.imgur.com/zCVh765.png"
+  },
+  {
+    "name": "Bicolor+ (720p)",
+    "url": "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8",
+    "image": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_640_360.png"
+  },
+  {
+    "name": "Bicolor+ Premium 2 (720p)",
+    "url": "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8",
+    "image": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194132371/1e57475a9a6b_640_360.png"
+  },
+  {
+    "name": "Bicolor+ Premium 3 (720p)",
+    "url": "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8",
+    "image": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194198636/d91910da9a6b_640_360.png"
+  },
+  {
+    "name": "Bicolor+ Premium [Geo-blocked]",
+    "url": "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8",
+    "image": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790183086681/1dff7002a22a_640_360.png"
+  },
+  {
+    "name": "BNB Digital (720p)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/bnbSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/MgEN1F8.png"
+  },
+  {
+    "name": "Cadena TV (720p) [Not 24/7]",
+    "url": "https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8",
+    "image": "https://i.imgur.com/stvzqzd.png"
+  },
+  {
+    "name": "Cadena TV SD (720p)",
+    "url": "https://live-evg10.tv360.bitel.com.pe/bitel/cadenatv/playlist.m3u8",
+    "image": "https://i.imgur.com/stvzqzd.png"
+  },
+  {
+    "name": "Cajamarca TV (720p)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/cajamarcatvSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/pC57NYv.png"
+  },
+  {
+    "name": "Canal 8 Catacaos (720p) [Not 24/7]",
+    "url": "https://live.obslivestream.com/canal8/index.m3u8",
+    "image": "https://i.imgur.com/O5MrFjY.png"
+  },
+  {
+    "name": "Canal 21 Huancayo (720p)",
+    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/tvwanka/playlist.m3u8",
+    "image": "https://i.imgur.com/Kfdkm06.png"
+  },
+  {
+    "name": "Canal 25 Ayacucho (720p)",
+    "url": "https://live-evg10.tv360.bitel.com.pe/bitel/canal25ayacucho/playlist.m3u8",
+    "image": "https://i.imgur.com/lU02cWc.png"
+  },
+  {
+    "name": "Canal IPe (720p)",
+    "url": "http://187.102.210.46/IPE/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Logo_Canal_IPe_2024.png/960px-Logo_Canal_IPe_2024.png"
+  },
+  {
+    "name": "CANAL M Television (720p)",
+    "url": "https://live-evg10.tv360.bitel.com.pe/bitel/anqaratv/playlist.m3u8",
+    "image": "https://i.imgur.com/EcdNFuJ.png"
+  },
+  {
+    "name": "Canal Mas TV (720p)",
+    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/mastvSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/rdHygJ1.png"
+  },
+  {
+    "name": "Canal N (1080p)",
+    "url": "http://38.250.174.39:8199/play/a03o/index.m3u8",
+    "image": "https://i.imgur.com/Xytvw3J.png"
+  },
+  {
+    "name": "Cartoon Network Latin America South Pacific (1080p)",
+    "url": "https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png"
+  },
+  {
+    "name": "Casma TV (1080p)",
+    "url": "https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8",
+    "image": "https://i.imgur.com/42aE0nm.jpeg"
+  },
+  {
+    "name": "Charapa TV (720p)",
+    "url": "https://live-evg10.tv360.bitel.com.pe/bitel/charapatvSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/tFRmMkf.png"
+  },
+  {
+    "name": "Chikitoonz (1080p)",
+    "url": "http://45.70.201.81:8000/play/a00p/index.m3u8",
+    "image": "https://chikitoonz.com/site/wp-content/uploads/2024/08/logochikitoonz2.png"
+  },
+  {
+    "name": "Cinecanal Pacific (1080p)",
+    "url": "http://138.121.15.230:9002/CINECANAL/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png"
+  },
+  {
+    "name": "CNC Cajamarca (1080p)",
+    "url": "https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8",
+    "image": "https://i.imgur.com/l9OJjoT.png"
+  },
+  {
+    "name": "Comedy Central Latin America (1080p)",
+    "url": "http://190.93.224.42/COMEDY-CENTRAL/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png"
+  },
+  {
+    "name": "Conecta2TV (720p) [Not 24/7]",
+    "url": "https://live.obslivestream.com/conecta2/index.m3u8",
+    "image": "https://i.imgur.com/W6FDUwt.png"
+  },
+  {
+    "name": "Controversia TV (720p) [Not 24/7]",
+    "url": "https://live.obslivestream.com/controversiatv/index.m3u8",
+    "image": "https://i.imgur.com/X7cPyP2.png"
+  },
+  {
+    "name": "CR Television (720p) [Not 24/7]",
+    "url": "https://live.obslivestream.com/crtvmux/index.m3u8",
+    "image": "https://i.imgur.com/oxycMeA.png"
+  },
+  {
+    "name": "Cultura 24 (720p)",
+    "url": "https://www.opencaster.com/resources/hls_stream/cultura24.m3u8",
+    "image": "https://i.imgur.com/h0LxXsx.png"
+  },
+  {
+    "name": "CVN TV",
+    "url": "https://7.innovatestream.pe:19360/cvntumbes/cvntumbes.m3u8",
+    "image": "https://i.imgur.com/QF5VUcy.png"
+  },
+  {
+    "name": "Dac TV (720p)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/dactvSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/g4pZ3ZW.jpeg"
+  },
+  {
+    "name": "DeltaTV",
+    "url": "https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8",
+    "image": "https://i.imgur.com/crttwAR.png"
+  },
+  {
+    "name": "Diaspora TV",
+    "url": "https://s1.tvdatta.com:3978/live/diasporatvlive.m3u8",
+    "image": "https://i.imgur.com/lppmyxD.png"
+  },
+  {
+    "name": "Discovery Channel Latin America (1080p)",
+    "url": "http://45.171.64.30:6060/play/a032/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png"
+  },
+  {
+    "name": "Disney Channel Latin America (1080p)",
+    "url": "http://45.185.163.75:8000/play/a02j/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg"
+  },
+  {
+    "name": "Disney Channel Latin America South",
+    "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg"
+  },
+  {
+    "name": "Disney Jr. Latin America South (1080p)",
+    "url": "http://45.185.163.75:8000/play/a016/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg"
+  },
+  {
+    "name": "Disney Jr. Latin America South HD (1080p)",
+    "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/disney_jr.stream/playlist.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg"
+  },
+  {
+    "name": "Doble C Television (720p)",
+    "url": "https://live20.bozztv.com/giatv/giatv-doblec1/doblec1/playlist.m3u8",
+    "image": "https://i.imgur.com/2zCD4TB.png"
+  },
+  {
+    "name": "DSports (1080p)",
+    "url": "http://38.187.7.252:8000/play/a03d/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png"
+  },
+  {
+    "name": "DTV (Peru) (720p)",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/sabormixtvSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/OSvegAq.png"
+  },
+  {
+    "name": "E! Latin America Andes (720p)",
+    "url": "https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png"
+  },
+  {
+    "name": "ECO Television (720p)",
+    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/ecotv/playlist.m3u8",
+    "image": "https://i.imgur.com/ly1KU6w.png"
+  },
 
+  
 
+  {
+    "name": "Evolucion TV (576p)",
+    "url": "https://edgectc.com/CTC_SAN_RAFAEL/index.m3u8",
+    "image": "https://i.imgur.com/OUsT530.jpeg"
+  },
+  {
+    "name": "Exitosa TV (1080p)",
+    "url": "http://190.93.224.42/EXITOSA/index.m3u8",
+    "image": "https://i.imgur.com/pu0BSB7.png"
+  },
+  {
+    "name": "Folklore TV (720p)",
+    "url": "https://play.folkloretv.pe/StreamSD/index.m3u8",
+    "image": "https://i.imgur.com/QdOGJes.png"
+  },
+  {
+    "name": "Food Network Latin America (1080p)",
+    "url": "http://168.196.127.137:6001/play/a09v/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png"
+  },
+  {
+    "name": "Foro TV (576p)",
+    "url": "https://mc.servidor.stream:19360/8274/8274.m3u8",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTarTiQHz2Pl0Bpx9g7JV_eaz4V4f61wtGyRw&s"
+  },
+  {
+    "name": "Frecuencia Amazonica",
+    "url": "https://vivatv.juanjuiserver.com:3349/live/frecuenciaamazonicalive.m3u8",
+    "image": "https://i.imgur.com/jVkzHw0.png"
+  },
+  {
+    "name": "FuegoTV (1080p)",
+    "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/fuegotv.stream/playlist.m3u8",
+    "image": "https://i.imgur.com/1LuNEX4.png"
+  },
+  {
+    "name": "FX Latin America (1080p)",
+    "url": "http://15.204.246.24:8080/FXHD/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png"
+  },
+  {
+    "name": "Galactica TV",
+    "url": "https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8",
+    "image": "https://i.imgur.com/byL1zCV.jpeg"
+  },
+  {
+    "name": "Genios TV (1080p)",
+    "url": "https://sc3.wasidata.com/Genios2_1902/video.m3u8",
+    "image": "https://i.imgur.com/iH2Lx6E.png"
+  },
+  {
+    "name": "Global TV (Peru) (1080p)",
+    "url": "http://190.93.224.42/GLOBAL/index.m3u8",
+    "image": "https://i.imgur.com/yuEou9C.png"
+  },
+  {
+    "name": "HGTV Latin America (1080p)",
+    "url": "http://38.87.224.19:2220/play/a01p/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png"
+  },
+  {
+    "name": "History 2 Latin America (1080p)",
+    "url": "http://138.121.15.230:9002/HISTORY-2/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png"
+  },
+  {
+    "name": "History Latin America (1080p)",
+    "url": "http://15.204.246.24:8080/HistoryHD/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png"
+  },
+  {
+    "name": "Hola! TV Latin America (720p)",
+    "url": "https://streaming.onnethn.com/HOLA_TV/playlist.m3u8",
+    "image": "https://i.imgur.com/i0Qexxd.png"
+  },
+  {
+    "name": "Huacho Peru TV",
+    "url": "https://tv.huachotv.com/stream.m3u8",
+    "image": "https://i.imgur.com/PevmfqK.png"
+  },
+  {
+    "name": "Impacto Television (360p) [Not 24/7]",
+    "url": "https://cloudvideo.servers10.com:8081/impactotv/index.m3u8",
+    "image": "https://i.imgur.com/bkpCGP6.png"
+  },
+  {
+    "name": "Imperial Television (720p)",
+    "url": "https://live-evg5.tv360.bitel.com.pe/bitel/imperialSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/eYXqkyN.png"
+  },
+  {
+    "name": "Intuitiva TV (720p)",
+    "url": "https://video2.lhdserver.es/cableperu/live.m3u8",
+    "image": "https://i.imgur.com/zcehR4M.png"
+  },
+  {
+    "name": "Investigation Discovery Latin America (1080p)",
+    "url": "http://38.250.174.39:8199/play/a03f/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png"
+  },
+  {
+    "name": "JN 19 (720p)",
+    "url": "http://187.102.210.46/JN19/index.m3u8",
+    "image": "https://i.imgur.com/dudxyqk.png"
+  },
+  {
+    "name": "JNE TV (720p)",
+    "url": "https://lbgo.bozztv.com/ssh101/ssh101/jnetv/playlist.m3u8",
+    "image": "https://i.imgur.com/b25XfCj.png"
+  },
+  {
+    "name": "Juntos TV (Peru) (1080p)",
+    "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/juntos_tv.stream/playlist.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Juntos_TV_Logo.png"
+  },
+  {
+    "name": "Justicia TV (Peru) (1080p)",
+    "url": "http://190.93.224.42/JUSTICIA-TV/index.m3u8",
+    "image": "https://i.imgur.com/VOjLXJd.png"
+  },
+  {
+    "name": "Karibena (720p)",
+    "url": "http://187.102.210.46/KARIBENA/index.m3u8",
+    "image": "https://i.imgur.com/cgHjg1e.png"
+  },
+  {
+    "name": "Kora TV",
+    "url": "https://s3.tvdatta.com:3700/live/jjrtvlive.m3u8",
+    "image": "https://i.imgur.com/ahBYv4x.png"
+  },
+  {
+    "name": "L1 (1080p)",
+    "url": "http://45.4.1.201:8000/play/a1ai/index.m3u8",
+    "image": "https://i.imgur.com/eRmXneK.png"
+  },
+  {
+    "name": "L1 Max (1080p)",
+    "url": "http://190.93.224.42/LIGA-1-MAX/index.m3u8",
+    "image": "https://i.imgur.com/2fziU2B.png"
+  },
+  {
+    "name": "La Fabulosa TV (720p)",
+    "url": "https://eu1.servers10.com:8081/8004/index.m3u8",
+    "image": "https://i.imgur.com/GjME5H0.png"
+  },
+  {
+    "name": "La Tele (1080p)",
+    "url": "http://190.93.224.42/LA-TELE/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/LaTele_Per%C3%BA_2018_Logo.png/960px-LaTele_Per%C3%BA_2018_Logo.png"
+  },
+  {
+    "name": "La Tremenda TV (1080p)",
+    "url": "https://iptv.latremenda.pe/LaTremendaTv/tracks-v1a1/mono.m3u8",
+    "image": "https://i.pinimg.com/736x/46/24/d3/4624d356bfdaa6254c2597f686108841.jpg"
+  },
+  {
+    "name": "Latina (1080p)",
+    "url": "http://190.93.224.42/LATINA/index.m3u8",
+    "image": "https://i.imgur.com/MOsWriY.png"
+  },
+  {
+    "name": "Latina Clasicos (1080p)",
+    "url": "https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8",
+    "image": "https://i.imgur.com/q0dAWyj.png"
+  },
+  {
+    "name": "Latina Noticias 24/7 (1080p)",
+    "url": "https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8",
+    "image": "https://assets.rudo.video/assets/latina/live/logoApi_4b43aad719f5bbf7aa2813c2199e6e3e1755620584.png"
+  },
+  {
+    "name": "Latina Podcast (720p)",
+    "url": "https://redirector.rudo.video/hls-video/plus226/latina4/latina4.smil/playlist.m3u8",
+    "image": "https://assets.rudo.video/assets/latina/live/backgroundApi_347d1f0b8f6b597bc08abeb60c975c471769447202.png"
+  },
+  {
+    "name": "Lider TV (720p)",
+    "url": "https://chankillo.agenciastreaming.com/lidertv/index.m3u8",
+    "image": "https://i.imgur.com/naZXUdR.jpeg"
+  },
+  {
+    "name": "Lifetime Latin America (1080p)",
+    "url": "http://138.121.15.230:9002/LIFETIME/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png"
+  },
+  {
+    "name": "LotPlus TV (720p)",
+    "url": "https://ontvcable.streamottmas.workers.dev/ontvcable.m3u8",
+    "image": "https://i.imgur.com/gBbCDCL.png"
+  },
+  {
+    "name": "Master TV (720p)",
+    "url": "https://live-evg5.tv360.bitel.com.pe/bitel/mastertvSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/K2ZimRv.png"
+  },
+  {
+    "name": "Media TV (720p)",
+    "url": "https://live-evg5.tv360.bitel.com.pe/bitel/mediatv/playlist.m3u8",
+    "image": "https://i.imgur.com/BAaR5T5.png"
+  },
+  {
+    "name": "Mega TV Jaen (720p)",
+    "url": "https://live-evg5.tv360.bitel.com.pe/bitel/megatv/playlist.m3u8",
+    "image": "https://i.imgur.com/zK1YcpJ.png"
+  },
+  {
+    "name": "Metropolitana del Cuzco",
+    "url": "https://video1.earthcam.com/myearthcam/075ff02f78c35af55564cf3af3b3f750.flv/playlist.m3u8",
+    "image": "https://i.imgur.com/0B04qgM.png"
+  },
+  {
+    "name": "Miel TV (720p)",
+    "url": "https://live-evg5.tv360.bitel.com.pe/bitel/mieltvSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/dPSFrCs.png"
+  },
+  {
+    "name": "Milenial TV",
+    "url": "https://www.milenial.news/salida/milenial.m3u8",
+    "image": "https://i.imgur.com/8ZiNoEa.png"
+  },
+  {
+    "name": "Millenium 109 FM",
+    "url": "https://videoserver.tmcreativos.com:19360/nqvnhujhrx/nqvnhujhrx.m3u8",
+    "image": "https://i.imgur.com/sfNL6Bv.png"
+  },
+  {
+    "name": "Monterrico TV",
+    "url": "https://h.jcp.live.opencaster.com/play_src/index.m3u8",
+    "image": "https://i.imgur.com/SuVO9T7.png"
+  },
+  {
+    "name": "Movistar Deportes (1080p)",
+    "url": "http://195.178.110.110/movistar/index.m3u8",
+    "image": "https://i.imgur.com/Zt3iE86.png"
+  },
+  {
+    "name": "Movistar Plus (576p)",
+    "url": "http://45.4.1.201:8000/play/a19y/index.m3u8",
+    "image": "https://i.imgur.com/yGQGDoi.png"
+  },
+  {
+    "name": "MTV Latin America (1080p)",
+    "url": "http://15.204.246.24:8080/MTVHD/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png"
+  },
+  {
+    "name": "Nacional Tv Peru (720p)",
+    "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/nacionaltv_peru.stream/playlist.m3u8",
+    "image": "https://i.imgur.com/ad0GNqa.png"
+  },
+  {
+    "name": "National Geographic Latin America (1080p)",
+    "url": "http://15.204.246.24:8080/NatGeoHD/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png"
+  },
+  {
+    "name": "Nativa (720p)",
+    "url": "http://187.102.210.46/NATIVATV/index.m3u8",
+    "image": "https://i.imgur.com/Y9k9XSO.png"
+  },
+  {
+    "name": "Nativa TV Satipo (720p)",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/nativachanchamayoSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/ScCAgGB.png"
+  },
+  {
+    "name": "Neo TV (Peru) (720p)",
+    "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/DigitalTV/playlist.m3u8",
+    "image": "https://i.imgur.com/bS5JtYX.jpeg"
+  },
+  {
+    "name": "Nick Jr. Latin America (1080p)",
+    "url": "https://streaming.onnethn.com/NICK_JR/playlist.m3u8",
+    "image": "https://i.imgur.com/KT4tdQs.png"
+  },
+  {
+    "name": "Nickelodeon Latin America (1080p)",
+    "url": "http://181.78.79.131:8000/play/a0qm",
+    "image": "https://i.imgur.com/E84jnP8.png"
+  },
+  {
+    "name": "NZK Television (720p)",
+    "url": "https://eu1.servers10.com:8081/8258/index.m3u8",
+    "image": "https://i.imgur.com/IqsB6VR.jpeg"
+  },
+  {
+    "name": "ONDA DIGITAL (720p)",
+    "url": "https://tv.ondadigital.pe/ondadigital/index.m3u8",
+    "image": "https://i.imgur.com/3R2emx7.jpg"
+  },
+  {
+    "name": "Onda TV (Peru) (1080p)",
+    "url": "https://v4.tustreaming.cl:2020/hls/ondatv/ondatv.m3u8",
+    "image": "https://i.imgur.com/gbjdiLW.jpeg"
+  },
+  {
+    "name": "Ovacion TV (720p) [Not 24/7]",
+    "url": "http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8",
+    "image": "https://i.imgur.com/7Xndgxk.png"
+  },
+  {
+    "name": "Ozono TV (720p)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/ozonotv/playlist.m3u8",
+    "image": "https://i.imgur.com/Wkdibpv.png"
+  },
+  {
+    "name": "Panamericana TV (1080p)",
+    "url": "http://181.224.200.5:2277/play/kkio/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Logo_Panamericana_2020.png/1280px-Logo_Panamericana_2020.png"
+  },
+  {
+    "name": "PBO (1080p)",
+    "url": "http://190.93.224.42/PBO/index.m3u8",
+    "image": "https://i.imgur.com/vBpxX4S.png"
+  },
+  {
+    "name": "Peques TV (720p)",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/pequestv/playlist.m3u8",
+    "image": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767647409377/6123aa5e7fc7.png"
+  },
+  {
+    "name": "PiuraTV (720p)",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/piuratvSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/KnJAqbd.png"
+  },
+  {
+    "name": "Planea TV (720p)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/planeatvSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/EoLhvBN.png"
+  },
+  {
+    "name": "Prattel TV (720p)",
+    "url": "https://183.bozztv.com/ssh101/ssh101/pratteltvperu/playlist.m3u8",
+    "image": "https://pratteltv.lat/wp-content/uploads/2026/05/cropped-V2.jpg"
+  },
+  {
+    "name": "Primavera 15",
+    "url": "https://mc.servidor.stream:19360/8244/8244.m3u8",
+    "image": "https://i.imgur.com/wsJ8Ag2.png"
+  },
+  {
+    "name": "Qollasuyo TV (720p)",
+    "url": "https://live-evg5.tv360.bitel.com.pe/bitel/qollasuyotv/playlist.m3u8",
+    "image": "https://i.imgur.com/6bi7fGB.jpeg"
+  },
+  {
+    "name": "Qosqo Times (720p)",
+    "url": "https://live-evg5.tv360.bitel.com.pe/bitel/qosqo/playlist.m3u8",
+    "image": "https://i.imgur.com/oWJauwQ.png"
+  },
+  {
+    "name": "Radio Chalaca",
+    "url": "https://servilive.com:3414/hybrid/play.m3u8",
+    "image": "https://i.imgur.com/9A6DBG7.png"
+  },
+  {
+    "name": "Radio Master (720p)",
+    "url": "https://videoserver.tmcreativos.com:19360/radiomaster/radiomaster.m3u8",
+    "image": "https://i.imgur.com/AUoxyzP.png"
+  },
+  {
+    "name": "Radio Onda Digital (1080p)",
+    "url": "https://live.ondadigitaltv.com/RADIOODTV/index.m3u8",
+    "image": "https://i.imgur.com/Lid5RTv.png"
+  },
+  {
+    "name": "Radio Rumba TV (720p)",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/rumba/playlist.m3u8",
+    "image": "https://i.imgur.com/BYcxI03.png"
+  },
+  {
+    "name": "Radio San Borja TV (1080p)",
+    "url": "https://stream.mediacorp.pe/srt/3/playlist.m3u8",
+    "image": "https://i.imgur.com/75dJBtH.png"
+  },
+  {
+    "name": "Radio Tropical (480p) [Not 24/7]",
+    "url": "https://videoserver.tmcreativos.com:19360/raditropical/raditropical.m3u8",
+    "image": "https://i.imgur.com/TBPVOBI.png"
+  },
+  {
+    "name": "Radio Uno Tacna (720p)",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8",
+    "image": "https://i.imgur.com/PswowQP.png"
+  },
+  {
+    "name": "RadioTV Oriente (720p)",
+    "url": "https://live.obslivestream.com/tvoriente/index.m3u8",
+    "image": "https://i.imgur.com/iHaFLHX.png"
+  },
+  {
+    "name": "Real Television (720p)",
+    "url": "https://live-evg10.tv360.bitel.com.pe/bitel/realtv/playlist.m3u8",
+    "image": "https://i.imgur.com/7KECyh5.jpeg"
+  },
+  {
+    "name": "Region TV Callao (720p)",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/regiontvSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/I4grcqk.png"
+  },
+  {
+    "name": "Riku TV (1080p)",
+    "url": "https://amixtv.com:8081/rikutv/index.m3u8",
+    "image": "https://i.imgur.com/XIDC4Mv.png"
+  },
+  {
+    "name": "RN Television (720p) [Not 24/7]",
+    "url": "https://videoserver.tmcreativos.com:19360/rnyurimaguas/rnyurimaguas.m3u8",
+    "image": "https://i.imgur.com/oFGiW7u.png"
+  },
+  {
+    "name": "RPP TV (1080p)",
+    "url": "http://190.93.224.42/RPP/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/RPP_logo.png"
+  },
+  {
+    "name": "RSelvaTV (720p)",
+    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/selvaticaSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/DAK5ZnD.png"
+  },
+  {
+    "name": "RTP (Peru) (720p)",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/rtp/playlist.m3u8",
+    "image": "https://i.imgur.com/nHMqAHn.jpeg"
+  },
+  {
+    "name": "RumbaMix TV (720p)",
+    "url": "https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/rwA3HIp.png"
+  },
+  {
+    "name": "Rumbo Minero TV (1080p)",
+    "url": "http://38.87.224.19:2220/play/a049/index.m3u8",
+    "image": "https://www.rumbominero.com/wp-content/uploads/2021/05/logo_RM_AM_2.png"
+  },
+  {
+    "name": "SanjuaneraTV (1080p)",
+    "url": "https://live.obslivestream.com/sanjuanera/index.m3u8",
+    "image": "https://i.imgur.com/QB3tz0d.png"
+  },
+  {
+    "name": "SelvaTV (1080p)",
+    "url": "https://videoserver.tmcreativos.com:2020/hls/selvatv/selvatv.m3u8",
+    "image": "https://i.imgur.com/CVgix1C.png"
+  },
+  {
+    "name": "Senal Peru TV (404p) [Not 24/7]",
+    "url": "https://livestream.perucast.com/hls/stream.m3u8",
+    "image": "https://i.imgur.com/1q0R6R9.png"
+  },
+  {
+    "name": "Siscom TV",
+    "url": "https://video2.lhdserver.es/siscomtv/live.m3u8",
+    "image": "https://i.imgur.com/0JUlFZ4.png"
+  },
+  {
+    "name": "Solar Television (720p)",
+    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/solartvSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/ufnWpUf.png"
+  },
+  {
+    "name": "SolTV (Peru) (720p)",
+    "url": "https://5790d294af2dc.streamlock.net/streamtv/streamtv/playlist.m3u8",
+    "image": "https://i.imgur.com/GtNkuAc.png"
+  },
+  {
+    "name": "Space (1080p)",
+    "url": "http://45.171.64.30:6060/play/a04n/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png"
+  },
+  {
+    "name": "Sqala TV (720p)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/studiotvhuanta/playlist.m3u8",
+    "image": "https://i.imgur.com/DJ05m8s.png"
+  },
+ 
+  {
+    "name": "Studio Pasco TV (720p)",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/studiopasco/playlist.m3u8",
+    "image": "https://i.imgur.com/zgyNuVE.jpeg"
+  },
+  {
+    "name": "Studio Universal Latin America (1080p)",
+    "url": "http://138.121.15.230:9002/STUDIO-UNIVERSAL/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png"
+  },
+  {
+    "name": "Sullana TV (1080p)",
+    "url": "https://mundial.cpustream.com:8081/sullanatv/video.m3u8",
+    "image": "https://i.imgur.com/BOqtK0a.png"
+  },
+  {
+    "name": "Super Canal (Peru) (720p)",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/supercanalSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/eotfCMd.png"
+  },
+  {
+    "name": "TELE 6 (1080p)",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
+    "image": "https://i.imgur.com/p7tt72X.png"
+  },
+  {
+    "name": "Telecolor Yurimaguas (720p) [Not 24/7]",
+    "url": "https://live.obslivestream.com/telecolormux/index.m3u8",
+    "image": "https://i.imgur.com/Ug6XNIU.png"
+  },
+  {
+    "name": "Telelima (1080p)",
+    "url": "https://live.telelima.net/web/index.m3u8",
+    "image": "https://telelima.pe/img/logo.png"
+  },
+  {
+    "name": "Teleselva (720p)",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/teleselva/playlist.m3u8",
+    "image": "https://i.imgur.com/cu7hTn8.png"
+  },
+  {
+    "name": "Telesystem TV (720p)",
+    "url": "https://live-evg5.tv360.bitel.com.pe/bitel/telesystemSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/CI4CNgL.jpeg"
+  },
+  {
+    "name": "Television Tarapoto (1080p)",
+    "url": "http://45.5.57.58:8000/play/a038/index.m3u8",
+    "image": "https://i.imgur.com/Dzen7sh.png"
+  },
+  {
+    "name": "Teve Empresa (720p)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/tvempresaSRT/playlist.m3u8",
+    "image": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/04/07/02/1775503150878/c34840061c94_480_270.png"
+  },
+  {
+    "name": "Tevesur (720p)",
+    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/tevesurSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/LcZ2Hhd.jpeg"
+  },
+  {
+    "name": "TLC Latin America (1080p)",
+    "url": "http://38.134.250.110:8000/play/a00n/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png"
+  },
+  {
+    "name": "TNT Latin America Pacific (1080p)",
+    "url": "https://cdnbarinas.tvzamora.com/tnthd/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png"
+  },
+  {
+    "name": "TNT Series Latin America (1080p)",
+    "url": "http://168.196.127.137:6001/play/a095/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png"
+  },
+  {
+    "name": "Tooncast (1080p)",
+    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8",
+    "image": "https://i.imgur.com/3yXRbQy.png"
+  },
+  {
+    "name": "Top Latino TV",
+    "url": "http://38.87.224.20:2220/play/a02b/index.m3u8",
+    "image": "https://i.imgur.com/VRl8nPZ.png"
+  },
+  {
+    "name": "Top TV (240p) [Not 24/7]",
+    "url": "https://tvdatta.com:3084/live/toptvaguaytialive.m3u8",
+    "image": "https://i.imgur.com/tiNvihZ.png"
+  },
+  {
+    "name": "Trivu (1080p)",
+    "url": "http://190.93.224.42/TRIVU-TV/index.m3u8",
+    "image": "https://i.imgur.com/QrUYjOS.png"
+  },
+  {
+    "name": "Turbo Mix Radio TV (720p)",
+    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/AsdBQa3.png"
+  },
+  {
+    "name": "TV Bella Asuncion",
+    "url": "https://s2.tvdatta.com:3687/hybrid/play.m3u8",
+    "image": "https://i.imgur.com/H69eLFW.png"
+  },
+  {
+    "name": "TV Cosmos (720p)",
+    "url": "https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8",
+    "image": "https://i.imgur.com/nr4ctt4.png"
+  },
+  {
+    "name": "TV Kaliente (720p)",
+    "url": "https://lbgo.bozztv.com/ssh101/ssh101/kalientecusco/playlist.m3u8",
+    "image": "https://i.imgur.com/MFQpLuQ.png"
+  },
+  {
+    "name": "TV MAR (720p)",
+    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/tvmarSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/VXvbNjT.png"
+  },
+  {
+    "name": "TV MAX (720p)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/nexSRT_TRA/playlist.m3u8",
+    "image": "https://i.imgur.com/JFBpDJ1.jpeg"
+  },
+  {
+    "name": "TV Norte Chiclayo (720p)",
+    "url": "https://live-evg5.tv360.bitel.com.pe/bitel/tvnorte/playlist.m3u8",
+    "image": "https://i.imgur.com/0fg6m2L.png"
+  },
+  {
+    "name": "TV Peru (1080p)",
+    "url": "http://181.224.200.5:2277/play/a0dx/index.m3u8",
+    "image": "https://i.imgur.com/6io0IrX.png"
+  },
+  {
+    "name": "TV Peru Noticias (1080p)",
+    "url": "http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/960px-TV_Per%C3%BA_Noticias_-_2019_logo.png"
+  },
+  {
+    "name": "TV Peruanisima (720p)",
+    "url": "https://k20.usastreams.com:8081/tvperuanisima/index.m3u8",
+    "image": "https://i.imgur.com/m50qAVY.png"
+  },
+  {
+    "name": "TV+ Chincha (720p)",
+    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/tvchincha/playlist.m3u8",
+    "image": "https://i.imgur.com/bjQpQsu.jpeg"
+  },
+  {
+    "name": "TVenLinea (1080p)",
+    "url": "https://srt.tvdatta.com/tvenlinea/index.m3u8",
+    "image": "https://i.imgur.com/txV8lw0.png"
+  },
+  {
+    "name": "TVUNO (720p)",
+    "url": "https://streamtv.onliv3.online:1936/karibtv/karibtv/playlist.m3u8",
+    "image": "https://i.imgur.com/dht94P4.png"
+  },
+  {
+    "name": "Ucayalina de Television (720p)",
+    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/utv/playlist.m3u8",
+    "image": "https://i.imgur.com/jBhfcqy.png"
+  },
+  {
+    "name": "Uchu TV (720p)",
+    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/ucayalitvSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/xYGkUR9.png"
+  },
+  {
+    "name": "Unicentro TV (720p)",
+    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/unicentroSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/lhewC3K.png"
+  },
+  {
+    "name": "Unitel (Peru) (1080p)",
+    "url": "https://play.agenciastreaming.com:8081/uniteltv/index.m3u8",
+    "image": "https://i.imgur.com/F0PWpyc.png"
+  },
+  {
+    "name": "Universal TV Latin America (1080p)",
+    "url": "http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png"
+  },
+  {
+    "name": "Universitaria TV (720p)",
+    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/uraniotv/playlist.m3u8",
+    "image": "https://i.imgur.com/OcDimHX.png"
+  },
+  {
+    "name": "Uranio TV (720p)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/uranioyurimaguasSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/EeNpfIr.png"
+  },
+  {
+    "name": "USA Network Latin America (1080p)",
+    "url": "http://138.121.15.230:9002/USA/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png"
+  },
+  {
+    "name": "USIL TV (1080p)",
+    "url": "https://eu1.servers10.com:8081/8162/index.m3u8",
+    "image": "https://i.imgur.com/9OXF9EK.png"
+  },
+  {
+    "name": "USMPTV (720p)",
+    "url": "http://187.102.210.46/USMP/index.m3u8",
+    "image": "https://i.imgur.com/9cmIv3q.png"
+  },
+  {
+    "name": "Via Altomayo (720p) [Not 24/7]",
+    "url": "https://live.obslivestream.com/viaaltomayomux/index.m3u8",
+    "image": "https://i.imgur.com/aJ4XExn.png"
+  },
+  {
+    "name": "Via Television (720p) [Not 24/7]",
+    "url": "https://videoserver.tmcreativos.com:19360/cablerasvia/cablerasvia.m3u8",
+    "image": "https://i.imgur.com/FiptbGQ.png"
+  },
+  {
+    "name": "Vision (Peru) (480p)",
+    "url": "https://lbgo.bozztv.com/ssh101/ssh101/visiononline/playlist.m3u8",
+    "image": "https://i.imgur.com/gyuoNZk.png"
+  },
+  {
+    "name": "Vision Sur (720p)",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/visionsur/playlist.m3u8",
+    "image": "https://i.imgur.com/AbZYWEQ.png"
+  },
+  {
+    "name": "Viva TV Yurimaguas (720p)",
+    "url": "https://live.obslivestream.com/vivatv/index.m3u8",
+    "image": "https://i.imgur.com/GkSoxhx.png"
+  },
+  {
+    "name": "VivaTV (1080p)",
+    "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/vivatv.stream/playlist.m3u8",
+    "image": "https://i.imgur.com/m44jTZK.png"
+  },
+  {
+    "name": "VNP",
+    "url": "https://videoserver.tmcreativos.com:19360/visionnoticias/visionnoticias.m3u8",
+    "image": "https://i.imgur.com/TOnknEW.png"
+  },
+  {
+    "name": "VR Canal 21 Nasca (720p)",
+    "url": "https://live-evg10.tv360.bitel.com.pe/bitel/nasca/playlist.m3u8",
+    "image": "https://i.imgur.com/rxzz6kD.jpeg"
+  },
+  {
+    "name": "Warner Channel (1080p)",
+    "url": "https://cdnbarinas.tvzamora.com/warner/index.m3u8",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png"
+  },
+  {
+    "name": "Wayra TV (720p)",
+    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/wayratv/playlist.m3u8",
+    "image": "https://i.imgur.com/eQLRVFp.png"
+  },
+  {
+    "name": "WEST (1080p)",
+    "url": "https://cablered.iptvperu.tv:1936/cablered/west/playlist.m3u8",
+    "image": "https://aptcperu.org/wp-content/uploads/2026/04/logoMesa-de-trabajo-1-copia-5.png"
+  },
+  {
+    "name": "Willax TV (1080p)",
+    "url": "http://190.93.224.42/WILLAX/index.m3u8",
+    "image": "https://i.imgur.com/bZnDDPH.png"
+  },
+  {
+    "name": "WOW TV (1080p)",
+    "url": "https://cdn-edge1.cef-technology.com/wow/wow_tv/playlist.m3u8",
+    "image": "https://i.imgur.com/dHxaWyp.png"
+  },
+  {
+    "name": "Wtv (720p)",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/ncanalSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/V10iVeh.png"
+  },
+  {
+    "name": "Yurimaguas TV (720p)",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/yurimaguastvSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/VWC6Pt1.png"
+  },
+  {
+    "name": "Yurivision (720p)",
+    "url": "https://live-evg5.tv360.bitel.com.pe/bitel/yurivisionSRT/playlist.m3u8",
+    "image": "https://i.imgur.com/VhWuaER.jpeg"
+  },
+  {
+    "name": "Zeleve TV (720p)",
+    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/zeleve/playlist.m3u8",
+    "image": "https://i.imgur.com/CGWaunJ.jpeg"
+  }
 
 
 
