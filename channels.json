@@ -4702,17 +4702,18 @@
         "url": "https://jmp2.uk/plu-65d916a2f7f0af0008b6540d.m3u8"
       },
       {
-        "name": "DRAGON BALL SUPER",
-        "type": "hls",
-        "icono": "http://i.tvcluboficial.com/lossimpsons.png",
-        "headers": {
-          "X-App": "ps",
-          "X-Version": "10/1.0.9",
-          "X-Did": "3db485a932e81c10",
-          "User-Agent": "Magma Player/10"
-        },
-        "url": "http://151.245.32.107:8080/ctv/305.m3u8"
-      },
+  "name": "DRAGON BALL SUPER",
+  "type": "hls",
+  "icono": "http://i.tvcluboficial.com/lossimpsons.png",
+  "headers": {
+    "X-App": "ps",
+    "X-Version": "10/1.0.9",
+    "X-Did": "5326b76fd36cf9e9",
+    "X-Hash": "xYjdHL0yzZbbPVR2apBumi1fH294424NCbleFGiKYzRoEdGxKrCqq42ylEvhk9CVjeF_qUZ0OmQyPGuBE7HnUuVYRaHNGantAK3Qz1_im6uI0DBwvf62zpk174VYeParbUqITxyJ1ESGTe9-eP5A43hG_8UYhB0wCayryVYwnfwjyobf1BlQeEnoiTR21psNikrcxgOdtD3WpRTPrz41EC446WrhWMTPh_Vx0wf6H-Bcl0tFSL98KNlu3nzTPtk28Bm7InYrZuY5FKdEHPeNmFlgSU5gOMrbI3syblms08eVJQzmGoe5vNpu8fKv0s4fP8n86P94i1hrP66pxbP1kE5gVTtGNkMIG_LwTXUWEbL98FH8myEJr6cVX1FfrXhVO0a36-NWYshhflNJ4WHt62U_Bkcrori0JgrXTtpUYNhe2Xhvb6Rt4drsvq5IEWjAB1xLJRbh6Sw25iRZghUpFciX4MXi7qjxkBPtMpzK54R_HF6JgR4tCXEKA7OA2zMKea8zmlc_vrgT_QifPAAi2HRO0JlKtcXQnhgpi25nhzk",
+    "User-Agent": "Magma Player/10"
+  },
+  "url": "http://tv.m3uts.xyz/stream/secure/ipnT_ZyvkJznkg_y/305.m3u8"
+}
       {
         "name": "DRAGON BALL Z",
         "type": "hls",
