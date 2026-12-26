@@ -3485,9 +3485,9 @@
         "icono": "https://images.fubo.tv/channel-config-ui/station-logos/on-white/bein-sports-en-espanol-logo-main-copy-2.png",
         "headers": {
           "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.143 Safari/537.36"
-        }
+           },
+        "url": "http://151.245.32.107:8080/ctv/90.m3u8"
       },
-      
       {
         "name": "M+ LALIGA",
         "type": "hls",
