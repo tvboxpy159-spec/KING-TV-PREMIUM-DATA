@@ -3477,6 +3477,17 @@
         },
         "url": "http://151.245.32.107:8080/ctv/90.m3u8"
       },
+  {
+        "name": "BEIN SPORTS Ñ CA",
+        "uri": "https://lott2-reach-opus.cdn.avp.telus.net/232006003149/vxfmt=dp/manifest.mpd?device_profile=dashvmx",
+        "drm_scheme": "clearkey",
+        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=11111111111111118111000000000000&key=fdee3698ea4f78fb92ff11dbc3d49028",
+        "icono": "https://images.fubo.tv/channel-config-ui/station-logos/on-white/bein-sports-en-espanol-logo-main-copy-2.png",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.143 Safari/537.36"
+        }
+      },
+      
       {
         "name": "M+ LALIGA",
         "type": "hls",
