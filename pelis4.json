@@ -2,6 +2,19 @@
     {
         "name": "⚡️Recomendados⚡️",
         "samples": [
+             {
+                "name": "AVENGER 2026 INFINI WAR",
+                "url": "https://akm-cdn-play-web.onfilom.com/e0b51c93620b71f0bf9087c7371d0102/378e6e3e287f4868a2389df151852b44-5927dd9b79fa3e477944476f6293bfdd-sd.m3u8?hdnts=exp=1799095812_acl=/e0b51c93620b71f0bf9087c7371d0102/*_hmac=04ce3507e2b28603c12b7ca3b70b2d035fde3c26a44c1fe6e2a0bc34aac347a9",
+                "icono": "https://i.postimg.cc/7LdWtKct/avenger.jpg",
+                "type": "PELICULA",
+                "descripcion": "La película explora la vida y la música de Elvis Presley a través del prisma de su relación con el coronel Tom Parker, su enigmático manager. La historia profundiza en la compleja dinámica que existía entre Presley y Parker que abarca más de veinte años, desde el ascenso de Presley a la fama hasta su estrellato sin precedentes, en el contexto de la revolución cultural y la pérdida de la inocencia en Estados Unidos. Y en el centro de ese periplo está Priscilla Presley, una de las personas más importantes e influyentes en la vida de Elvis.",
+                "anio": "2022",
+                "duracion": "150 min",
+                "genero": "Drama, Accion",
+                "iconoHorizontal": "https://i.postimg.cc/7LdWtKct/avenger.jpg",
+                "iconpng": "https://i.postimg.cc/7LdWtKct/avenger.jpg"
+            },
+            
             {
                 "name": "Elvis",
                 "url": "http://vedo.wvdbozpfc.com/vod/76973BBD069F4573BD23D3A8AD1CBBD8_media.mp4",
