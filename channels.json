@@ -72,11 +72,27 @@
 
  {
       "number": 1,
-      "name": "River Plate vs Belgrano",
-      "callSign": "TNT SPORTS",
+      "name": "TOTTENHAM VS BRIGHTON",
+      "callSign": "DISNEY+",
       "id": "44829",
-      "logo": "https://i.postimg.cc/59Bgp5tb/descarga-(3).jpg",
-      "url": "https://tvf90.com/1.php?stream=espnpremium",
+      "logo": "https://i.postimg.cc/Tw3JN9PX/tottenham-hotspur-brighton-premier-league.jpg",
+      "url": "https://eula.milivehd.cv/latamplay/disney1/760.m3u8?key=12de4697181a740e4e86ca6c2bcf764ea8cdeb6fa1248c29c708bd9ee5f68731&expires=1798582967",
+      "type": "webview",
+      "webViewType": true,
+      "headers": {
+        "Origin": "https://videxhd.sbs",
+        "Referer": "https://videxhd.sbs/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      },
+      "status": "active"
+    },
+ {
+      "number": 2,
+      "name": "Everton vs Manchester City",
+      "callSign": "DISNEY+",
+      "id": "44829",
+      "logo": "https://i.postimg.cc/x1PssqPW/everton-manchester-city-premier-league.jpg",
+      "url": "https://eula.milivehd.cv/latamplay/disney3/760.m3u8?key=7b3824221f6c2f01a47d8b755b2a9e4e48d91a423e7831cac3b368b2d641bbba&expires=1798583760",
       "type": "webview",
       "webViewType": true,
       "headers": {
@@ -87,12 +103,12 @@
       "status": "active"
     },
  {
-      "number": 1,
-      "name": "River Plate vs Belgrano 2",
-      "callSign": "ESPN 2 MX",
+      "number": 3,
+      "name": "Hull City vs Leeds United",
+      "callSign": "DISNEY+",
       "id": "44829",
-      "logo": "https://i.postimg.cc/59Bgp5tb/descarga-(3).jpg",
-      "url": "https://tvf90.com/1.php?stream=espn2mx",
+      "logo": "https://i.postimg.cc/qMxXrSC2/hull-city-leeds-united-premier-league.jpg",
+      "url": "https://eula.milivehd.cv/latamplay/disney2/760.m3u8?key=435014909ff76753d0c2a0868a458009858619c7ff3dbb06af77f0c71f8947bb&expires=1798584048",
       "type": "webview",
       "webViewType": true,
       "headers": {
@@ -102,22 +118,10 @@
       },
       "status": "active"
     },
-
       
 
 
-      
-      {
-        "number": 1,
-        "name": "19:30 ·RIVER VS BELGRANO OPC 3",
-        "callSign": "19:30 ·RIVER VS BELGRANO OPC 3",
-        "id": "v-1672",
-        "logo": "https://i.postimg.cc/59Bgp5tb/descarga-(3).jpg",
-        "mpd": "https://web.wdtv.app/api/stream/slate/comenzar.m3u8",
-        "key": null,
-        "headers": {},
-        "status": "hls"
-      }
+ 
 
       
     ]
